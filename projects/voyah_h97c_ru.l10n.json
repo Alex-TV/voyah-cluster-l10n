@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 3,
  "name": "Voyah H97C RU",
  "slot": "english",
  "base": "english",
@@ -1522,6 +1522,14 @@
    "en": "Preheating,please wait",
    "base": "Preheating,please wait",
    "translation": "Прогрев, подождите",
+   "overrides": {
+    "0-point_normal": "Прогрев\nПодождите",
+    "1-point_classic": "Прогрев\nПодождите",
+    "3-point_normal_drop": "Прогрев\nПодождите",
+    "4-point_classic_drop": "Прогрев\nПодождите",
+    "5-point_elegant": "Прогрев\nПодождите",
+    "common-kanzi-hmi-mainpoint": "Прогрев\nПодождите"
+   },
    "apps": [
     "gauge",
     "point",
@@ -2214,6 +2222,9 @@
    "en": "Take over please. \nEntering ramp failed.",
    "base": "Take over please. \nEntering ramp failed.",
    "translation": "Не удалось въехать в съезд\nВозьмите управление",
+   "overrides": {
+    "common-kanzi-hmi-ignoffstate": "Не удалось въехать в съезд\nНемедленно возьмите управление"
+   },
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5635,7 +5646,11 @@
    "zh": "部分辅助驾驶暂不可用",
    "en": "ADAS unavailable",
    "base": "ADAS unavailable",
-   "translation": "Передняя камера закрыта, ADAS ограничен. Включите обдув стекла или дворники",
+   "translation": "Часть функций ADAS недоступна. Перезапустите автомобиль или обратитесь в сервис",
+   "overrides": {
+    "0-gauge_normal": "Передняя камера закрыта, ADAS ограничен. Включите обдув стекла или дворники",
+    "common-kanzi-hmi-ignoffstate": "Часть функций ADAS недоступна"
+   },
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"

@@ -39,6 +39,22 @@ def test_build_applies_translation_to_exact_place(tmp_path, backup_dir, project)
     assert slot[key] == 'res-text:///Зарядка'
 
 
+def test_per_bundle_override_wins_over_default(tmp_path, backup_dir, project):
+    # a bundle-scoped override applies only to that bundle; others use default
+    key = next(k for k, e in project.entries.items()
+               if e.en == 'Charging' and 'gauge' in e.apps)
+    project.set_translation(key, 'Зарядка')                       # default
+    project.set_translation(key, 'Заряд', bundle='0-gauge_normal')  # override
+    build(backup_dir, project, str(tmp_path))
+    g = kzb.Bundle(open(tmp_path / '0-gauge_normal.kzb', 'rb').read())
+    assert dict(g.read_table(g.locale('english')))[key] == 'res-text:///Заряд'
+    other = tmp_path / '1-gauge_classic.kzb'
+    if other.exists():
+        c = kzb.Bundle(open(other, 'rb').read())
+        if key in dict(c.read_table(c.locale('english'))):
+            assert dict(c.read_table(c.locale('english')))[key] == 'res-text:///Зарядка'
+
+
 def test_empty_project_reproduces_template_text(tmp_path, backup_dir):
     """With nothing translated, the slot shows the template (russian) text."""
     p = Project({'slot': 'english', 'template': 'russian', 'donors': '*'})

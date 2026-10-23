@@ -12,8 +12,13 @@ import os
 from . import kzb
 
 
+def bundle_id(filename):
+    """Stable id for a bundle = theme+app, used as the override scope."""
+    return filename[:-4] if filename.endswith('.kzb') else filename
+
+
 def _app_of(filename):
-    name = filename[:-4] if filename.endswith('.kzb') else filename
+    name = bundle_id(filename)
     if name.startswith('common-'):
         return name[len('common-'):]
     return name.split('-', 1)[-1].split('_')[0]
@@ -67,11 +72,12 @@ def build_one(path, project, report, index=None):
     # numbers are kept, and its text is the fallback for untranslated places.
     template = b.locale(project.template) or b.locale(project.base)
     seed = dict(b.read_table(template))
+    bid = bundle_id(name)
     pairs = []
     for key, value in b.read_table(b.locale(project.slot)):
         fallback = seed.get(key, value)
         if kzb.is_text(value):
-            ru = project.translation(key)          # exact per-place lookup
+            ru = project.translation(key, bid)     # per-place, per-bundle override
             if ru:
                 pairs.append((key, kzb.TEXT_PREFIX + ru))
                 continue
