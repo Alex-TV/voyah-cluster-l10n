@@ -124,7 +124,7 @@ def cmd_car_pull(args):
         project = _load(args.project)
         from .core.build import extract
         extract(args.backup, project)
-        n = cl.pull_current(args.backup, project, args.built)
+        n = cl.pull_current(args.backup, project, progress=print)
         project.save(args.project)
         print('loaded current cluster state (%d live values) -> %s' % (n, args.project))
     finally:

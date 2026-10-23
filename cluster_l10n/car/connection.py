@@ -99,6 +99,22 @@ class Connection:
         finally:
             sftp.close()
 
+    def file_size(self, remote_path):
+        sftp = self._sftp()
+        try:
+            return sftp.stat(remote_path).st_size
+        finally:
+            sftp.close()
+
+    def get_range(self, remote_path, offset, length):
+        sftp = self._sftp()
+        try:
+            with sftp.open(remote_path, 'rb') as f:
+                f.seek(offset)
+                return f.read(length)
+        finally:
+            sftp.close()
+
     def put_bytes(self, data, remote_path):
         sftp = self._sftp()
         try:

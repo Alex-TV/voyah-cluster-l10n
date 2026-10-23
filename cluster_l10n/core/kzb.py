@@ -34,9 +34,13 @@ class Locale:
 
 
 class Bundle:
-    def __init__(self, data, name_hint='<bundle>'):
+    def __init__(self, data, name_hint='<bundle>', full=True):
+        # `full=False` parses only the directory from a file *prefix* (the
+        # tables themselves may be absent); used to locate a slot's byte range
+        # before fetching just that range.
         self.d = bytearray(data)
         self.name_hint = name_hint
+        self.full = full
         self.kzbf = self.d[:4] == b'KZBF'
         self.locales = self._kzbf_locales() if self.kzbf else self._kzb_locales()
 
@@ -48,9 +52,10 @@ class Bundle:
         if i < 0:
             return []
         p = (i + 2 + 7 + 3) & ~3
+        limit = len(d) if self.full else 1 << 31
         for start in range(p, p + 64, 4):
             off, sz, ty, fl = struct.unpack_from('>IIII', d, start)
-            if ty == LOCALE_TYPE and off + sz <= len(d):
+            if ty == LOCALE_TYPE and off + sz <= limit:
                 p = start
                 break
         out = []

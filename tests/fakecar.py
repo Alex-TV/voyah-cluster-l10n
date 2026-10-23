@@ -19,6 +19,12 @@ class FakeConn:
     def get_bytes(self, path):
         return self.files[path]
 
+    def file_size(self, path):
+        return len(self.files[path])
+
+    def get_range(self, path, offset, length):
+        return self.files[path][offset:offset + length]
+
     def put_bytes(self, data, path):
         self.files[path] = bytes(data)
 

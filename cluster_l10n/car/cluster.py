@@ -38,6 +38,34 @@ def _md5(data):
     return hashlib.md5(data).hexdigest()
 
 
+#: bytes of a bundle's start that are enough to hold its resource directory.
+DIR_PREFIX = 128 * 1024
+
+
+def read_live_slot(conn, remote_path, slot):
+    """Read one locale table from a live bundle without downloading all of it.
+
+    Fetches the directory prefix, locates the slot table's byte range, and
+    fetches only that range — a few hundred KB instead of tens of MB.
+    """
+    size = conn.file_size(remote_path)
+    prefix = conn.get_range(remote_path, 0, min(size, DIR_PREFIX))
+    dirb = kzb.Bundle(prefix, remote_path, full=False)
+    loc = dirb.locale(slot)
+    if loc is None:
+        return None
+    span = loc.size if dirb.kzbf else loc.size + 4
+    if loc.off + span <= len(prefix):
+        table = prefix[loc.off:loc.off + span]
+    else:
+        table = conn.get_range(remote_path, loc.off, span)
+    buf = bytearray(size)
+    buf[:len(prefix)] = prefix
+    buf[loc.off:loc.off + len(table)] = table
+    b = kzb.Bundle(buf, remote_path)
+    return b.read_table(b.locale(slot))
+
+
 class Cluster:
     def __init__(self, conn):
         self.conn = conn
@@ -112,39 +140,36 @@ class Cluster:
 
     # --- read the live, deployed state -----------------------------------
 
-    def pull_current(self, backup_dir, project, built_dir=None):
+    def pull_current(self, backup_dir, project, built_dir=None, progress=None):
         """Load the translations currently on the cluster into `project`.
 
-        Reads each live bundle's slot table and records, per place, the text
-        that differs from the stock backup as that bundle's value.  Requires
-        the stock backup so a modification can be told from an original.
-
-        Fast path: when a live bundle's md5 matches a locally built one (the
-        car is running our build) or the stock one, its bytes are taken from
-        disk instead of downloaded, so the common case needs no transfer.
+        Reads only each live bundle's slot table (a few hundred KB per bundle,
+        not the whole file) and records, per place, the text that differs from
+        the stock template as that bundle's value.  Requires the stock backup
+        so a modification can be told from an original.
         """
         from ..core.build import bundle_id
         if not _has_backup(backup_dir):
             raise CarError('no stock backup in %s — capture a backup first, otherwise '
                            'the current state cannot be told apart from the originals'
                            % backup_dir)
+        bundles = [(n, p) for n, p in iter_bundles(backup_dir)
+                   if kzb.Bundle(open(p, 'rb').read(), n).locale(project.slot)]
         loaded = 0
-        for name, path in iter_bundles(backup_dir):
-            stock_bytes = open(path, 'rb').read()
-            stock = kzb.Bundle(stock_bytes, name)
-            if not stock.locale(project.slot):
+        for i, (name, path) in enumerate(bundles, 1):
+            if progress:
+                progress('читаю %d/%d: %s' % (i, len(bundles), name))
+            stock = kzb.Bundle(open(path, 'rb').read(), name)
+            remote = theme_path(self.cfg, name)
+            if not self.conn.exists(remote):
                 continue
-            live_md5 = self.live_md5(name)
-            if live_md5 is None:
+            live_pairs = read_live_slot(self.conn, remote, project.slot)
+            if live_pairs is None:
                 continue
-            live_raw = self._local_or_download(name, live_md5, stock_bytes, path, built_dir)
-            if live_raw is None:
-                continue
-            live = kzb.Bundle(live_raw, name)
             ru_stock = dict(stock.read_table(stock.locale(project.template))) \
                 if stock.locale(project.template) else {}
             bid = bundle_id(name)
-            for key, value in live.read_table(live.locale(project.slot)):
+            for key, value in live_pairs:
                 if not kzb.is_text(value):
                     continue
                 text = kzb.strip_prefix(value)
@@ -158,18 +183,6 @@ class Cluster:
                 loaded += 1
         _collapse_overrides(project)
         return loaded
-
-    def _local_or_download(self, name, live_md5, stock_bytes, stock_path, built_dir):
-        """Bytes of the live bundle, taken from disk when md5 already matches."""
-        if live_md5 == _md5(stock_bytes):
-            return stock_bytes
-        if built_dir:
-            bp = os.path.join(built_dir, name)
-            if os.path.exists(bp):
-                data = open(bp, 'rb').read()
-                if _md5(data) == live_md5:
-                    return data
-        return _try_get(self.conn, theme_path(self.cfg, name))
 
     # --- install / restore ------------------------------------------------
 

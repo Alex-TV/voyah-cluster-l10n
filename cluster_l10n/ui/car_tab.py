@@ -155,8 +155,7 @@ class CarTab(QWidget):
         built = self.settings.get('built_dir') or None
 
         def body(cl, log):
-            n = cl.pull_current(backup, project, built if built and os.path.isdir(built) else None)
-            return n
+            return cl.pull_current(backup, project, progress=log)
         self._run(self._with_cluster(body), self._after_pull)
 
     def _after_pull(self, n):
