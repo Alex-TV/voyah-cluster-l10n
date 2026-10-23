@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+/_out*/
+/build/
+/dist/
+*.spec
+# local tool settings (paths, device address)
+/setting.ini
+.pytest_cache/
+# backup bundles are large binaries captured from the car; keep out of git
+/backup/
