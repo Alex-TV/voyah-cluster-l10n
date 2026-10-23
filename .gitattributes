@@ -1,0 +1,10 @@
+# shell scripts run on the QNX cluster — must stay LF
+*.sh text eol=lf
+device/* text eol=lf
+# bundles and backups are binary
+*.kzb binary
+# project/data text, normalized to LF
+*.py text eol=lf
+*.json text eol=lf
+*.tsv text eol=lf
+*.md text eol=lf
