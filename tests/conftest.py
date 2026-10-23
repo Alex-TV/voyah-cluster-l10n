@@ -6,11 +6,8 @@ import pytest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 #: read-only stock bundles captured from the car; tests skip if absent.
-BACKUP_DIR = os.environ.get(
-    'CLUSTER_BACKUP_DIR',
-    os.path.join('D:\\', 'Projects', 'Android', 'MM', '6.11.1', 'firmware',
-                 'langpack', 'stock_backup', 'all'),
-)
+_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BACKUP_DIR = os.environ.get('CLUSTER_BACKUP_DIR', os.path.join(_REPO, 'data', 'backup'))
 
 
 def backup_bundles():

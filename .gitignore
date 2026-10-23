@@ -4,10 +4,13 @@ __pycache__/
 /build/
 /dist/
 *.spec
-# local tool settings (paths, device address)
-/setting.ini
 .pytest_cache/
-# backup bundles are large binaries captured from the car; keep out of git
-/backup/
+# local tool settings
 /cluster_l10n.ini
 /_ui_test.ini
+/_t.ini
+# data: keep the folder tree and projects, not the large binary bundles
+/data/backup/*
+/data/built/*
+!/data/backup/.gitkeep
+!/data/built/.gitkeep

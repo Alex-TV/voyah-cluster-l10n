@@ -2,22 +2,27 @@
 import configparser
 import os
 
+#: repo root (the folder holding main.py and data/).
+APP_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(APP_ROOT, 'data')
+
 DEFAULTS = {
-    'project': '',
-    'backup_dir': '',
-    'built_dir': '',
+    'project': os.path.join(DATA_DIR, 'projects', 'voyah_h97c_ru.l10n.json'),
+    'backup_dir': os.path.join(DATA_DIR, 'backup'),
+    'built_dir': os.path.join(DATA_DIR, 'built'),
     'adb': '',
     'key_path': os.path.expanduser('~/.ssh/id_ed25519_qnx'),
     'qnx_ip': '172.16.104.41',
     'local_port': '2222',
+    'font_pt': '11',
 }
 
 
 class Settings:
-    def __init__(self, path='cluster_l10n.ini'):
-        self.path = path
+    def __init__(self, path=None):
+        self.path = path or os.path.join(APP_ROOT, 'cluster_l10n.ini')
         self.cfg = configparser.ConfigParser()
-        self.cfg.read(path)
+        self.cfg.read(self.path)
         if 'main' not in self.cfg:
             self.cfg['main'] = {}
 

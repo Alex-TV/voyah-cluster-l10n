@@ -18,6 +18,7 @@ class SettingsTab(QWidget):
         self._file_row(form, 'key_path', 'Приватный ключ QNX')
         self._text_row(form, 'qnx_ip', 'IP приборки')
         self._text_row(form, 'local_port', 'Локальный порт')
+        self._text_row(form, 'font_pt', 'Размер шрифта (после перезапуска)')
 
     def _text_row(self, form, key, label):
         le = QLineEdit(self.settings.get(key))
