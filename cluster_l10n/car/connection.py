@@ -27,7 +27,10 @@ class Connection:
             r = subprocess.run([self.cfg.adb, *args], capture_output=True,
                                text=True, timeout=timeout)
         except FileNotFoundError:
-            raise CarError('adb not found (%s); set its path in settings' % self.cfg.adb)
+            raise CarError('adb not found (%s); set its path in Настройки' % self.cfg.adb)
+        except PermissionError:
+            raise CarError('cannot run adb at %s (отказано в доступе); check the path '
+                           'in Настройки points to adb, not a folder' % self.cfg.adb)
         if check and r.returncode != 0:
             raise CarError('adb %s failed: %s' % (' '.join(args), r.stderr.strip()))
         return r.stdout

@@ -35,9 +35,21 @@ def _find_adb():
     found = shutil.which('adb') or shutil.which(exe)
     if found:
         return found
-    home = os.environ.get('ANDROID_HOME') or os.environ.get('ANDROID_SDK_ROOT')
-    if home:
-        cand = os.path.join(home, 'platform-tools', exe)
-        if os.path.exists(cand):
+    for cand in _adb_candidates(exe):
+        if cand and os.path.isfile(cand):
             return cand
     return 'adb'
+
+
+def _adb_candidates(exe):
+    """Standard SDK locations, so the GUI finds adb without ANDROID_HOME set."""
+    roots = [os.environ.get('ANDROID_HOME'), os.environ.get('ANDROID_SDK_ROOT')]
+    home = os.path.expanduser('~')
+    if os.name == 'nt':
+        roots.append(os.path.join(os.environ.get('LOCALAPPDATA',
+                     os.path.join(home, 'AppData', 'Local')), 'Android', 'Sdk'))
+    else:
+        roots += [os.path.join(home, 'Library', 'Android', 'sdk'),  # macOS
+                  os.path.join(home, 'Android', 'Sdk'),              # Linux
+                  '/usr/local/share/android-sdk']
+    return [os.path.join(r, 'platform-tools', exe) for r in roots if r]
