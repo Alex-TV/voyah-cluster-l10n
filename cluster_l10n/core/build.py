@@ -26,7 +26,7 @@ def iter_bundles(backup_dir):
 
 
 def extract(backup_dir, project):
-    """Fill `project.entries` from the backup bundles' slot/base/chinese text."""
+    """Fill `project.entries` (keyed by place/key-ID) from the backup bundles."""
     for name, path in iter_bundles(backup_dir):
         b = kzb.Bundle(open(path, 'rb').read(), name)
         slot, base = b.locale(project.slot), b.locale(project.base)
@@ -35,14 +35,13 @@ def extract(backup_dir, project):
             continue
         zh = dict(b.read_table(chinese))
         base_tbl = dict(b.read_table(base))
+        app = _app_of(name)
         for key, value in b.read_table(slot):
             if not kzb.is_text(value):
                 continue
-            z = kzb.strip_prefix(zh.get(key, ''))
-            if z and not kzb.CJK.search(z):
-                continue  # key with no distinct chinese source; skip as unmappable
-            project.upsert_source(z, kzb.strip_prefix(value),
-                                  kzb.strip_prefix(base_tbl.get(key, value)))
+            project.upsert_source(key, kzb.strip_prefix(zh.get(key, '')),
+                                  kzb.strip_prefix(value),
+                                  kzb.strip_prefix(base_tbl.get(key, value)), app)
     return project
 
 
@@ -58,44 +57,26 @@ def donors_for(bundle, project):
     return keep
 
 
-def translation_index(project):
-    """Three lookups, mirroring the match precedence: (zh,en) -> zh -> en."""
-    by_zh, by_en = {}, {}
-    for zh, e in project.entries.items():
-        ru = e.get('translation')
-        if not ru:
-            continue
-        by_zh[zh] = ru
-        en = e.get('en', '')
-        if en and not kzb.CJK.search(en):
-            by_en.setdefault(en, ru)
-    return by_zh, by_en
-
-
 def build_one(path, project, report, index=None):
     name = os.path.basename(path)
     b = kzb.Bundle(open(path, 'rb').read(), name)
     if not (b.locale(project.slot) and b.locale('chinese')):
         return None
-    by_zh, by_en = index or translation_index(project)
     stock = bytes(b.d)
-    zh = dict(b.read_table(b.locale('chinese')))
     # the template (e.g. russian stock) seeds the slot: its styles and layout
-    # numbers are kept, and its text is the fallback for untranslated strings.
+    # numbers are kept, and its text is the fallback for untranslated places.
     template = b.locale(project.template) or b.locale(project.base)
     seed = dict(b.read_table(template))
     pairs = []
     for key, value in b.read_table(b.locale(project.slot)):
         fallback = seed.get(key, value)
         if kzb.is_text(value):
-            z = kzb.strip_prefix(zh.get(key, ''))
-            en = kzb.strip_prefix(value)
-            ru = by_zh.get(z) or by_en.get(en)
+            ru = project.translation(key)          # exact per-place lookup
             if ru:
                 pairs.append((key, kzb.TEXT_PREFIX + ru))
                 continue
             if kzb.CJK.search(kzb.strip_prefix(fallback)):
-                report['untranslated'].add(z or en)
+                report['untranslated'].add(key)
             pairs.append((key, fallback))
         else:
             pairs.append((key, fallback))
@@ -128,9 +109,8 @@ def _verify(b, stock, tables, start, end, name):
 def build(backup_dir, project, out_dir):
     os.makedirs(out_dir, exist_ok=True)
     report = {'untranslated': set(), 'bundles': {}}
-    index = translation_index(project)
     for name, path in iter_bundles(backup_dir):
-        res = build_one(path, project, report, index)
+        res = build_one(path, project, report)
         if res is None:
             continue
         data, free, n = res

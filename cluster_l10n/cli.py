@@ -39,7 +39,7 @@ def cmd_import(args):
     extract(args.backup, project)          # refresh sources from the bundles
     tsv.load_tsv(args.tsv, project)         # overlay translations
     project.save(args.project)
-    n = sum(1 for e in project.entries.values() if e.get('translation'))
+    n = sum(1 for e in project.entries.values() if e.translation)
     print('%d entries, %d translated -> %s' % (len(project.entries), n, args.project))
 
 
@@ -62,7 +62,7 @@ def cmd_build(args):
 
 def cmd_status(args):
     project = Project.load(args.project)
-    done = sum(1 for e in project.entries.values() if e.get('translation'))
+    done = sum(1 for e in project.entries.values() if e.translation)
     print('project : %s' % project.name)
     print('slot    : %s   base: %s   template: %s' % (project.slot, project.base, project.template))
     print('firmware: %s' % project.firmware)
