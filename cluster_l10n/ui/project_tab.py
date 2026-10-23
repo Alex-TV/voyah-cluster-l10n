@@ -7,8 +7,10 @@ is flagged so nothing is missed.
 """
 from PyQt5.QtCore import Qt, pyqtSignal
 from PyQt5.QtGui import QBrush, QColor
-from PyQt5.QtWidgets import (QAbstractItemView, QHeaderView, QLineEdit, QTabWidget,
-                             QTableWidget, QTableWidgetItem, QVBoxLayout, QWidget)
+from PyQt5.QtWidgets import (QAbstractItemView, QCheckBox, QComboBox, QHBoxLayout,
+                             QHeaderView, QLabel, QLineEdit, QMessageBox, QPushButton,
+                             QTabWidget, QTableWidget, QTableWidgetItem, QVBoxLayout,
+                             QWidget)
 
 from ..core.themes import COMMON, ThemeIndex
 
@@ -121,6 +123,20 @@ class ProjectTab(QWidget):
         self.index = None
         self.project = None
         lay = QVBoxLayout(self)
+
+        fill = QHBoxLayout()
+        fill.addWidget(QLabel('Заполнить из языка:'))
+        self.lang = QComboBox()
+        fill.addWidget(self.lang)
+        self.only_empty = QCheckBox('только пустые')
+        self.only_empty.setChecked(True)
+        fill.addWidget(self.only_empty)
+        self.fill_btn = QPushButton('Заполнить колонку')
+        self.fill_btn.clicked.connect(self._fill)
+        fill.addWidget(self.fill_btn)
+        fill.addStretch(1)
+        lay.addLayout(fill)
+
         self.search = QLineEdit(placeholderText='Поиск по тексту, источнику или ключу…')
         self.search.textChanged.connect(self._search)
         lay.addWidget(self.search)
@@ -131,6 +147,11 @@ class ProjectTab(QWidget):
     def load(self, project, backup_dir):
         self.project = project
         self.index = ThemeIndex(backup_dir, project.slot, project.template)
+        self.lang.clear()
+        self.lang.addItems(self.index.languages())
+        i = self.lang.findText('russian')
+        if i >= 0:
+            self.lang.setCurrentIndex(i)
         self.tabs.clear()
         self._add_tab(None, 'Общий')
         for theme in self.index.theme_order():
@@ -138,6 +159,28 @@ class ProjectTab(QWidget):
             self._add_tab(theme, label)
         if self.tabs.count():
             self._tab_shown(0)
+
+    def _fill(self):
+        if not self.index or not self.project:
+            return
+        lang = self.lang.currentText()
+        if not lang:
+            return
+        table = self.tabs.currentWidget()
+        theme = table.scope if table else None
+        where = 'во все темы' if theme is None else ('Common' if theme == COMMON
+                                                     else 'в тему %s' % theme)
+        only = self.only_empty.isChecked()
+        if QMessageBox.question(
+                self, 'Заполнить из языка',
+                'Заполнить колонку значениями языка «%s» %s%s?'
+                % (lang, where, ' (только пустые)' if only else ', перезаписав существующие')
+        ) != QMessageBox.Yes:
+            return
+        n = self.index.fill_from_language(self.project, lang, theme, only_empty=only)
+        table.populate()
+        self.changed.emit()
+        QMessageBox.information(self, 'Готово', 'Заполнено значений: %d.' % n)
 
     def _add_tab(self, scope, label):
         t = ThemeTable(scope, self.index, self.project)

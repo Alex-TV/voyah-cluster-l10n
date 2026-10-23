@@ -1,0 +1,7764 @@
+{
+ "schema": 3,
+ "name": "Cluster localization",
+ "slot": "english",
+ "base": "english",
+ "template": "russian",
+ "firmware": "",
+ "donors": "*",
+ "entries": {
+  "车内找不到钥匙": {
+   "zh": "车内找不到钥匙",
+   "en": "Key not detected",
+   "base": "Key not detected",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "防盗认证失败": {
+   "zh": "防盗认证失败\n无法ready",
+   "en": "Anti-theft authentication \nfailed,unable to ready",
+   "base": "Anti-theft authentication \nfailed,unable to ready",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "IMMO线圈": {
+   "zh": "请将钥匙放入中央通道底部\n储物空间",
+   "en": "Please hold the key near \nIMMO coil",
+   "base": "Please hold the key near \nIMMO coil",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "钥匙不在车内": {
+   "zh": "钥匙不在车内",
+   "en": "Key not in car",
+   "base": "Key not in car",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3级休息": {
+   "zh": "请注意休息",
+   "en": "Please have a rest",
+   "base": "Please have a rest",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动液位低": {
+   "zh": "制动液位低报警",
+   "en": "Low brake fluid",
+   "base": "Low brake fluid",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "冷却液温度高": {
+   "zh": "冷却液温度高",
+   "en": "Coolant temp high",
+   "base": "Coolant temp high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "机油压力低": {
+   "zh": "机油压力低",
+   "en": "Low oil pressure",
+   "base": "Low oil pressure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "助力系统故障": {
+   "zh": "助力系统故障",
+   "en": "EPS failure",
+   "base": "EPS failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "被拖模式": {
+   "zh": "被拖模式",
+   "en": "Tow mode",
+   "base": "Tow mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "安全气囊故障": {
+   "zh": "安全气囊故障",
+   "en": "Airbag failure",
+   "base": "Airbag failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "液压失效": {
+   "zh": "液压制动助力辅助失效",
+   "en": "HBB assistance failed",
+   "base": "HBB assistance failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "液压不正常": {
+   "zh": "液压制动助力辅助\n工作不正常",
+   "en": "HBB malfunction",
+   "base": "HBB malfunction",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "坡道辅助故障": {
+   "zh": "坡道辅助功能故障",
+   "en": "HAC function failure",
+   "base": "HAC function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "自动驻车故障": {
+   "zh": "自动驻车功能故障",
+   "en": "Autohold failure",
+   "base": "Autohold failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎漏气": {
+   "zh": "左前轮胎快速漏气",
+   "en": "A fast leak in LF tire",
+   "base": "A fast leak in LF tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎漏气": {
+   "zh": "右前轮胎快速漏气",
+   "en": "A fast leak in RF tire",
+   "base": "A fast leak in RF tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎漏气": {
+   "zh": "左后轮胎快速漏气",
+   "en": "A fast leak in LR tire",
+   "base": "A fast leak in LR tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎漏气": {
+   "zh": "右后轮胎快速漏气",
+   "en": "A fast leak in RR tire",
+   "base": "A fast leak in RR tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎压力低": {
+   "zh": "左前轮胎压力过低",
+   "en": "LF tire pressure low",
+   "base": "LF tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎压力低": {
+   "zh": "右前轮胎压力过低",
+   "en": "RF tire pressure low",
+   "base": "RF tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎压力低": {
+   "zh": "左后轮胎压力过低",
+   "en": "LR tire pressure low",
+   "base": "LR tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎压力低": {
+   "zh": "右后轮胎压力过低",
+   "en": "RR tire pressure low",
+   "base": "RR tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎压力高": {
+   "zh": "左前轮胎压力过高",
+   "en": "LF tire pressure high",
+   "base": "LF tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎压力高": {
+   "zh": "右前轮胎压力过高",
+   "en": "RF tire pressure high",
+   "base": "RF tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎压力高": {
+   "zh": "左后轮胎压力过高",
+   "en": "LR tire pressure high",
+   "base": "LR tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎压力高": {
+   "zh": "右后轮胎压力过高",
+   "en": "RR tire pressure high",
+   "base": "RR tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前胎温高": {
+   "zh": "左前轮胎温过高",
+   "en": "LF tire temperature high",
+   "base": "LF tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前胎温高": {
+   "zh": "右前轮胎温过高",
+   "en": "RF tire temperature high",
+   "base": "RF tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后胎温高": {
+   "zh": "左后轮胎温过高",
+   "en": "LR tire temperature high",
+   "base": "LR tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后胎温高": {
+   "zh": "右后轮胎温过高",
+   "en": "RR tire temperature high",
+   "base": "RR tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎传感器失效": {
+   "zh": "左前轮胎传感器失效",
+   "en": "LF TPMS failed",
+   "base": "LF TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎传感电量低": {
+   "zh": "左前轮胎传感器电池电量低",
+   "en": "LF TPMS low battery",
+   "base": "LF TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎传感器失效": {
+   "zh": "右前轮胎传感器失效",
+   "en": "RF TPMS failed",
+   "base": "RF TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎传感器失效": {
+   "zh": "左后轮胎传感器失效",
+   "en": "LR TPMS failed",
+   "base": "LR TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎传感器失效": {
+   "zh": "右后轮胎传感器失效",
+   "en": "RR TPMS failed",
+   "base": "RR TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎传感电量低": {
+   "zh": "右前轮胎传感器电池电量低",
+   "en": "RF TPMS low battery",
+   "base": "RF TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎传感电量低": {
+   "zh": "右后轮胎传感器电池电量低",
+   "en": "RR TPMS low battery",
+   "base": "RR TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎传感电量低": {
+   "zh": "左后轮胎传感器电池电量低",
+   "en": "LR TPMS low battery",
+   "base": "LR TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "EPB故障": {
+   "zh": "EPB驻车制动器故障",
+   "en": "EPB failure",
+   "base": "EPB failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夹紧力不足": {
+   "zh": "夹紧力不足",
+   "en": "Insufficient clamping force",
+   "base": "Insufficient clamping force",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "HDC故障": {
+   "zh": "陡坡缓降功能故障",
+   "en": "HDC failure",
+   "base": "HDC failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左近光灯故障": {
+   "zh": "左侧近光灯故障",
+   "en": "Left low beam failure",
+   "base": "Left low beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右近光灯故障": {
+   "zh": "右侧近光灯故障",
+   "en": "Right low beam failure",
+   "base": "Right low beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右远光灯故障": {
+   "zh": "右侧远光灯故障",
+   "en": "Right high beam failure",
+   "base": "Right high beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左远光灯故障": {
+   "zh": "左侧远光灯故障",
+   "en": "Left high beam failure",
+   "base": "Left high beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前位灯故障": {
+   "zh": "前部左侧位置灯故障",
+   "en": "LF position lamp failure",
+   "base": "LF position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前位灯故障": {
+   "zh": "前部右侧位置灯故障",
+   "en": "RF position lamp failure",
+   "base": "RF position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后位灯故障": {
+   "zh": "左后位置灯故障",
+   "en": "RL position lamp failure",
+   "base": "RL position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后位灯故障": {
+   "zh": "右后位置灯故障",
+   "en": "RR position lamp failure",
+   "base": "RR position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后中转故障": {
+   "zh": "左后中侧转向灯故障",
+   "en": "LR / Mid. turn lamp failure",
+   "base": "LR / Mid. turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后雾灯故障": {
+   "zh": "左侧雾灯故障",
+   "en": "Left fog lamp failure",
+   "base": "Left fog lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后雾灯故障": {
+   "zh": "右侧雾灯故障",
+   "en": "Right fog lamp failure",
+   "base": "Right fog lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前转灯故障": {
+   "zh": "左前侧转向灯故障",
+   "en": "LF turn lamp failure",
+   "base": "LF turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前转灯故障": {
+   "zh": "右前侧转向灯故障",
+   "en": "RF turn lamp failure",
+   "base": "RF turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后转灯故障": {
+   "zh": "左后侧转向灯故障",
+   "en": "LR turn lamp failure",
+   "base": "LR turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后转灯故障": {
+   "zh": "右后侧转向灯故障",
+   "en": "RR turn lamp failure",
+   "base": "RR turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夜视系统故障不可用": {
+   "zh": "夜视系统故障\n功能不可用",
+   "en": "NVS failure\nFunction unavailable",
+   "base": "NVS failure\nFunction unavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后中位灯故障": {
+   "zh": "后部中间位置灯故障",
+   "en": "Rear Mid. position lamp failure",
+   "base": "Rear Mid. position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "2级休息": {
+   "zh": "请注意休息",
+   "en": "Please have a rest",
+   "base": "Please have a rest",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低速行人": {
+   "zh": "低速行人报警器故障",
+   "en": "VSP failure",
+   "base": "VSP failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无钥匙启动": {
+   "zh": "无钥匙启动系统故障",
+   "en": "Keyless start system failure",
+   "base": "Keyless start system failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "钥匙车内": {
+   "zh": "钥匙落在车内",
+   "en": "Key left in car",
+   "base": "Key left in car",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电量不足，充": {
+   "zh": "电量不足\n请及时充电",
+   "en": "Low battery\nPlease charge",
+   "base": "Low battery\nPlease charge",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "燃油不足": {
+   "zh": "请添加燃油",
+   "en": "Please refuel",
+   "base": "Please refuel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "钥匙电量低": {
+   "zh": "钥匙电量低",
+   "en": "Low battery of key",
+   "base": "Low battery of key",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "EPB请踩制动踏板": {
+   "zh": "请踩制动踏板",
+   "en": "Please press brake pedal",
+   "base": "Please press brake pedal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "按压手柄换档": {
+   "zh": "请按压手柄解锁按键换挡",
+   "en": "Press the unlock to shift",
+   "base": "Press the unlock to shift",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "VCU踩制动踏板": {
+   "zh": "请踩制动踏板",
+   "en": "Please press brake pedal",
+   "base": "Please press brake pedal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "1级休息": {
+   "zh": "请注意休息",
+   "en": "Please have a rest",
+   "base": "Please have a rest",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "洗涤液位低": {
+   "zh": "洗涤液位低",
+   "en": "Low washer fluid level",
+   "base": "Low washer fluid level",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后中转故障": {
+   "zh": "右后中侧转向灯故障",
+   "en": "RR / Mid. turn lamp failure",
+   "base": "RR / Mid. turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "前中左位故障": {
+   "zh": "前部中间左侧位置灯故障",
+   "en": "Front Mid.'s LT pos. lamp failure",
+   "base": "Front Mid.'s LT pos. lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "前中右位故障": {
+   "zh": "前部中间右侧位置灯故障",
+   "en": "Front Mid.'s RT pos. lamp failure",
+   "base": "Front Mid.'s RT pos. lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左日行故障": {
+   "zh": "左前日间行车灯故障",
+   "en": "LF DRL failure",
+   "base": "LF DRL failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右日行故障": {
+   "zh": "右前日间行车灯故障",
+   "en": "RF DRL failure",
+   "base": "RF DRL failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后刹车灯故障": {
+   "zh": "左后刹车灯故障",
+   "en": "LR brake lamp failure",
+   "base": "LR brake lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "尾门刹车灯故障": {
+   "zh": "尾门上刹车灯故障",
+   "en": "Tailgate brake lamp failure",
+   "base": "Tailgate brake lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "高位刹车灯故障": {
+   "zh": "高位刹车灯故障",
+   "en": "High-mount stop lamp failure",
+   "base": "High-mount stop lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后刹车灯故障": {
+   "zh": "右后刹车灯故障",
+   "en": "RR brake lamp failure",
+   "base": "RR brake lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左倒灯故障": {
+   "zh": "左侧倒车灯故障",
+   "en": "Left reverse lamp failure",
+   "base": "Left reverse lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右倒灯故障": {
+   "zh": "右侧倒车灯故障",
+   "en": "Right reverse lamp failure",
+   "base": "Right reverse lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夜摄遮挡脏污": {
+   "zh": "夜视摄像头遮挡或脏污",
+   "en": "NVS camera,\nblocked or dirty",
+   "base": "NVS camera,\nblocked or dirty",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夜视系统故障": {
+   "zh": "夜视系统故障",
+   "en": "NVS failure",
+   "base": "NVS failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳监测故障": {
+   "zh": "疲劳监测系统故障",
+   "en": "DMS system malfunction",
+   "base": "DMS system malfunction",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳监测摄遮挡": {
+   "zh": "疲劳检测摄像头遮挡",
+   "en": "DMS camera blocked",
+   "base": "DMS camera blocked",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳监测摄故障": {
+   "zh": "疲劳检测摄像头故障",
+   "en": "DMS camera failure",
+   "base": "DMS camera failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "P按键失效": {
+   "zh": "P按键失效",
+   "en": "P button failed",
+   "base": "P button failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "解锁按键失效": {
+   "zh": "解锁按键失效",
+   "en": "Unlock button failed",
+   "base": "Unlock button failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "天线故障": {
+   "zh": "低频天线故障",
+   "en": "Low frequency antenna failure",
+   "base": "Low frequency antenna failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "关注环境": {
+   "zh": "请您密切关注前方行车环境",
+   "en": "Keep an eye on the driving\nenvironment ahead",
+   "base": "Keep an eye on the driving\nenvironment ahead",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "长按夜视开关": {
+   "zh": "请长按夜视开关确认升级",
+   "en": "Long press the NVS switch\nto confirm the update",
+   "base": "Long press the NVS switch\nto confirm the update",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "打开大灯": {
+   "zh": "请打开前大灯",
+   "en": "Please turn on headlamps",
+   "base": "Please turn on headlamps",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳人脸": {
+   "zh": "疲劳检测摄像头\n未检测到人脸",
+   "en": "Not detected by DMS",
+   "base": "Not detected by DMS",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "谨慎驾驶": {
+   "zh": "请谨慎驾驶",
+   "en": "Please drive carefully",
+   "base": "Please drive carefully",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "悬架不可用": {
+   "zh": "悬架系统暂时不可使用",
+   "en": "Suspension system\ntemporarily unavailable",
+   "base": "Suspension system\ntemporarily unavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "踩刹车ready": {
+   "zh": "请踩制动踏板+启动",
+   "en": "Please brake and start",
+   "base": "Please brake and start",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "总 Trip": {
+   "zh": "总行程",
+   "en": "Total trip",
+   "base": "Total trip",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "长按[OK]键可清零": {
+   "zh": "长按重置",
+   "en": "Hold to clear",
+   "base": "Hold to clear",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "自启动行车电脑": {
+   "zh": "自启动起",
+   "en": "Since started",
+   "base": "Since started",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "自充电行车电脑": {
+   "zh": "自充电起",
+   "en": "Since charged",
+   "base": "Since charged",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "瞬时能耗": {
+   "zh": "瞬时能耗",
+   "en": "Inst. energy cons.",
+   "base": "Inst. energy cons.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "瞬时电耗": {
+   "zh": "瞬时电耗",
+   "en": "IPC",
+   "base": "IPC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "瞬时油耗": {
+   "zh": "瞬时油耗",
+   "en": "IFC",
+   "base": "IFC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "最近30km": {
+   "zh": "最近",
+   "en": "Last ",
+   "base": "Last ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆状态": {
+   "zh": "车辆状态",
+   "en": "Vehicle status",
+   "base": "Vehicle status",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电压": {
+   "zh": "电压",
+   "en": "Voltage",
+   "base": "Voltage",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "发动机转速": {
+   "zh": "发动机转速",
+   "en": "Tachometer",
+   "base": "Tachometer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "当前胎压": {
+   "zh": "当前胎压",
+   "en": "Tire pressure",
+   "base": "Tire pressure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "能量流": {
+   "zh": "能量流",
+   "en": "Energy Flow",
+   "base": "Energy Flow",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "故障信息": {
+   "zh": "告警信息",
+   "en": "Warning info.",
+   "base": "Warning info.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "暂无故障信息": {
+   "zh": "暂无告警信息",
+   "en": "No failure information",
+   "base": "No failure information",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "来电中请接听...": {
+   "zh": "来电",
+   "en": "Incoming",
+   "base": "Incoming",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "空调温度已调至": {
+   "zh": "空调温度已调至",
+   "en": "A/C:",
+   "base": "A/C:",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "音量": {
+   "zh": "音量",
+   "en": "Volume",
+   "base": "Volume",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "预计剩余": {
+   "zh": "预计剩余",
+   "en": "Remaining",
+   "base": "Remaining",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "平均油耗": {
+   "zh": "平均油耗",
+   "en": "AFC",
+   "base": "AFC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "平均电耗": {
+   "zh": "平均电耗",
+   "en": "APC",
+   "base": "APC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "行驶时间": {
+   "zh": "行驶时间",
+   "en": "Trip Time",
+   "base": "Trip Time",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "行驶里程": {
+   "zh": "行驶里程",
+   "en": "Trip",
+   "base": "Trip",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "平均车速": {
+   "zh": "平均车速",
+   "en": "AVG",
+   "base": "AVG",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "通信失败": {
+   "zh": "通信失败",
+   "en": "Comm. failed",
+   "base": "Comm. failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "等待投屏...": {
+   "zh": "等待投屏...",
+   "en": "Waiting for displaying",
+   "base": "Waiting for displaying",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电中": {
+   "zh": "充电中",
+   "en": "Charging",
+   "base": "Charging",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "放电中": {
+   "zh": "放电中",
+   "en": "Discharging",
+   "base": "Discharging",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "按 [OK] 键隐藏": {
+   "zh": "短按隐藏",
+   "en": "Press to hide",
+   "base": "Press to hide",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请在手机上接听": {
+   "zh": "请在手机上接听",
+   "en": "Answer on phone",
+   "base": "Answer on phone",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无法进入P挡": {
+   "zh": "无法进入P挡，存在\n溜车风险",
+   "en": "Failed to shift to P, there\nis a risk of car sliding",
+   "base": "Failed to shift to P, there\nis a risk of car sliding",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "SOC升级失败": {
+   "zh": "SOC升级失败，请重启",
+   "en": "SOC update failed\nPlease reset",
+   "base": "SOC update failed\nPlease reset",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "谨慎驾驶Behavior": {
+   "zh": "请谨慎驾驶",
+   "en": "Please drive carefully",
+   "base": "Please drive carefully",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "升降屏工作异常": {
+   "zh": "升降屏工作异常",
+   "en": "Retractable screen\nfunctioning abnormally",
+   "base": "Retractable screen\nfunctioning abnormally",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "升降屏保护模式": {
+   "zh": "升降屏进入保护模式",
+   "en": "Retractable screen in \nprotected mode",
+   "base": "Retractable screen in \nprotected mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请降低车速": {
+   "zh": "请降低车速",
+   "en": "Please slow down",
+   "base": "Please slow down",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "温度过低禁止升降屏": {
+   "zh": "温度过低\n禁止进行升降屏操作",
+   "en": "Low temp, retractable\nscreen is prohibited",
+   "base": "Low temp, retractable\nscreen is prohibited",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电量不足，充_列": {
+   "zh": "电量不足，请及时充电",
+   "en": "Low battery, please charge",
+   "base": "Low battery, please charge",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夜视系统故障不可用_列": {
+   "zh": "夜视系统故障，功能不可用",
+   "en": "NVS failure, function unavailable",
+   "base": "NVS failure, function unavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "HDC故障_列": {
+   "zh": "陡坡缓降功能故障",
+   "en": "HDC failure",
+   "base": "HDC failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "防盗认证失败_列": {
+   "zh": "防盗认证失败，无法ready",
+   "en": "Anti-theft authentication failed, unable to ready",
+   "base": "Anti-theft authentication failed, unable to ready",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夜摄遮挡脏污_列": {
+   "zh": "夜视摄像头遮挡或脏污",
+   "en": "NVS camera, blocked or dirty",
+   "base": "NVS camera, blocked or dirty",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "液压不正常_列": {
+   "zh": "液压制动助力辅助工作不正常",
+   "en": "HBB malfunction",
+   "base": "HBB malfunction",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ETC交易成功": {
+   "zh": "ETC交易成功",
+   "en": "ETC transaction succeeded",
+   "base": "ETC transaction succeeded",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ETC交易失败": {
+   "zh": "ETC交易失败",
+   "en": "ETC transaction failed",
+   "base": "ETC transaction failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "激活ETC": {
+   "zh": "请激活ETC",
+   "en": "Please activate ETC",
+   "base": "Please activate ETC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "维修ETC": {
+   "zh": "请维修ETC",
+   "en": "Please repair ETC",
+   "base": "Please repair ETC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ETC故障": {
+   "zh": "ETC故障",
+   "en": "ETC failure",
+   "base": "ETC failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "IMMO线圈_列": {
+   "zh": "请将钥匙放入中央通道底部储物空间",
+   "en": "Please hold the key near IMMO coil",
+   "base": "Please hold the key near IMMO coil",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "预热中": {
+   "zh": "预热中",
+   "en": "Precharging",
+   "base": "Precharging",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "正在呼叫中...": {
+   "zh": "呼叫",
+   "en": "Calling",
+   "base": "Calling",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "TBOX故障轻": {
+   "zh": "网络故障\n请联系售后!",
+   "en": "Network fault\nService required!",
+   "base": "Network fault\nService required!",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "禁止上高压": {
+   "zh": "温度过低，禁止上高压",
+   "en": "Low temp\nUnable to ready",
+   "base": "Low temp\nUnable to ready",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "TBOX故障轻_列": {
+   "zh": "网络故障，请联系售后!",
+   "en": "Network fault, service required!",
+   "base": "Network fault, service required!",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "预热中请等待": {
+   "zh": "预热中 , 请等待",
+   "en": "Preheating,please wait",
+   "base": "Preheating,please wait",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "保持": {
+   "zh": "保持",
+   "en": "Keeping",
+   "base": "Keeping",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "换挡杆卡滞请检查": {
+   "zh": "换挡杆卡滞\n请检查",
+   "en": "Knob is clamp\nPlease check",
+   "base": "Knob is clamp\nPlease check",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "换挡杆卡滞请检查_列": {
+   "zh": "换挡杆卡滞，请检查",
+   "en": "Knob is clamp, please check",
+   "base": "Knob is clamp, please check",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "越野模式已退出": {
+   "zh": "郊游模式已退出",
+   "en": "OUTING exited",
+   "base": "OUTING exited",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "增程器里程": {
+   "zh": "增程里程",
+   "en": "REV ODO",
+   "base": "REV ODO",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "自加油行车电脑": {
+   "zh": "自加油起",
+   "en": "Since fueled",
+   "base": "Since fueled",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "总里程": {
+   "zh": "总里程",
+   "en": "ODO",
+   "base": "ODO",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "动力系统故障": {
+   "zh": "车辆异常，请靠边停车并尝试\n重启车辆或联系岚图交付中心",
+   "en": "Vehicle Anomaly, pull over\nand try to restart, and\ncontact the VOYAH dealer",
+   "base": "Vehicle Anomaly, pull over\nand try to restart, and\ncontact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "悬架维修": {
+   "zh": "空气悬架异常\n请联系岚图交付中心",
+   "en": "Air suspension abnormal,\ncontact the VOYAH dealer",
+   "base": "Air suspension abnormal,\ncontact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "悬架停车": {
+   "zh": "空气悬架故障，请靠边停车\n并联系岚图交付中心",
+   "en": "Air suspension failure,\npull over and contact the\nVOYAH dealer",
+   "base": "Air suspension failure,\npull over and contact the\nVOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "悬架维修_列": {
+   "zh": "空气悬架异常，请联系岚图交付中心",
+   "en": "Air suspension abnormal, contact the VOYAH dealer",
+   "base": "Air suspension abnormal, contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "悬架停车_列": {
+   "zh": "空气悬架故障，请靠边停车并联系岚图交付中心",
+   "en": "Air suspension failure, pull over and contact the VOYAH dealer",
+   "base": "Air suspension failure, pull over and contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "动力系统故障_列": {
+   "zh": "车辆异常，请靠边停车并尝试重启车辆或联系岚图交付中心",
+   "en": "Vehicle Anomaly, pull over and try to restart, and contact the VOYAH dealer",
+   "base": "Vehicle Anomaly, pull over and try to restart, and contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池充电回路故障": {
+   "zh": "低压蓄电池电压过低，请靠边停车\n并联系岚图交付中心",
+   "en": "12V battery voltage low,\npull over and contact the\nVOYAH dealer",
+   "base": "12V battery voltage low,\npull over and contact the\nVOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池充电回路故障_列": {
+   "zh": "低压蓄电池电压过低，请靠边停车，并联系岚图交付中心",
+   "en": "12V battery voltage low, pull over and contact the VOYAH dealer",
+   "base": "12V battery voltage low, pull over and contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "悬架一般故障": {
+   "zh": "空气悬架异常\n请联系岚图交付中心",
+   "en": "Air suspension abnormal,\ncontact the VOYAH dealer",
+   "base": "Air suspension abnormal,\ncontact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "悬架一般故障_列": {
+   "zh": "空气悬架异常，请联系岚图交付中心",
+   "en": "Air suspension abnormal, contact the VOYAH dealer",
+   "base": "Air suspension abnormal, contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夜视故障提示": {
+   "zh": "夜视系统故障，请及时检查相关设备",
+   "en": "Night vision system failure, please check the equipment",
+   "base": "Night vision system failure, please check the equipment",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "当前": {
+   "zh": "当前",
+   "en": "There are",
+   "base": "There are",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "关闭夜视查看菜单提示": {
+   "zh": "请关闭夜视以查看菜单",
+   "en": "In order to display NAVI\nNight vision needs to be turned off",
+   "base": "In order to display NAVI\nNight vision needs to be turned off",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "关闭夜视查看导航提示": {
+   "zh": "请关闭夜视以查看导航",
+   "en": "In order to operate menu\nNight vision needs to be turned off",
+   "base": "In order to operate menu\nNight vision needs to be turned off",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "系好安全带": {
+   "zh": "请手动释放电子手刹",
+   "en": "Release EPB manually ",
+   "base": "Release EPB manually ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "系好安全带_列": {
+   "zh": "请手动释放电子手刹",
+   "en": "Release EPB manually ",
+   "base": "Release EPB manually ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "温度过低注意路面结冰": {
+   "zh": "温度过低，注意路面结冰",
+   "en": "Low temperature\nMind icy roads",
+   "base": "Low temperature\nMind icy roads",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆异常重启": {
+   "zh": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
+   "en": "Vehicle Anomaly,\ntry to restart and contact\nthe VOYAH dealer",
+   "base": "Vehicle Anomaly,\ntry to restart and contact\nthe VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆线缆连接异常": {
+   "zh": "车辆线缆连接异常",
+   "en": "The connection of vehicle\ncables is abnormal",
+   "base": "The connection of vehicle\ncables is abnormal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆异常重启_列": {
+   "zh": "车辆异常，请尝试重启车辆或联系岚图交付中心",
+   "en": "Vehicle Anomaly, try to restart and contact the VOYAH dealer",
+   "base": "Vehicle Anomaly, try to restart and contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "空气悬架故障请联系岚图交付中心": {
+   "zh": "空气悬架故障\n请联系岚图交付中心",
+   "en": "Air suspension failure,\ncontact the VOYAH dealer",
+   "base": "Air suspension failure,\ncontact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "空气悬架故障请联系岚图交付中心_列": {
+   "zh": "空气悬架故障，请联系岚图交付中心",
+   "en": "Air suspension failure, contact the VOYAH dealer",
+   "base": "Air suspension failure, contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池电压过低请联系岚图交付中心": {
+   "zh": "低压蓄电池电压过低，请联\n系岚图交付中心",
+   "en": "12V battery voltage low\nContact the VOYAH dealer",
+   "base": "12V battery voltage low\nContact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池电压过低请联系岚图交付中心_列": {
+   "zh": "低压蓄电池电压过低，请联系岚图交付中心",
+   "en": "12V battery voltage low, contact the VOYAH dealer",
+   "base": "12V battery voltage low, contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆线缆连接异常_列": {
+   "zh": "车辆线缆连接异常",
+   "en": "The connection of vehicle cables is abnormal",
+   "base": "The connection of vehicle cables is abnormal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请尽快前往维修点": {
+   "zh": "请尽快前往维修点",
+   "en": "Repair the vehicle quickly",
+   "base": "Repair the vehicle quickly",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "故障": {
+   "zh": "个告警",
+   "en": "faults",
+   "base": "faults",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3801": {
+   "zh": "请注意前方",
+   "en": "Attention ahead",
+   "base": "Attention ahead",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3802": {
+   "zh": "请注意前方",
+   "en": "Attention ahead",
+   "base": "Attention ahead",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电池发生热失控": {
+   "zh": "电池故障，为确保安全\n请迅速离开车辆",
+   "en": "Battery fault, to ensure safety,\nleave the vehicle quickly",
+   "base": "Battery fault, to ensure safety,\nleave the vehicle quickly",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电池发生热失控_列": {
+   "zh": "电池故障，为确保安全，请迅速离开车辆",
+   "en": "Battery fault, to ensure safety, leave the vehicle quickly",
+   "base": "Battery fault, to ensure safety, leave the vehicle quickly",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电桩异常": {
+   "zh": "充电桩异常\n请下电后更换充电桩",
+   "en": "Abnormal charging pile, replace\nthe charging pile after power off",
+   "base": "Abnormal charging pile, replace\nthe charging pile after power off",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电桩不匹配": {
+   "zh": "充电桩不匹配\n请更换12V充电桩",
+   "en": "Charge pile mismatch, change\nto a 12V charging pile",
+   "base": "Charge pile mismatch, change\nto a 12V charging pile",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电桩不匹配_列": {
+   "zh": "充电桩不匹配，请更换12V充电桩",
+   "en": "Charge pile mismatch, change to a 12V charging pile",
+   "base": "Charge pile mismatch, change to a 12V charging pile",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电桩异常_列": {
+   "zh": "充电桩异常，请下电后更换充电桩",
+   "en": "Abnormal charging pile, replace the charging pile after power off",
+   "base": "Abnormal charging pile, replace the charging pile after power off",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "Trip A": {
+   "zh": "小计里程",
+   "en": "Trip.Rip",
+   "base": "Trip.Rip",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆锁定": {
+   "zh": "车辆已禁止启动\n请联系岚图服务中心",
+   "en": "Forbidden to start\nContact the VOYAH dealer",
+   "base": "Forbidden to start\nContact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电池发生热失控_IGNOFF": {
+   "zh": "电池故障，为确保安全\n请迅速离开车辆",
+   "en": "Battery fault, to ensure safety, leave the vehicle quickly",
+   "base": "Battery fault, to ensure safety, leave the vehicle quickly",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电桩不匹配_IGNOFF": {
+   "zh": "充电桩不匹配\n请更换12V充电桩",
+   "en": "Charge pile mismatch, change to a\n12V charging pile",
+   "base": "Charge pile mismatch, change to a\n12V charging pile",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请插好充电枪": {
+   "zh": "请插好充电枪",
+   "en": "Please plug in the charging gun",
+   "base": "Please plug in the charging gun",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请插好充电枪_列": {
+   "zh": "请插好充电枪",
+   "en": "Please plug in the charging gun",
+   "base": "Please plug in the charging gun",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3912": {
+   "zh": "紧急制动中",
+   "en": "Emergency brake assist active",
+   "base": "Emergency brake assist active",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3911": {
+   "zh": "紧急制动中",
+   "en": "Emergency brake assist active",
+   "base": "Emergency brake assist active",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3062": {
+   "zh": "电量不足\n导航已为您推荐前方服务区",
+   "en": "Low battery caution. \nNavigation recommends \nmotorway survices ahead.",
+   "base": "Low battery caution. \nNavigation recommends \nmotorway survices ahead.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3085_列": {
+   "zh": "自动紧急制动系统故障",
+   "en": "AEB function failure",
+   "base": "AEB function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3086_列": {
+   "zh": "前向碰撞预警故障",
+   "en": "FCW function failure",
+   "base": "FCW function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无法进入拖车模式": {
+   "zh": "无法进入拖车模式",
+   "en": "Unable to enter trailer mode",
+   "base": "Unable to enter trailer mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3700": {
+   "zh": "变道失败\n请立即控制车辆",
+   "en": "Take over immediately. \nLane change failed",
+   "base": "Take over immediately. \nLane change failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3700_1": {
+   "zh": "变道失败\n请立即控制车辆",
+   "en": "Take over immediately. \nLane change failed",
+   "base": "Take over immediately. \nLane change failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3706": {
+   "zh": "请立即控制车辆",
+   "en": "Please take over immediately",
+   "base": "Please take over immediately",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3708": {
+   "zh": "按键卡滞\n请立即控制车辆",
+   "en": "Take over immediately. \nBotton failed",
+   "base": "Take over immediately. \nBotton failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3709": {
+   "zh": "前摄像头遮挡\n请立即控制车辆",
+   "en": "Take over immediately. \nFront camera obstructed",
+   "base": "Take over immediately. \nFront camera obstructed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3710": {
+   "zh": "前雷达遮挡\n请立即控制车辆",
+   "en": "Take over immediately. \nFront radar obstructed",
+   "base": "Take over immediately. \nFront radar obstructed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3711": {
+   "zh": "系统故障\n请立即接管车辆",
+   "en": "Take over immediately. \nError. ",
+   "base": "Take over immediately. \nError. ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3712": {
+   "zh": "关联系统故障\n请立即控制车辆",
+   "en": "Take over immediately. \nADAS error. ",
+   "base": "Take over immediately. \nADAS error. ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3713": {
+   "zh": "电动助力转向系统故障\n请立即控制车辆",
+   "en": "Please control the steering \nwheel. EPS error. ",
+   "base": "Please control the steering \nwheel. EPS error. ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3803": {
+   "zh": "紧急车道保持触发",
+   "en": "Emergency lane keeping \nTriggered",
+   "base": "Emergency lane keeping \nTriggered",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3805": {
+   "zh": "紧急转向辅助触发",
+   "en": "Emergency Steering Assist \nTriggered",
+   "base": "Emergency Steering Assist \nTriggered",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3045": {
+   "zh": "请保持注意力并手扶方向盘",
+   "en": "Drive with caution. Hands on",
+   "base": "Drive with caution. Hands on",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3057": {
+   "zh": "请保持注意力并手扶方向盘",
+   "en": "Drive with caution. Hands on",
+   "base": "Drive with caution. Hands on",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3724": {
+   "zh": "无法进入匝道\n请立即控制车辆",
+   "en": "Take over please. \nEntering ramp failed.",
+   "base": "Take over please. \nEntering ramp failed.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3724_1": {
+   "zh": "无法进入匝道\n请立即控制车辆",
+   "en": "Take over please. \nEntering ramp failed.",
+   "base": "Take over please. \nEntering ramp failed.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3000": {
+   "zh": "即将向左变道",
+   "en": "Ready for the left lane \nchange",
+   "base": "Ready for the left lane \nchange",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3001": {
+   "zh": "即将向右变道",
+   "en": "Ready for the right lane \nchange",
+   "base": "Ready for the right lane \nchange",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3002": {
+   "zh": "打开左转向灯确认变道",
+   "en": "Please engage the left signal \nto confirm Lane change",
+   "base": "Please engage the left signal \nto confirm Lane change",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3003": {
+   "zh": "打开右转向灯确认变道",
+   "en": "Please engage the right \nsignal to confirm Lane \nchange",
+   "base": "Please engage the right \nsignal to confirm Lane \nchange",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3004": {
+   "zh": "正在向左变道",
+   "en": "Left lane change in progress",
+   "base": "Left lane change in progress",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3005": {
+   "zh": "正在向右变道",
+   "en": "Right lane change in \nprogress",
+   "base": "Right lane change in \nprogress",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3054": {
+   "zh": "变道取消，请关闭转向灯",
+   "en": "Lane change is Canceled, \nPlease turn off the turn \nsignal",
+   "base": "Lane change is Canceled, \nPlease turn off the turn \nsignal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3006": {
+   "zh": "变道已取消",
+   "en": "Lane change is Canceled",
+   "base": "Lane change is Canceled",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3082": {
+   "zh": "请先加速到20km/h以上\n再发起变道",
+   "en": "The minimum speed is 20 \nkm/h to activate lane change",
+   "base": "The minimum speed is 20 \nkm/h to activate lane change",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3008": {
+   "zh": "向左变道条件不满足\n变道取消",
+   "en": "Left lane change conditions \nare not met. \nLane change canceled",
+   "base": "Left lane change conditions \nare not met. \nLane change canceled",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3009": {
+   "zh": "向右变道条件不满足\n变道取消",
+   "en": "Right lane change \nconditions are not met. \nLane change canceled",
+   "base": "Right lane change \nconditions are not met. \nLane change canceled",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3902": {
+   "zh": "正在返回原车道，请注意安全",
+   "en": "Attention, returning to the \nego lane",
+   "base": "Attention, returning to the \nego lane",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3010": {
+   "zh": "正在返回原车道，请注意安全",
+   "en": "Attention, returning to the \nego lane",
+   "base": "Attention, returning to the \nego lane",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3083": {
+   "zh": "变道条件不满足，变道取消",
+   "en": "Lane change conditions are \nnot met. \nLane change canceled",
+   "base": "Lane change conditions are \nnot met. \nLane change canceled",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3052": {
+   "zh": "变道完成",
+   "en": "Lane change ",
+   "base": "Lane change ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3055": {
+   "zh": "变道功能发生故障，功能禁用",
+   "en": "Error, Lane change \nunavailable",
+   "base": "Error, Lane change \nunavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3013": {
+   "zh": "领航辅助已退出",
+   "en": "NOA off",
+   "base": "NOA off",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3015": {
+   "zh": "由于长时间未控制车辆\n本次驾驶周期不可用",
+   "en": "Hold to drive manually. \nFunction unavailable due to the long-time hands off.",
+   "base": "Hold to drive manually. \nFunction unavailable due to the long-time hands off.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3056": {
+   "zh": "领航辅助可开启",
+   "en": "NOA ready",
+   "base": "NOA ready",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3043": {
+   "zh": "踩下加速踏板\n系统不会主动减速",
+   "en": "Press the accelerator pedal. \nSystem won't decelerate.",
+   "base": "Press the accelerator pedal. \nSystem won't decelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3058": {
+   "zh": "踩下加速踏板\n系统不会控制减速",
+   "en": "Press the accelerator pedal. \nSystem won't decelerate.",
+   "base": "Press the accelerator pedal. \nSystem won't decelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3059": {
+   "zh": "领航辅助已开启",
+   "en": "NOA on",
+   "base": "NOA on",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3016": {
+   "zh": "前方将驶入匝道",
+   "en": "On-ramp approaching.",
+   "base": "On-ramp approaching.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3060": {
+   "zh": "即将进入匝道",
+   "en": "Ready for On-ramp",
+   "base": "Ready for On-ramp",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3061": {
+   "zh": "即将汇入主路",
+   "en": "Merging onto main road",
+   "base": "Merging onto main road",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3017": {
+   "zh": "连续驾驶超时\n导航已为您推荐前方服务区",
+   "en": "Drowsiness caution. \nNavigation recommends \nmotorway survices ahead.",
+   "base": "Drowsiness caution. \nNavigation recommends \nmotorway survices ahead.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3905": {
+   "zh": "驾驶辅助已退出\n请立即控制车辆",
+   "en": "Take over immediately. \nDriving Pilot off. ",
+   "base": "Take over immediately. \nDriving Pilot off. ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3018": {
+   "zh": "即将向左避让大车",
+   "en": "Turning left to avoid \noversized vehicle",
+   "base": "Turning left to avoid \noversized vehicle",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3019": {
+   "zh": "即将向右避让大车",
+   "en": "Turning right to avoid \noversized vehicle",
+   "base": "Turning right to avoid \noversized vehicle",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3021": {
+   "zh": "即将向左避让障碍物",
+   "en": "Turning left to avoid obstacle",
+   "base": "Turning left to avoid obstacle",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3022": {
+   "zh": "即将向右避让障碍物",
+   "en": "Turning right to avoid \nobstacle",
+   "base": "Turning right to avoid \nobstacle",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3020": {
+   "zh": "即将驶入快车道",
+   "en": "Merging into fast lane",
+   "base": "Merging into fast lane",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3023": {
+   "zh": "即将向左超车",
+   "en": "Overtaking on the left",
+   "base": "Overtaking on the left",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3024": {
+   "zh": "即将向右超车",
+   "en": "Overtaking on the right",
+   "base": "Overtaking on the right",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3063": {
+   "zh": "道路变窄，即将向左变道",
+   "en": "Road narrows. Turning left.",
+   "base": "Road narrows. Turning left.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3064": {
+   "zh": "道路变窄，即将向右变道",
+   "en": "Road narrows. Turning right.",
+   "base": "Road narrows. Turning right.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3053": {
+   "zh": "前车已起步",
+   "en": "Lead vehicle starts.",
+   "base": "Lead vehicle starts.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3065": {
+   "zh": "两侧摄像头有遮挡\n无法辅助变道",
+   "en": "Cameras obstructed. \nALC failed.",
+   "base": "Cameras obstructed. \nALC failed.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3067": {
+   "zh": "速度设置过高",
+   "en": "Set speed exceeds speed \nlimit",
+   "base": "Set speed exceeds speed \nlimit",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3068": {
+   "zh": "当前车速设置过高\n建议安全驾驶",
+   "en": "The set speed is high，\nsafety drving necessary",
+   "base": "The set speed is high，\nsafety drving necessary",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3026": {
+   "zh": "请先系好安全带",
+   "en": "Please fasten the seat belt",
+   "base": "Please fasten the seat belt",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3069": {
+   "zh": "请先松开刹车",
+   "en": "Please release the brake \npedal",
+   "base": "Please release the brake \npedal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3030": {
+   "zh": "驾驶辅助不可用",
+   "en": "Driving Pilot unavailable",
+   "base": "Driving Pilot unavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3070": {
+   "zh": "道路条件不满足，功能不可用",
+   "en": "Function unavailable. \nRoad conditions are not met.",
+   "base": "Function unavailable. \nRoad conditions are not met.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3031": {
+   "zh": "环境不满足，功能不可用",
+   "en": "Function unavailable. \nConditions are not met.",
+   "base": "Function unavailable. \nConditions are not met.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3071": {
+   "zh": "系统故障，驾驶辅助不可用",
+   "en": "Driving Pilot unavailable. \nSystem error.",
+   "base": "Driving Pilot unavailable. \nSystem error.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3806": {
+   "zh": "前方危险，请踩刹车",
+   "en": "Caution!  Brake!",
+   "base": "Caution!  Brake!",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3033": {
+   "zh": "正在识别车道中\n请先控制方向盘",
+   "en": "Hold steering wheel. Lane \nrecognizing in progress.",
+   "base": "Hold steering wheel. Lane \nrecognizing in progress.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3072": {
+   "zh": "远离大车中，请注意安全",
+   "en": "Caution. \nKeeping away from \noversized vehicle.",
+   "base": "Caution. \nKeeping away from \noversized vehicle.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3073": {
+   "zh": "附近有大车，请注意安全",
+   "en": "Caution.\nOversized vehicle nearby.",
+   "base": "Caution.\nOversized vehicle nearby.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3037": {
+   "zh": "已调整至限速",
+   "en": "Adjusted to speed limit.",
+   "base": "Adjusted to speed limit.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3074": {
+   "zh": "驾驶辅助暂不可用",
+   "en": "Driving Pilot temporarily unavailable",
+   "base": "Driving Pilot temporarily unavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3908": {
+   "zh": "错过匝道，功能已切换至ICA",
+   "en": "Missed ramp. \nSwitched to ICA mode.",
+   "base": "Missed ramp. \nSwitched to ICA mode.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3039": {
+   "zh": "转向灯控制变道未开启\n请手动变道",
+   "en": "Please manually steer. \nTLC off.",
+   "base": "Please manually steer. \nTLC off.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3078": {
+   "zh": "速度过高，请手动变道",
+   "en": "Please manually steer. \nToo fast.",
+   "base": "Please manually steer. \nToo fast.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3077": {
+   "zh": "速度过低，请手动变道",
+   "en": "Please manually steer. \nToo slow.",
+   "base": "Please manually steer. \nToo slow.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3040": {
+   "zh": "请先展开后视镜",
+   "en": "Please unfold mirrors.",
+   "base": "Please unfold mirrors.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3041": {
+   "zh": "打转向灯期间\n请先手动控制方向盘",
+   "en": "Please hold steering wheel \nbefore engage the turn \nsignal.",
+   "base": "Please hold steering wheel \nbefore engage the turn \nsignal.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3079": {
+   "zh": "小心急弯",
+   "en": "Caution. Dangerous bend.",
+   "base": "Caution. Dangerous bend.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3080": {
+   "zh": "驾驶辅助启动中",
+   "en": "Driving pilot loading.",
+   "base": "Driving pilot loading.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3081": {
+   "zh": "ICA功能未开启\n请先在设置项中打开",
+   "en": "ICA off. \nPlease access settings to enable ICA.",
+   "base": "ICA off. \nPlease access settings to enable ICA.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3050": {
+   "zh": "ACC功能不可用",
+   "en": "ACC unavailble.",
+   "base": "ACC unavailble.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3046": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3087_列": {
+   "zh": "紧急车道保持功能故障",
+   "en": "ELK function failure",
+   "base": "ELK function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3088_列": {
+   "zh": "紧急转向辅助功能故障",
+   "en": "ESA function failure",
+   "base": "ESA function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "271": {
+   "zh": "无法进入拖车模式",
+   "en": "Unable to enter trailer mode",
+   "base": "Unable to enter trailer mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3048": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3910": {
+   "zh": "摄像头被异物遮挡，请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3088": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3087": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3086": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3085": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3089": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3090": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3091": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3092": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3093": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3094": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3095": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3096": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3089_列": {
+   "zh": "自适应巡航功能故障",
+   "en": "ACC function failure",
+   "base": "ACC function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3090_列": {
+   "zh": "智能限速功能故障",
+   "en": "ISLC function failure",
+   "base": "ISLC function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3091_列": {
+   "zh": "智能巡航辅助功能故障",
+   "en": "ICA function failure",
+   "base": "ICA function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3092_列": {
+   "zh": "触发式变道辅助功能故障",
+   "en": "PLC function failure",
+   "base": "PLC function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3093_列": {
+   "zh": "前车驶离提醒功能故障",
+   "en": "FVSR function failure",
+   "base": "FVSR function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3094_列": {
+   "zh": "交通灯识别功能故障",
+   "en": "GLA function failure",
+   "base": "GLA function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3095_列": {
+   "zh": "交通标志识别功能故障",
+   "en": "TSR function failure",
+   "base": "TSR function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3096_列": {
+   "zh": "车道保持辅助功能故障",
+   "en": "LKA function failure",
+   "base": "LKA function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3076": {
+   "zh": "横向控制暂时退出\n可手转方向盘进行变道",
+   "en": "Please manually steer.  \nLateral control quit.",
+   "base": "Please manually steer.  \nLateral control quit.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "开始充电时间": {
+   "zh": "开始时间",
+   "en": "Start time",
+   "base": "Start time",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "结束充电时间": {
+   "zh": "结束时间",
+   "en": "End time",
+   "base": "End time",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "当前SOC": {
+   "zh": "当前电量",
+   "en": "SOC",
+   "base": "SOC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "目标SOC": {
+   "zh": "目标电量",
+   "en": "Target SOC",
+   "base": "Target SOC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "本次里程": {
+   "zh": "本次行驶",
+   "en": "Since started",
+   "base": "Since started",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "油量低，增程器无法启动": {
+   "zh": "增程器无法启动",
+   "en": "REV can't start",
+   "base": "REV can't start",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "270": {
+   "zh": "发动机无法启动\n请关注电量",
+   "en": "Engine can not start,\nplease check the battery",
+   "base": "Engine can not start,\nplease check the battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3066": {
+   "zh": "两侧雷达有遮挡\n无法辅助变道",
+   "en": "Radars obstructed. \nALC failed.",
+   "base": "Radars obstructed. \nALC failed.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3725": {
+   "zh": "无法进入匝道\n领航驾驶辅助已退出",
+   "en": "On-ramp failed. NOA quit.",
+   "base": "On-ramp failed. NOA quit.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3902_1": {
+   "zh": "正在返回原车道\n请注意安全",
+   "en": "Attention, returning to the \nego lane",
+   "base": "Attention, returning to the \nego lane",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3901": {
+   "zh": "摄像头被异物遮挡，请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3901_1": {
+   "zh": "摄像头被异物遮挡\n请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3804": {
+   "zh": "摄像头被异物遮挡，请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3804_1": {
+   "zh": "摄像头被异物遮挡\n请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3714": {
+   "zh": "车身摄像头/雷达遮挡\n请立即控制车辆",
+   "en": "Please control the steering \nwheel. Body camera/radar \nobstructed",
+   "base": "Please control the steering \nwheel. Body camera/radar \nobstructed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3414": {
+   "zh": "1000m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 1000m",
+   "base": "Ready to take over. \nNOA will quit after 1000m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3420": {
+   "zh": "400m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 400m",
+   "base": "Ready to take over. \nNOA will quit after 400m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3423": {
+   "zh": "100m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 100m",
+   "base": "Ready to take over. \nNOA will quit after 100m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3421": {
+   "zh": "300m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 300m",
+   "base": "Ready to take over. \nNOA will quit after 300m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3422": {
+   "zh": "200m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 200m",
+   "base": "Ready to take over. \nNOA will quit after 200m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3415": {
+   "zh": "900m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 900m",
+   "base": "Ready to take over. \nNOA will quit after 900m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3416": {
+   "zh": "800m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 800m",
+   "base": "Ready to take over. \nNOA will quit after 800m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3417": {
+   "zh": "700m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 700m",
+   "base": "Ready to take over. \nNOA will quit after 700m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3418": {
+   "zh": "600m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 600m",
+   "base": "Ready to take over. \nNOA will quit after 600m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3419": {
+   "zh": "500m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 500m",
+   "base": "Ready to take over. \nNOA will quit after 500m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3424": {
+   "zh": "50m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 50m",
+   "base": "Ready to take over. \nNOA will quit after 50m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3808": {
+   "zh": "摄像头被异物遮挡，请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3254": {
+   "zh": "50m后领航辅助将\n退出，请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 50m",
+   "base": "Ready to take over. \nNOA will quit after 50m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3288": {
+   "zh": "摄像头被异物遮挡，请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3711_1": {
+   "zh": "系统故障\n请立即接管车辆",
+   "en": "Take over immediately. \nError. ",
+   "base": "Take over immediately. \nError. ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3809": {
+   "zh": "雷达被异物覆盖，请清除",
+   "en": "Radars obstructed. \nKeep clear.",
+   "base": "Radars obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3809_1": {
+   "zh": "雷达被异物覆盖\n请清除",
+   "en": "Radars obstructed. \nKeep clear.",
+   "base": "Radars obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3808_1": {
+   "zh": "摄像头被异物遮挡\n请清除",
+   "en": "Cameras obstructed. \nKeep clear.",
+   "base": "Cameras obstructed. \nKeep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3097": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3097_列": {
+   "zh": "前方角雷达系统故障",
+   "en": "The front corner radar is error",
+   "base": "The front corner radar is error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3098_列": {
+   "zh": "智能远光灯功能故障",
+   "en": "IHBC function failure",
+   "base": "IHBC function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电功率": {
+   "zh": "充电功率",
+   "en": "Power",
+   "base": "Power",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3099": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3100": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3101": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3102": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3103": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3104": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3105": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3703": {
+   "zh": "领航辅助已退出\n请控制车辆",
+   "en": "Take over please. NOA Exit",
+   "base": "Take over please. NOA Exit",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3425": {
+   "zh": "领航辅助已退出\n请立即控制车辆",
+   "en": "NOA Exit, Please  control the \nsteering wheel",
+   "base": "NOA Exit, Please  control the \nsteering wheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3707": {
+   "zh": "领航辅助已退出\n请立即控制车辆",
+   "en": "Take over immediately.\nNOA Exit",
+   "base": "Take over immediately.\nNOA Exit",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3723": {
+   "zh": "领航辅助已退出\n请立即控制车辆",
+   "en": "NOA Exit, Please  control the \nsteering wheel",
+   "base": "NOA Exit, Please  control the \nsteering wheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3717": {
+   "zh": "路况复杂\n请手动汇入",
+   "en": "Road  condition \ncomplex. Hold\nsteering wheel and\ndrive to the major \nroad manually.",
+   "base": "Road  condition \ncomplex. Hold\nsteering wheel and\ndrive to the major \nroad manually.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3035": {
+   "zh": "车道巡航辅助已退出\n请控制车辆",
+   "en": "Take over please. \nICA Exit",
+   "base": "Take over please. \nICA Exit",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3807": {
+   "zh": "路况复杂，请手动\n变道进入匝道",
+   "en": "Road  condition \ncomplex. Hold \nsteering wheel to \ndrive manually.",
+   "base": "Road  condition \ncomplex. Hold \nsteering wheel to \ndrive manually.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3007": {
+   "zh": "请关闭转向开关",
+   "en": "Please turn off the\nturn switch",
+   "base": "Please turn off the\nturn switch",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3011": {
+   "zh": "当前车辆可跟随\n前车起步",
+   "en": "The state resumes to \nfollow the front \nvehicle.",
+   "base": "The state resumes to \nfollow the front \nvehicle.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3904": {
+   "zh": "当前为ICA状态\n领航辅助已退出",
+   "en": "ICA active. NOA Exit",
+   "base": "ICA active. NOA Exit",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3014": {
+   "zh": "当前为ICA状态\n领航辅助已退出",
+   "en": "ICA active. NOA Exit",
+   "base": "ICA active. NOA Exit",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3027": {
+   "zh": "请先挂前进挡",
+   "en": "Please switch to \nD(Drive) gear",
+   "base": "Please switch to \nD(Drive) gear",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3028": {
+   "zh": "请先释放电子驻车",
+   "en": "Please release the \nParking brake(EPB)",
+   "base": "Please release the \nParking brake(EPB)",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3029": {
+   "zh": "请先开启车身稳定系统",
+   "en": "Please enable the \nESP(Electronic \nStability Program)",
+   "base": "Please enable the \nESP(Electronic \nStability Program)",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3032": {
+   "zh": "自适应巡航已退出",
+   "en": "ACC Exit.",
+   "base": "ACC Exit.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3034": {
+   "zh": "车道巡航辅助已退出",
+   "en": "ICA Exit.",
+   "base": "ICA Exit.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3909": {
+   "zh": "无法进入匝道\n领航辅助已退出",
+   "en": "On-ramp failed. NOA Exit.",
+   "base": "On-ramp failed. NOA Exit.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3051": {
+   "zh": "陡坡缓降工作中\nACC无法激活",
+   "en": "HDC Actived, ACC\nunavailable",
+   "base": "HDC Actived, ACC\nunavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3915": {
+   "zh": "车道巡航辅助已退出\n请控制方向盘",
+   "en": "ICA Exit. Please Take \nover the steering \nwheel",
+   "base": "ICA Exit. Please Take \nover the steering \nwheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3155": {
+   "zh": "车道巡航辅助已退出\n请控制方向盘",
+   "en": "ICA Exit. Please Take over the steering wheel",
+   "base": "ICA Exit. Please Take over the steering wheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3915_1": {
+   "zh": "车道巡航辅助已退出\n请控制方向盘",
+   "en": "ICA Exit. Please Take over the steering wheel",
+   "base": "ICA Exit. Please Take over the steering wheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3029_1": {
+   "zh": "请先开启车身稳定系统",
+   "en": "Please enable the ESP(Electronic \nStability Program)",
+   "base": "Please enable the ESP(Electronic \nStability Program)",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3717_1": {
+   "zh": "路况复杂\n请手动汇入",
+   "en": "Road  condition complex. Hold steering \nwheel and drive to the major road manually.",
+   "base": "Road  condition complex. Hold steering \nwheel and drive to the major road manually.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3807_1": {
+   "zh": "路况复杂，请手动\n变道进入匝道",
+   "en": "Road  condition complex. Hold \nsteering wheel to drive manually.",
+   "base": "Road  condition complex. Hold \nsteering wheel to drive manually.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3011_1": {
+   "zh": "当前车辆可跟随\n前车起步",
+   "en": "The state resumes to follow the \nfront vehicle.",
+   "base": "The state resumes to follow the \nfront vehicle.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "57": {
+   "zh": "车辆故障\n请联系岚图交付中心",
+   "en": "Vehicle fault, and\ncontact the VOYAH dealer",
+   "base": "Vehicle fault, and\ncontact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "61": {
+   "zh": "车辆故障，请靠边停车\n并联系岚图交付中心",
+   "en": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
+   "base": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3407": {
+   "zh": "请轻微转动方向盘",
+   "en": "Apply slight turning\nforce to steering\nwheel",
+   "base": "Apply slight turning\nforce to steering\nwheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3715": {
+   "zh": "请轻微转动方向盘",
+   "en": "Apply slight turning force to steering wheel",
+   "base": "Apply slight turning force to steering wheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "57_列": {
+   "zh": "车辆故障，请联系岚图交付中心",
+   "en": "Vehicle fault, and contact the VOYAH dealer",
+   "base": "Vehicle fault, and contact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "手机遗忘车内": {
+   "zh": "手机遗忘在车上",
+   "en": "Please take away your \ncellphone",
+   "base": "Please take away your \ncellphone",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3048_列": {
+   "zh": "后方角雷达系统故障",
+   "en": "The rear corner radar is error",
+   "base": "The rear corner radar is error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电枪连": {
+   "zh": "电枪已连接，车辆\n不能启动",
+   "en": "Can't start for charging/\ndischarging connected",
+   "base": "Can't start for charging/\ndischarging connected",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电完成": {
+   "zh": "充电已完成",
+   "en": "Charging completed",
+   "base": "Charging completed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "续航": {
+   "zh": "当前续航",
+   "en": "Current range",
+   "base": "Current range",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "定时充电功能已激活": {
+   "zh": "预约充电已激活",
+   "en": "Scheduled charging",
+   "base": "Scheduled charging",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3042": {
+   "zh": "请注意路况",
+   "en": "Pay attention to the road\nconditions",
+   "base": "Pay attention to the road\nconditions",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3422_1": {
+   "zh": "200m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 200m",
+   "base": "Ready to take over. \nNOA will quit \nafter 200m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3423_1": {
+   "zh": "100m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 100m",
+   "base": "Ready to take over. \nNOA will quit \nafter 100m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3421_1": {
+   "zh": "300m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 300m",
+   "base": "Ready to take over. \nNOA will quit \nafter 300m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3420_1": {
+   "zh": "400m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 400m",
+   "base": "Ready to take over. \nNOA will quit \nafter 400m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3414_1": {
+   "zh": "1000m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 1000m",
+   "base": "Ready to take over. \nNOA will quit \nafter 1000m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3415_1": {
+   "zh": "900m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 900m",
+   "base": "Ready to take over. \nNOA will quit \nafter 900m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3416_1": {
+   "zh": "800m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 800m",
+   "base": "Ready to take over. \nNOA will quit \nafter 800m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3417_1": {
+   "zh": "700m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 700m",
+   "base": "Ready to take over. \nNOA will quit \nafter 700m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3418_1": {
+   "zh": "600m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 600m",
+   "base": "Ready to take over. \nNOA will quit \nafter 600m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3419_1": {
+   "zh": "500m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 500m",
+   "base": "Ready to take over. \nNOA will quit \nafter 500m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3424_1": {
+   "zh": "50m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit \nafter 50m",
+   "base": "Ready to take over. \nNOA will quit \nafter 50m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3414_shouye": {
+   "zh": "1000m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 1000m",
+   "base": "Ready to take over. \nNOA will quit after 1000m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3415_shouye": {
+   "zh": "900m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 900m",
+   "base": "Ready to take over. \nNOA will quit after 900m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3416_shouye": {
+   "zh": "800m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 800m",
+   "base": "Ready to take over. \nNOA will quit after 800m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3417_shouye": {
+   "zh": "700m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 700m",
+   "base": "Ready to take over. \nNOA will quit after 700m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3418_shouye": {
+   "zh": "600m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 600m",
+   "base": "Ready to take over. \nNOA will quit after 600m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3419_shouye": {
+   "zh": "500m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 500m",
+   "base": "Ready to take over. \nNOA will quit after 500m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3420_shouye": {
+   "zh": "400m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 400m",
+   "base": "Ready to take over. \nNOA will quit after 400m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3421_shouye": {
+   "zh": "300m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 300m",
+   "base": "Ready to take over. \nNOA will quit after 300m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3422_shouye": {
+   "zh": "200m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 200m",
+   "base": "Ready to take over. \nNOA will quit after 200m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3423_shouye": {
+   "zh": "100m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 100m",
+   "base": "Ready to take over. \nNOA will quit after 100m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3424_shouye": {
+   "zh": "50m后\n领航辅助将退出\n请立即控制车辆",
+   "en": "Ready to take over. \nNOA will quit after 50m",
+   "base": "Ready to take over. \nNOA will quit after 50m",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "91": {
+   "zh": "请停车左右打满舵并回正",
+   "en": "Please stop , turn left and right to \nfull rudder , return to alignment",
+   "base": "Please stop , turn left and right to \nfull rudder , return to alignment",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3025": {
+   "zh": "请先关好车门或引擎盖",
+   "en": "Please close the door\nor the engine hood.",
+   "base": "Please close the door\nor the engine hood.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "272": {
+   "zh": "动力电池电量低\n请踩制动踏板",
+   "en": "Power battery low\nPlease press brake pedal",
+   "base": "Power battery low\nPlease press brake pedal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "273": {
+   "zh": "发动机启动失败\n请尝试重新上电",
+   "en": "Engine failed to start,\nPlease try to power on again",
+   "base": "Engine failed to start,\nPlease try to power on again",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "274": {
+   "zh": "油量不足\n发动机无法启动",
+   "en": "Insuifficient fuel to start the Engine",
+   "base": "Insuifficient fuel to start the Engine",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "展车模式": {
+   "zh": "展车模式",
+   "en": "Exhibition mode",
+   "base": "Exhibition mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "3430": {
+   "zh": "请轻微转动方向盘",
+   "en": "Apply slight turning force to\nsteering wheel",
+   "base": "Apply slight turning force to\nsteering wheel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "61_列": {
+   "zh": "车辆故障，请靠边停车\n并联系岚图交付中心",
+   "en": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
+   "base": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "91_列": {
+   "zh": "请停车左右打满舵并回正",
+   "en": "Please stop , turn left and right to \nfull rudder , return to alignment",
+   "base": "Please stop , turn left and right to \nfull rudder , return to alignment",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ETC故障_列": {
+   "zh": "ETC故障",
+   "en": "ETC failure",
+   "base": "ETC failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "维修ETC_列": {
+   "zh": "请维修ETC",
+   "en": "Please repair ETC",
+   "base": "Please repair ETC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "激活ETC_列": {
+   "zh": "请激活ETC",
+   "en": "Please activate ETC",
+   "base": "Please activate ETC",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "洗涤液位低_列": {
+   "zh": "洗涤液位低",
+   "en": "Low washer fluid level",
+   "base": "Low washer fluid level",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "燃油不足_列": {
+   "zh": "请添加燃油",
+   "en": "Please refuel",
+   "base": "Please refuel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "天线故障_列": {
+   "zh": "低频天线故障",
+   "en": "Low frequency antenna failure",
+   "base": "Low frequency antenna failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "解锁按键失效_列": {
+   "zh": "解锁按键失效",
+   "en": "Unlock button failed",
+   "base": "Unlock button failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "P按键失效_列": {
+   "zh": "P按键失效",
+   "en": "P button failed",
+   "base": "P button failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳监测摄故障_列": {
+   "zh": "疲劳检测摄像头故障",
+   "en": "DMS camera failure",
+   "base": "DMS camera failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳监测摄遮挡_列": {
+   "zh": "疲劳检测摄像头遮挡",
+   "en": "DMS camera blocked",
+   "base": "DMS camera blocked",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳监测故障_列": {
+   "zh": "疲劳监测系统故障",
+   "en": "DMS system malfunction",
+   "base": "DMS system malfunction",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夜视系统故障_列": {
+   "zh": "夜视系统故障",
+   "en": "NVS failure",
+   "base": "NVS failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右倒灯故障_列": {
+   "zh": "右侧倒车灯故障",
+   "en": "Right reverse lamp failure",
+   "base": "Right reverse lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左倒灯故障_列": {
+   "zh": "左侧倒车灯故障",
+   "en": "Left reverse lamp failure",
+   "base": "Left reverse lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后刹车灯故障_列": {
+   "zh": "右后刹车灯故障",
+   "en": "RR brake lamp failure",
+   "base": "RR brake lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "高位刹车灯故障_列": {
+   "zh": "高位刹车灯故障",
+   "en": "High-mount stop lamp failure",
+   "base": "High-mount stop lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "尾门刹车灯故障_列": {
+   "zh": "尾门上刹车灯故障",
+   "en": "Tailgate brake lamp failure",
+   "base": "Tailgate brake lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后刹车灯故障_列": {
+   "zh": "左后刹车灯故障",
+   "en": "LR brake lamp failure",
+   "base": "LR brake lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右日行故障_列": {
+   "zh": "右前日间行车灯故障",
+   "en": "RF DRL failure",
+   "base": "RF DRL failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左日行故障_列": {
+   "zh": "左前日间行车灯故障",
+   "en": "LF DRL failure",
+   "base": "LF DRL failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "前中右位故障_列": {
+   "zh": "前部中间右侧位置灯故障",
+   "en": "Front Mid.'s RT pos. lamp failure",
+   "base": "Front Mid.'s RT pos. lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "前中左位故障_列": {
+   "zh": "前部中间左侧位置灯故障",
+   "en": "Front Mid.'s LT pos. lamp failure",
+   "base": "Front Mid.'s LT pos. lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后中转故障_列": {
+   "zh": "右后中侧转向灯故障",
+   "en": "RR / Mid. turn lamp failure",
+   "base": "RR / Mid. turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无钥匙启动_列": {
+   "zh": "无钥匙启动系统故障",
+   "en": "Keyless start system failure",
+   "base": "Keyless start system failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低速行人_列": {
+   "zh": "低速行人报警器故障",
+   "en": "VSP failure",
+   "base": "VSP failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "2级休息_列": {
+   "zh": "请注意休息",
+   "en": "Please have a rest",
+   "base": "Please have a rest",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后中位灯故障_列": {
+   "zh": "后部中间位置灯故障",
+   "en": "Rear Mid. position lamp failure",
+   "base": "Rear Mid. position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后转灯故障_列": {
+   "zh": "右后侧转向灯故障",
+   "en": "RR turn lamp failure",
+   "base": "RR turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后转灯故障_列": {
+   "zh": "左后侧转向灯故障",
+   "en": "LR turn lamp failure",
+   "base": "LR turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前转灯故障_列": {
+   "zh": "右前侧转向灯故障",
+   "en": "RF turn lamp failure",
+   "base": "RF turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前转灯故障_列": {
+   "zh": "左前侧转向灯故障",
+   "en": "LF turn lamp failure",
+   "base": "LF turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后雾灯故障_列": {
+   "zh": "右侧雾灯故障",
+   "en": "Right fog lamp failure",
+   "base": "Right fog lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后雾灯故障_列": {
+   "zh": "左侧雾灯故障",
+   "en": "Left fog lamp failure",
+   "base": "Left fog lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后中转故障_列": {
+   "zh": "左后中侧转向灯故障",
+   "en": "LR / Mid. turn lamp failure",
+   "base": "LR / Mid. turn lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后位灯故障_列": {
+   "zh": "右后位置灯故障",
+   "en": "RR position lamp failure",
+   "base": "RR position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后位灯故障_列": {
+   "zh": "左后位置灯故障",
+   "en": "RL position lamp failure",
+   "base": "RL position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前位灯故障_列": {
+   "zh": "前部右侧位置灯故障",
+   "en": "RF position lamp failure",
+   "base": "RF position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前位灯故障_列": {
+   "zh": "前部左侧位置灯故障",
+   "en": "LF position lamp failure",
+   "base": "LF position lamp failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右远光灯故障_列": {
+   "zh": "右侧远光灯故障",
+   "en": "Right high beam failure",
+   "base": "Right high beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左远光灯故障_列": {
+   "zh": "左侧远光灯故障",
+   "en": "Left high beam failure",
+   "base": "Left high beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右近光灯故障_列": {
+   "zh": "右侧近光灯故障",
+   "en": "Right low beam failure",
+   "base": "Right low beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左近光灯故障_列": {
+   "zh": "左侧近光灯故障",
+   "en": "Left low beam failure",
+   "base": "Left low beam failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "夹紧力不足_列": {
+   "zh": "夹紧力不足",
+   "en": "Insufficient clamping force",
+   "base": "Insufficient clamping force",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "EPB故障_列": {
+   "zh": "EPB驻车制动器故障",
+   "en": "EPB failure",
+   "base": "EPB failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎传感电量低_列": {
+   "zh": "右后轮胎传感器电池电量低",
+   "en": "RR TPMS low battery",
+   "base": "RR TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎传感器失效_列": {
+   "zh": "右后轮胎传感器失效",
+   "en": "RR TPMS failed",
+   "base": "RR TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后胎温高_列": {
+   "zh": "右后轮胎温过高",
+   "en": "RR tire temperature high",
+   "base": "RR tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎压力高_列": {
+   "zh": "右后轮胎压力过高",
+   "en": "RR tire pressure high",
+   "base": "RR tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎压力低_列": {
+   "zh": "右后轮胎压力过低",
+   "en": "RR tire pressure low",
+   "base": "RR tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右后轮胎漏气_列": {
+   "zh": "右后轮胎快速漏气",
+   "en": "A fast leak in RR tire",
+   "base": "A fast leak in RR tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎传感电量低_列": {
+   "zh": "左后轮胎传感器电池电量低",
+   "en": "LR TPMS low battery",
+   "base": "LR TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎传感器失效_列": {
+   "zh": "左后轮胎传感器失效",
+   "en": "LR TPMS failed",
+   "base": "LR TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后胎温高_列": {
+   "zh": "左后轮胎温过高",
+   "en": "LR tire temperature high",
+   "base": "LR tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎压力高_列": {
+   "zh": "左后轮胎压力过高",
+   "en": "LR tire pressure high",
+   "base": "LR tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎压力低_列": {
+   "zh": "左后轮胎压力过低",
+   "en": "LR tire pressure low",
+   "base": "LR tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左后轮胎漏气_列": {
+   "zh": "左后轮胎快速漏气",
+   "en": "A fast leak in LR tire",
+   "base": "A fast leak in LR tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎传感电量低_列": {
+   "zh": "右前轮胎传感器电池电量低",
+   "en": "RF TPMS low battery",
+   "base": "RF TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎传感器失效_列": {
+   "zh": "右前轮胎传感器失效",
+   "en": "RF TPMS failed",
+   "base": "RF TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前胎温高_列": {
+   "zh": "右前轮胎温过高",
+   "en": "RF tire temperature high",
+   "base": "RF tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎压力高_列": {
+   "zh": "右前轮胎压力过高",
+   "en": "RF tire pressure high",
+   "base": "RF tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎压力低_列": {
+   "zh": "右前轮胎压力过低",
+   "en": "RF tire pressure low",
+   "base": "RF tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前轮胎漏气_列": {
+   "zh": "右前轮胎快速漏气",
+   "en": "A fast leak in RF tire",
+   "base": "A fast leak in RF tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎传感电量低_列": {
+   "zh": "左前轮胎传感器电池电量低",
+   "en": "LF TPMS low battery",
+   "base": "LF TPMS low battery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎传感器失效_列": {
+   "zh": "左前轮胎传感器失效",
+   "en": "LF TPMS failed",
+   "base": "LF TPMS failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前胎温高_列": {
+   "zh": "左前轮胎温过高",
+   "en": "LF tire temperature high",
+   "base": "LF tire temperature high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎压力高_列": {
+   "zh": "左前轮胎压力过高",
+   "en": "LF tire pressure high",
+   "base": "LF tire pressure high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎压力低_列": {
+   "zh": "左前轮胎压力过低",
+   "en": "LF tire pressure low",
+   "base": "LF tire pressure low",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前轮胎漏气_列": {
+   "zh": "左前轮胎快速漏气",
+   "en": "A fast leak in LF tire",
+   "base": "A fast leak in LF tire",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "自动驻车故障_列": {
+   "zh": "自动驻车功能故障",
+   "en": "Autohold failure",
+   "base": "Autohold failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "坡道辅助故障_列": {
+   "zh": "坡道辅助功能故障",
+   "en": "HAC function failure",
+   "base": "HAC function failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "液压失效_列": {
+   "zh": "液压制动助力辅助失效",
+   "en": "HBB assistance failed",
+   "base": "HBB assistance failed",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "安全气囊故障_列": {
+   "zh": "安全气囊故障",
+   "en": "Airbag failure",
+   "base": "Airbag failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "助力系统故障_列": {
+   "zh": "助力系统故障",
+   "en": "EPS failure",
+   "base": "EPS failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "机油压力低_列": {
+   "zh": "机油压力低",
+   "en": "Low oil pressure",
+   "base": "Low oil pressure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "冷却液温度高_列": {
+   "zh": "冷却液温度高",
+   "en": "Coolant temp high",
+   "base": "Coolant temp high",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动液位低_列": {
+   "zh": "制动液位低报警",
+   "en": "Low brake fluid",
+   "base": "Low brake fluid",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3级休息_列": {
+   "zh": "请注意休息",
+   "en": "Please have a rest",
+   "base": "Please have a rest",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "钥匙不在车内_列": {
+   "zh": "钥匙不在车内",
+   "en": "Key not in car",
+   "base": "Key not in car",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车内找不到钥匙_列": {
+   "zh": "车内找不到钥匙",
+   "en": "Key not detected",
+   "base": "Key not detected",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车内找不到钥匙_IGNOFF": {
+   "zh": "车内找不到钥匙",
+   "en": "Key not detected",
+   "base": "Key not detected",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "IMMO线圈_IGNOFF": {
+   "zh": "请将钥匙放入中央通道底部\n储物空间",
+   "en": "Please hold the key near \nIMMO coil",
+   "base": "Please hold the key near \nIMMO coil",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无钥匙启动_IGNOFF": {
+   "zh": "无钥匙启动系统故障",
+   "en": "Keyless start system failure",
+   "base": "Keyless start system failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "钥匙车内_IGNOFF": {
+   "zh": "钥匙落在车内",
+   "en": "Key left in car",
+   "base": "Key left in car",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "钥匙电量低_IGNOFF": {
+   "zh": "钥匙电量低",
+   "en": "Low battery of key",
+   "base": "Low battery of key",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "天线故障_IGNOFF": {
+   "zh": "低频天线故障",
+   "en": "Low frequency antenna failure",
+   "base": "Low frequency antenna failure",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "手机遗忘车内_IGNOFF": {
+   "zh": "手机遗忘在车上",
+   "en": "Please take away your \ncellphone",
+   "base": "Please take away your \ncellphone",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆锁定_IGNOFF": {
+   "zh": "车辆已禁止启动\n请联系岚图服务中心",
+   "en": "Forbidden to start\nContact the VOYAH dealer",
+   "base": "Forbidden to start\nContact the VOYAH dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "升降屏工作异常_IGNOFF": {
+   "zh": "升降屏工作异常",
+   "en": "Retractable screen\nfunctioning abnormally",
+   "base": "Retractable screen\nfunctioning abnormally",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "升降屏保护模式_IGNOFF": {
+   "zh": "升降屏进入保护模式",
+   "en": "Retractable screen in \nprotected mode",
+   "base": "Retractable screen in \nprotected mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "温度过低禁止升降屏_IGNOFF": {
+   "zh": "温度过低\n禁止进行升降屏操作",
+   "en": "Low temp, retractable\nscreen is prohibited",
+   "base": "Low temp, retractable\nscreen is prohibited",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请插好充电枪_IGNOFF": {
+   "zh": "请插好充电枪",
+   "en": "Please plug in the charging gun",
+   "base": "Please plug in the charging gun",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3046_列": {
+   "zh": "ADAS系统故障",
+   "en": "ADAS system error",
+   "base": "ADAS system error",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3903": {
+   "zh": "可按“+”或踩加速踏板起步",
+   "en": "Click \"+\" button or briefly press the \naccelerator pedal to resume.",
+   "base": "Click \"+\" button or briefly press the \naccelerator pedal to resume.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3903_1": {
+   "zh": "可按“+”或\n踩加速踏板起步",
+   "en": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
+   "base": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3012": {
+   "zh": "巡航已暂停，可按“+”\n或踩加速踏板起步",
+   "en": "Cruise Control pause, click \"+\" button or \ntap the accelerator pedal to resume.",
+   "base": "Cruise Control pause, click \"+\" button or \ntap the accelerator pedal to resume.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3426": {
+   "zh": "速度过高，可下拨\n“-”一键调整车速",
+   "en": "Overspeed. Click \"-\" to \ndecelerate.",
+   "base": "Overspeed. Click \"-\" to \ndecelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3913_1": {
+   "zh": "速度过高，可下拨\n“-”一键调整车速",
+   "en": "Overspeed. Click \"-\" to \ndecelerate.",
+   "base": "Overspeed. Click \"-\" to \ndecelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3914_1": {
+   "zh": "速度过低\n可上拨“+”一键升速",
+   "en": "Lowpeed. Click \"+\" to \nacelerate.",
+   "base": "Lowpeed. Click \"+\" to \nacelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3903_2": {
+   "zh": "可按“+”或踩加速踏板起步",
+   "en": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
+   "base": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3084": {
+   "zh": "速度过低\n可上拨“+”一键升速",
+   "en": "Lowpeed. Click \"+\" to \nacelerate.",
+   "base": "Lowpeed. Click \"+\" to \nacelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3084_1": {
+   "zh": "速度过低\n可上拨“+”一键升速",
+   "en": "Lowpeed. Click \"+\" to \nacelerate.",
+   "base": "Lowpeed. Click \"+\" to \nacelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3267": {
+   "zh": "速度过低\n可上拨“+”一键升速",
+   "en": "Lowpeed. Click \"+\" to \nacelerate.",
+   "base": "Lowpeed. Click \"+\" to \nacelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3266": {
+   "zh": "速度过高，可下拨\n“-”一键调整车速",
+   "en": "Overspeed. Click \"-\" to \ndecelerate.",
+   "base": "Overspeed. Click \"-\" to \ndecelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "长按": {
+   "zh": "长按",
+   "en": "Hold",
+   "base": "Hold",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "重置": {
+   "zh": "重置",
+   "en": "to clear",
+   "base": "to clear",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3427": {
+   "zh": "速度过低\n可上拨“+”一键升速",
+   "en": "Lowpeed. Click \"+\" to \nacelerate.",
+   "base": "Lowpeed. Click \"+\" to \nacelerate.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3812_列": {
+   "zh": "前视摄像头被遮挡，ADAS功能受限，请开启除雾或雨刮",
+   "en": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
+   "base": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3298": {
+   "zh": "雷达被遮挡，请清理或等待恢复",
+   "en": "Radar blocked,Please clean or wait for recovery",
+   "base": "Radar blocked,Please clean or wait for recovery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3814_列": {
+   "zh": "前视摄像头被遮挡，ADAS功能受限，请开启除雾或雨刮",
+   "en": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
+   "base": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3813_列": {
+   "zh": "雷达被遮挡，请清理或等待恢复",
+   "en": "Radar blocked,Please clean or wait for recovery",
+   "base": "Radar blocked,Please clean or wait for recovery",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3808_列": {
+   "zh": "摄像头被异物遮挡，请清除",
+   "en": "Cameras obstructed. Keep clear.",
+   "base": "Cameras obstructed. Keep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3809_列": {
+   "zh": "雷达被异物覆盖，请清除",
+   "en": "Radars obstructed. Keep clear.",
+   "base": "Radars obstructed. Keep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3804_列": {
+   "zh": "摄像头被异物遮挡，请清除",
+   "en": "Cameras obstructed. Keep clear.",
+   "base": "Cameras obstructed. Keep clear.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3108": {
+   "zh": "远离大车中，请注意安全",
+   "en": "Caution. \nKeeping away from \noversized vehicle.",
+   "base": "Caution. \nKeeping away from \noversized vehicle.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3109": {
+   "zh": "附近有大车，请注意安全",
+   "en": "Caution.\nOversized vehicle nearby.",
+   "base": "Caution.\nOversized vehicle nearby.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3107": {
+   "zh": "可前往服务中心校准四轮定位\n参数提升车道居中控制体验",
+   "en": "Recommend four-wheel alignment\nto improve ICA performance",
+   "base": "Recommend four-wheel alignment\nto improve ICA performance",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3812": {
+   "zh": "前视摄像头被遮挡\nADAS功能受限",
+   "en": "Front Camera blocked. \nADAS function limited.",
+   "base": "Front Camera blocked. \nADAS function limited.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3289": {
+   "zh": "前视摄像头被遮挡\nADAS功能受限",
+   "en": "Front Camera blocked. \nADAS function limited.",
+   "base": "Front Camera blocked. \nADAS function limited.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3813": {
+   "zh": "雷达被遮挡\n请清理或等待恢复",
+   "en": "Radar blocked.Please\nclean or wait for recovery.",
+   "base": "Radar blocked.Please\nclean or wait for recovery.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3814": {
+   "zh": "前视摄像头被遮挡\nADAS功能受限",
+   "en": "Front Camera blocked. \nADAS function limited.",
+   "base": "Front Camera blocked. \nADAS function limited.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3234": {
+   "zh": "前视摄像头被遮挡\nADAS功能受限",
+   "en": "Front Camera blocked. \nADAS function limited.",
+   "base": "Front Camera blocked. \nADAS function limited.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3110": {
+   "zh": "小心锥桶",
+   "en": "Please care the Cone barrel",
+   "base": "Please care the Cone barrel",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3111": {
+   "zh": "小心锥桶,请立即控制车辆",
+   "en": "Please care the Cone barrel,\nTake over immediately",
+   "base": "Please care the Cone barrel,\nTake over immediately",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "276": {
+   "zh": "车辆电量过低，即将下电\n请及时充电",
+   "en": "Low Battery, Please charge immediately \nbefore vehicle powers down",
+   "base": "Low Battery, Please charge immediately \nbefore vehicle powers down",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆电量过低_IGNOFF": {
+   "zh": "车辆电量过低，即将下电\n请及时充电",
+   "en": "Low Battery, Please charge immediately before vehicle powers down",
+   "base": "Low Battery, Please charge immediately before vehicle powers down",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "281": {
+   "zh": "前视摄像头过温\n请开启前玻璃除雾",
+   "en": "Front Camera overheating, please turn on\nthe front windshield defogging function",
+   "base": "Front Camera overheating, please turn on\nthe front windshield defogging function",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "281_列": {
+   "zh": "摄像头过温请开前玻璃除雾，部分辅助驾驶功能受限",
+   "en": "Front Camera overheating,please turn on the front windshield defogging function,some driving,assistance functions are limited",
+   "base": "Front Camera overheating,please turn on the front windshield defogging function,some driving,assistance functions are limited",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "275": {
+   "zh": "N 挡行驶，请注意安全！",
+   "en": "Driving in N gear\nPlease pay attention!",
+   "base": "Driving in N gear\nPlease pay attention!",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "277": {
+   "zh": "请及时保养！",
+   "en": "Maintenance required!",
+   "base": "Maintenance required!",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "278_unit": {
+   "zh": "km",
+   "en": "km",
+   "base": "km",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "278": {
+   "zh": "距离下次保养",
+   "en": "Maintenance after ",
+   "base": "Maintenance after ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "279": {
+   "zh": "距离下次保养",
+   "en": "Maintenance after ",
+   "base": "Maintenance after ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "279_unit": {
+   "zh": "天",
+   "en": "day",
+   "base": "day",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "280": {
+   "zh": "距离下次保养",
+   "en": "Maintenance after ",
+   "base": "Maintenance after ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "280_unit": {
+   "zh": "天",
+   "en": "days",
+   "base": "days",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "282": {
+   "zh": "颗粒捕捉器堵塞，请前往专营店清理",
+   "en": "The particle trap is blocked\nVisit your dealer",
+   "base": "The particle trap is blocked\nVisit your dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "282_列": {
+   "zh": "颗粒捕捉器堵塞，请前往专营店清理",
+   "en": "The particle trap is blocked Visit your dealer",
+   "base": "The particle trap is blocked Visit your dealer",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "283": {
+   "zh": "车速过高，请小心驾驶",
+   "en": "Speed too fast, please drive carefully",
+   "base": "Speed too fast, please drive carefully",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "284": {
+   "zh": "请松开油门",
+   "en": "Please release the acceleator pedal",
+   "base": "Please release the acceleator pedal",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "285": {
+   "zh": "动态紧急制动功能激活",
+   "en": "CDP control active",
+   "base": "CDP control active",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3815_列": {
+   "zh": "部分辅助驾驶暂不可用",
+   "en": "ADAS unavailable",
+   "base": "ADAS unavailable",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3816": {
+   "zh": "该功能暂不可用，可尝试\n重启车辆或前往维修点",
+   "en": "Feature unavailable. \nPlease restart vehicle or \ncontact service center.",
+   "base": "Feature unavailable. \nPlease restart vehicle or \ncontact service center.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "286": {
+   "zh": "车辆长时间未充满电\n请尽快充满",
+   "en": "The vehicle has not been\nfully charged  for a long time,\nplease fully charge it ASAP",
+   "base": "The vehicle has not been\nfully charged  for a long time,\nplease fully charge it ASAP",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "287": {
+   "zh": "动力性能减弱\n请谨慎驾驶",
+   "en": "Power performance reduced.\nDrive with caution.",
+   "base": "Power performance reduced.\nDrive with caution.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "3049": {
+   "zh": "前方盲区报警类功能故障",
+   "en": "前方盲区报警类功能故障",
+   "base": "前方盲区报警类功能故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "被拖模式_列": {
+   "zh": "被拖模式",
+   "en": "被拖模式",
+   "base": "被拖模式",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "经济": {
+   "zh": "经济",
+   "en": "Eco.",
+   "base": "Eco.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "舒适": {
+   "zh": "舒适",
+   "en": "Comfort",
+   "base": "Comfort",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "高能": {
+   "zh": "高能",
+   "en": "Perf.",
+   "base": "Perf.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "郊游": {
+   "zh": "郊游",
+   "en": "Outing",
+   "base": "Outing",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "雪地": {
+   "zh": "雪地",
+   "en": "Snow",
+   "base": "Snow",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "个性化": {
+   "zh": "个性化",
+   "en": "Individual",
+   "base": "Individual",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "智能模式": {
+   "zh": "智能模式",
+   "en": "Smart",
+   "base": "Smart",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "纯电优先": {
+   "zh": "纯电优先",
+   "en": "EV first",
+   "base": "EV first",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "燃油优先": {
+   "zh": "燃油优先",
+   "en": "Fuel first",
+   "base": "Fuel first",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "保电模式": {
+   "zh": "保电模式",
+   "en": "Save",
+   "base": "Save",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "强制纯电": {
+   "zh": "强制纯电",
+   "en": "Forced EV",
+   "base": "Forced EV",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "挂车模式": {
+   "zh": "挂车模式",
+   "en": "TRAILER",
+   "base": "TRAILER",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "None": {
+   "zh": "None",
+   "en": "None",
+   "base": "None",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "拖车模式": {
+   "zh": "拖车模式",
+   "en": "Tow mode",
+   "base": "Tow mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "升级中…": {
+   "zh": "升级中…",
+   "en": "升级中…",
+   "base": "升级中…",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "light",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "开始升级…": {
+   "zh": "开始升级…",
+   "en": "开始升级…",
+   "base": "开始升级…",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "light",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "升级成功！": {
+   "zh": "升级成功！",
+   "en": "升级成功！",
+   "base": "升级成功！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "升级失败！": {
+   "zh": "升级失败！",
+   "en": "升级失败！",
+   "base": "升级失败！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "软件升级中…": {
+   "zh": "软件升级中…",
+   "en": "软件升级中…",
+   "base": "软件升级中…",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "light",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ACC系统故障": {
+   "zh": "ACC系统故障",
+   "en": "ACC系统故障",
+   "base": "ACC系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "AEB对车": {
+   "zh": "紧急制动辅助功能作用",
+   "en": "紧急制动辅助功能作用",
+   "base": "紧急制动辅助功能作用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "AEB对人": {
+   "zh": "紧急制动辅助功能作用",
+   "en": "紧急制动辅助功能作用",
+   "base": "紧急制动辅助功能作用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "AEB功能故障": {
+   "zh": "AEB功能故障",
+   "en": "AEB功能故障",
+   "base": "AEB功能故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "AEB功能故障_列": {
+   "zh": "AEB功能故障",
+   "en": "AEB功能故障",
+   "base": "AEB功能故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "AEB关闭": {
+   "zh": "AEB功能关闭",
+   "en": "AEB功能关闭",
+   "base": "AEB功能关闭",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "AEB开启": {
+   "zh": "AEB功能开启",
+   "en": "AEB功能开启",
+   "base": "AEB功能开启",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ALC 系统变道条件不满足": {
+   "zh": "变道条件不满足",
+   "en": "变道条件不满足",
+   "base": "变道条件不满足",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ALC 系统已启用": {
+   "zh": "车道不可用\n自动变道辅助已取消",
+   "en": "车道不可用\n自动变道辅助已取消",
+   "base": "车道不可用\n自动变道辅助已取消",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ASC工作ACC无法激活": {
+   "zh": "ASC工作中\nACC无法激活",
+   "en": "ASC工作中\nACC无法激活",
+   "base": "ASC工作中\nACC无法激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ASC工作AEB无法激活": {
+   "zh": "ASC工作中\nAEB无法激活",
+   "en": "ASC工作中\nAEB无法激活",
+   "base": "ASC工作中\nAEB无法激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ESC 关闭Pilot无法激活": {
+   "zh": "ESC关闭\nPilot无法激活",
+   "en": "ESC关闭\nPilot无法激活",
+   "base": "ESC关闭\nPilot无法激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ETC交易失败_列": {
+   "zh": "ETC交易失败",
+   "en": "ETC交易失败",
+   "base": "ETC交易失败",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "FCW对车": {
+   "zh": "请制动",
+   "en": "请制动",
+   "base": "请制动",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "FCW关闭": {
+   "zh": "FCW功能关闭",
+   "en": "FCW功能关闭",
+   "base": "FCW功能关闭",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "FCW开启": {
+   "zh": "FCW功能开启",
+   "en": "FCW功能开启",
+   "base": "FCW功能开启",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "HDC 已开启Pilot无法激活": {
+   "zh": "HDC激活\nPilot无法激活",
+   "en": "HDC激活\nPilot无法激活",
+   "base": "HDC激活\nPilot无法激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ISA故障": {
+   "zh": "ISA故障",
+   "en": "ISA故障",
+   "base": "ISA故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ISA故障_列": {
+   "zh": "ISA故障",
+   "en": "ISA故障",
+   "base": "ISA故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "ISA暂时不可用": {
+   "zh": "ISA暂时不可用",
+   "en": "ISA暂时不可用",
+   "base": "ISA暂时不可用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "Pilot激活条件不满足": {
+   "zh": "Pilot激活条件不满足",
+   "en": "Pilot激活条件不满足",
+   "base": "Pilot激活条件不满足",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "Pilot系统故障": {
+   "zh": "Pilot系统故障",
+   "en": "Pilot系统故障",
+   "base": "Pilot系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "Pilot系统故障_列": {
+   "zh": "Pilot系统故障",
+   "en": "Pilot系统故障",
+   "base": "Pilot系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "Pilot已激活": {
+   "zh": "Pilot已激活",
+   "en": "Pilot已激活",
+   "base": "Pilot已激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "Pilot已退出": {
+   "zh": "Pilot已退出",
+   "en": "Pilot已退出",
+   "base": "Pilot已退出",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "保养提醒": {
+   "zh": "距离下次保养",
+   "en": "距离下次保养",
+   "base": "距离下次保养",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "保养提醒_列": {
+   "zh": "距离下次保养",
+   "en": "距离下次保养",
+   "base": "距离下次保养",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "变道过程中请手握方向盘": {
+   "zh": "变道过程中\n请手握方向盘",
+   "en": "变道过程中\n请手握方向盘",
+   "base": "变道过程中\n请手握方向盘",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "踩油门起步": {
+   "zh": "起步时请踩油门\n或拨动          按键",
+   "en": "起步时请踩油门\n或拨动          按键",
+   "base": "起步时请踩油门\n或拨动          按键",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车道线不可用自动变道不成功": {
+   "zh": "进入自动变道辅助区域",
+   "en": "进入自动变道辅助区域",
+   "base": "进入自动变道辅助区域",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆故障请联系岚图交付中心": {
+   "zh": "车辆故障\n请联系岚图交付中心",
+   "en": "车辆故障\n请联系岚图交付中心",
+   "base": "车辆故障\n请联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆故障请联系岚图交付中心_列": {
+   "zh": "车辆故障，请联系岚图交付中心",
+   "en": "车辆故障，请联系岚图交付中心",
+   "base": "车辆故障，请联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆异常，请尝试重启车辆": {
+   "zh": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
+   "en": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
+   "base": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车辆异常，请尝试重启车辆_列": {
+   "zh": "车辆异常，请尝试重启车辆或联系岚图交付中心",
+   "en": "车辆异常，请尝试重启车辆或联系岚图交付中心",
+   "base": "车辆异常，请尝试重启车辆或联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "车速不在范围内ALC 系统不可用": {
+   "zh": "车速不在范围内\n自动变道辅助不可用",
+   "en": "车速不在范围内\n自动变道辅助不可用",
+   "base": "车速不在范围内\n自动变道辅助不可用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充/放电枪已连接无法释放": {
+   "zh": "充/放电枪已连接\n无法释放",
+   "en": "充/放电枪已连接\n无法释放",
+   "base": "充/放电枪已连接\n无法释放",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电故障": {
+   "zh": "充电故障",
+   "en": "充电故障",
+   "base": "充电故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电口盖开启侧滑门禁止动作": {
+   "zh": "充电口盖开启\n侧滑门禁止动作",
+   "en": "充电口盖开启\n侧滑门禁止动作",
+   "base": "充电口盖开启\n侧滑门禁止动作",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电口盖开启侧滑门禁止动作_列": {
+   "zh": "充电口盖开启，侧滑门禁止动作",
+   "en": "充电口盖开启，侧滑门禁止动作",
+   "base": "充电口盖开启，侧滑门禁止动作",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电口过温": {
+   "zh": "充电口温度异常\n请使用其他充电桩或检查充电口",
+   "en": "充电口温度异常\n请使用其他充电桩或检查充电口",
+   "base": "充电口温度异常\n请使用其他充电桩或检查充电口",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电口过温_IGNOFF": {
+   "zh": "充电口温度异常\n请使用其他充电桩或\n检查充电口",
+   "en": "充电口温度异常\n请使用其他充电桩或\n检查充电口",
+   "base": "充电口温度异常\n请使用其他充电桩或\n检查充电口",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "充电枪已连接无法换挡": {
+   "zh": "充电枪已连接，无法换挡",
+   "en": "充电枪已连接，无法换挡",
+   "base": "充电枪已连接，无法换挡",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "传感器故障无法开锁": {
+   "zh": "传感器故障，无法开锁！",
+   "en": "传感器故障，无法开锁！",
+   "base": "传感器故障，无法开锁！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "传感器故障无法开锁_IGNOFF": {
+   "zh": "传感器故障，无法开锁！",
+   "en": "传感器故障，无法开锁！",
+   "base": "传感器故障，无法开锁！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "传感器故障无法开锁_列": {
+   "zh": "传感器故障，无法开锁！",
+   "en": "传感器故障，无法开锁！",
+   "base": "传感器故障，无法开锁！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "当前SOC低于设置值": {
+   "zh": "当前SOC\n低于设置值",
+   "en": "当前SOC\n低于设置值",
+   "base": "当前SOC\n低于设置值",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "当前SOC低于设置值_下电": {
+   "zh": "当前SOC低于设置值",
+   "en": "当前SOC低于设置值",
+   "base": "当前SOC低于设置值",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低速紧急制动激活": {
+   "zh": "低速紧急制动激活",
+   "en": "低速紧急制动激活",
+   "base": "低速紧急制动激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低速紧急制动系统故障": {
+   "zh": "低速紧急制动系统故障",
+   "en": "低速紧急制动系统故障",
+   "base": "低速紧急制动系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低速紧急制动系统故障_列": {
+   "zh": "低速紧急制动系统故障",
+   "en": "低速紧急制动系统故障",
+   "base": "低速紧急制动系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池电压低": {
+   "zh": "低压蓄电池电压低，请靠边停车\n并联系岚图交付中心",
+   "en": "低压蓄电池电压低，请靠边停车\n并联系岚图交付中心",
+   "base": "低压蓄电池电压低，请靠边停车\n并联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池电压低，请联系岚图交付中心": {
+   "zh": "低压蓄电池电压低，请联\n系岚图交付中心",
+   "en": "低压蓄电池电压低，请联\n系岚图交付中心",
+   "base": "低压蓄电池电压低，请联\n系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池电压低，请联系岚图交付中心_列": {
+   "zh": "低压蓄电池电压低，请联系岚图交付中心",
+   "en": "低压蓄电池电压低，请联系岚图交付中心",
+   "base": "低压蓄电池电压低，请联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池电压低_列": {
+   "zh": "低压蓄电池电压低，请靠边停车，并联系岚图交付中心",
+   "en": "低压蓄电池电压低，请靠边停车，并联系岚图交付中心",
+   "base": "低压蓄电池电压低，请靠边停车，并联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "低压蓄电池电压低_下电": {
+   "zh": "低压蓄电池电压低\n请靠边停车，并联系岚图\n交付中心",
+   "en": "低压蓄电池电压低\n请靠边停车，并联系岚图\n交付中心",
+   "base": "低压蓄电池电压低\n请靠边停车，并联系岚图\n交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电机故障提示": {
+   "zh": "电机自检异常，请重新上下电",
+   "en": "电机自检异常，请重新上下电",
+   "base": "电机自检异常，请重新上下电",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电机故障信号失效提示": {
+   "zh": "电机自检异常，请重新上下电",
+   "en": "电机自检异常，请重新上下电",
+   "base": "电机自检异常，请重新上下电",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电子锁未上锁": {
+   "zh": "电子锁未上锁",
+   "en": "电子锁未上锁",
+   "base": "电子锁未上锁",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "电子锁未上锁_IGNOFF": {
+   "zh": "电子锁未上锁",
+   "en": "电子锁未上锁",
+   "base": "电子锁未上锁",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "动力电池低": {
+   "zh": "电池电量过低",
+   "en": "电池电量过低",
+   "base": "电池电量过低",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "动力电池低_列": {
+   "zh": "电池电量过低",
+   "en": "电池电量过低",
+   "base": "电池电量过低",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "动态紧急制动功能激活": {
+   "zh": "动态紧急制动功能激活",
+   "en": "动态紧急制动功能激活",
+   "base": "动态紧急制动功能激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "动态紧急制动功能激活_IGNOFF": {
+   "zh": "动态紧急制动功能激活",
+   "en": "动态紧急制动功能激活",
+   "base": "动态紧急制动功能激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "发动机无法启动": {
+   "zh": "发动机无法启动",
+   "en": "发动机无法启动",
+   "base": "发动机无法启动",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "放电枪已连接，车辆不能启动": {
+   "zh": "放电枪已连接\n车辆不能启动",
+   "en": "放电枪已连接\n车辆不能启动",
+   "base": "放电枪已连接\n车辆不能启动",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "放电枪已连接，无法换挡": {
+   "zh": "放电枪已连接，无法换挡",
+   "en": "放电枪已连接，无法换挡",
+   "base": "放电枪已连接，无法换挡",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "放电失败": {
+   "zh": "放电失败",
+   "en": "放电失败",
+   "base": "放电失败",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "放电停止": {
+   "zh": "放电停止",
+   "en": "放电停止",
+   "base": "放电停止",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "高压线缆连接异常": {
+   "zh": "高压线缆连接异常\n请联系岚图交付中心",
+   "en": "高压线缆连接异常\n请联系岚图交付中心",
+   "base": "高压线缆连接异常\n请联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "更换充电桩": {
+   "zh": "请更换12V辅源充电桩充电",
+   "en": "请更换12V辅源充电桩充电",
+   "base": "请更换12V辅源充电桩充电",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "更换充电桩_IGNOFF": {
+   "zh": "请更换13V辅源充电桩充电",
+   "en": "请更换13V辅源充电桩充电",
+   "base": "请更换13V辅源充电桩充电",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "挂车断开": {
+   "zh": "挂车模式已退出，ADAS、自动\n泊车、车身高度调节功能恢复使用",
+   "en": "挂车模式已退出，ADAS、自动\n泊车、车身高度调节功能恢复使用",
+   "base": "挂车模式已退出，ADAS、自动\n泊车、车身高度调节功能恢复使用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "挂车连接": {
+   "zh": "当前处于挂车模式，ADAS、自动泊车功\n能已禁用，车身将恢复并保持在标准高度",
+   "en": "当前处于挂车模式，ADAS、自动泊车功\n能已禁用，车身将恢复并保持在标准高度",
+   "base": "当前处于挂车模式，ADAS、自动泊车功\n能已禁用，车身将恢复并保持在标准高度",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "挂车模式，Poilt不可用": {
+   "zh": "当前处于挂车模式，Pilot功能不可用",
+   "en": "当前处于挂车模式，Pilot功能不可用",
+   "base": "当前处于挂车模式，Pilot功能不可用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "挂车节点丢失": {
+   "zh": "挂车功能故障\n请前往交付中心处理",
+   "en": "挂车功能故障\n请前往交付中心处理",
+   "base": "挂车功能故障\n请前往交付中心处理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "挂车节点丢失_列": {
+   "zh": "挂车功能故障，请前往交付中心处理",
+   "en": "挂车功能故障，请前往交付中心处理",
+   "base": "挂车功能故障，请前往交付中心处理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "超速提醒": {
+   "zh": "车速过高，请小心驾驶",
+   "en": "车速过高，请小心驾驶",
+   "base": "车速过高，请小心驾驶",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "挂入P挡失败": {
+   "zh": "挂入P挡失败",
+   "en": "挂入P挡失败",
+   "base": "挂入P挡失败",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后右尾灯位置灯故障": {
+   "zh": "后右尾灯位置灯故障",
+   "en": "后右尾灯位置灯故障",
+   "base": "后右尾灯位置灯故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后中尾灯位置灯1故障": {
+   "zh": "后中尾灯位置灯1故障",
+   "en": "后中尾灯位置灯1故障",
+   "base": "后中尾灯位置灯1故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后中尾灯位置灯1故障_列": {
+   "zh": "后中尾灯位置灯1故障",
+   "en": "后中尾灯位置灯1故障",
+   "base": "后中尾灯位置灯1故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后中尾灯位置灯2故障": {
+   "zh": "后中尾灯位置灯2故障",
+   "en": "后中尾灯位置灯2故障",
+   "base": "后中尾灯位置灯2故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后中尾灯位置灯2故障_列": {
+   "zh": "后中尾灯位置灯2故障",
+   "en": "后中尾灯位置灯2故障",
+   "base": "后中尾灯位置灯2故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "后左尾灯位置灯故障": {
+   "zh": "后左尾灯位置灯故障",
+   "en": "后左尾灯位置灯故障",
+   "base": "后左尾灯位置灯故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "换挡杆卡滞": {
+   "zh": "换挡杆卡滞",
+   "en": "换挡杆卡滞",
+   "base": "换挡杆卡滞",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "换挡杆卡滞_列": {
+   "zh": "换挡杆卡滞",
+   "en": "换挡杆卡滞",
+   "base": "换挡杆卡滞",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "换道辅助系统故障": {
+   "zh": "换道辅助系统故障",
+   "en": "换道辅助系统故障",
+   "base": "换道辅助系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "及时保养": {
+   "zh": "请及时保养！",
+   "en": "请及时保养！",
+   "base": "请及时保养！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "及时保养_列": {
+   "zh": "请及时保养！",
+   "en": "请及时保养！",
+   "base": "请及时保养！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "急弯行驶ALC 系统不可用": {
+   "zh": "急弯行驶\n自动变道辅助不可用",
+   "en": "急弯行驶\n自动变道辅助不可用",
+   "base": "急弯行驶\n自动变道辅助不可用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "加油口盖开启侧滑门禁止动作": {
+   "zh": "加油口盖开启\n侧滑门禁止动作",
+   "en": "加油口盖开启\n侧滑门禁止动作",
+   "base": "加油口盖开启\n侧滑门禁止动作",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "加油口盖开启侧滑门禁止动作_列": {
+   "zh": "加油口盖开启，侧滑门禁止动作",
+   "en": "加油口盖开启，侧滑门禁止动作",
+   "base": "加油口盖开启，侧滑门禁止动作",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "驾驶员接管ALC 系统已退出": {
+   "zh": "自动变道辅助已取消",
+   "en": "自动变道辅助已取消",
+   "base": "自动变道辅助已取消",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "紧急车道保持功能激活": {
+   "zh": "紧急车道保持功能激活",
+   "en": "紧急车道保持功能激活",
+   "base": "紧急车道保持功能激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "紧急转向功能激活": {
+   "zh": "紧急转向功能激活",
+   "en": "紧急转向功能激活",
+   "base": "紧急转向功能激活",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "紧握方向盘_LKA": {
+   "zh": "请握紧方向盘",
+   "en": "请握紧方向盘",
+   "base": "请握紧方向盘",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "紧握方向盘_LKA红色": {
+   "zh": "请握紧方向盘",
+   "en": "请握紧方向盘",
+   "base": "请握紧方向盘",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "进气栅格故障": {
+   "zh": "进气格栅故障",
+   "en": "进气格栅故障",
+   "base": "进气格栅故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "进气栅格故障_列": {
+   "zh": "进气格栅故障",
+   "en": "进气格栅故障",
+   "base": "进气格栅故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "颗粒捕捉器堵塞": {
+   "zh": "颗粒捕捉器堵塞，请前往专营店清理",
+   "en": "颗粒捕捉器堵塞，请前往专营店清理",
+   "base": "颗粒捕捉器堵塞，请前往专营店清理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "颗粒捕捉器堵塞_列": {
+   "zh": "颗粒捕捉器堵塞，请前往专营店清理",
+   "en": "颗粒捕捉器堵塞，请前往专营店清理",
+   "base": "颗粒捕捉器堵塞，请前往专营店清理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "空气悬架严重故障": {
+   "zh": "空气悬架严重故障\n请减速并靠边停车",
+   "en": "空气悬架严重故障\n请减速并靠边停车",
+   "base": "空气悬架严重故障\n请减速并靠边停车",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "空气悬架严重故障_列": {
+   "zh": "空气悬架故障，请靠边停车，并联系岚图交付中心",
+   "en": "空气悬架故障，请靠边停车，并联系岚图交付中心",
+   "base": "空气悬架故障，请靠边停车，并联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "雷达未标定": {
+   "zh": "雷达未标定",
+   "en": "雷达未标定",
+   "base": "雷达未标定",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "雷达未标定_列": {
+   "zh": "雷达未标定",
+   "en": "雷达未标定",
+   "base": "雷达未标定",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "雷达已关闭": {
+   "zh": "雷达已关闭",
+   "en": "雷达已关闭",
+   "base": "雷达已关闭",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "雷达遮挡请及时清理": {
+   "zh": "雷达遮挡，请及时清理",
+   "en": "雷达遮挡，请及时清理",
+   "base": "雷达遮挡，请及时清理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "雷达遮挡请及时清理_列": {
+   "zh": "雷达遮挡，请及时清理",
+   "en": "雷达遮挡，请及时清理",
+   "base": "雷达遮挡，请及时清理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "立即接管（ACC）": {
+   "zh": "请立即接管",
+   "en": "请立即接管",
+   "base": "请立即接管",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "立即接管（LKA）": {
+   "zh": "请立即接管",
+   "en": "请立即接管",
+   "base": "请立即接管",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "两侧驻车系统都故障": {
+   "zh": "驻车系统故障",
+   "en": "驻车系统故障",
+   "base": "驻车系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "两侧驻车系统都故障_列": {
+   "zh": "驻车系统故障",
+   "en": "驻车系统故障",
+   "base": "驻车系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "路面结冰": {
+   "zh": "温度较低，请注意路面结冰",
+   "en": "温度较低，请注意路面结冰",
+   "base": "温度较低，请注意路面结冰",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "您已超速": {
+   "zh": "您已超速",
+   "en": "您已超速",
+   "base": "您已超速",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "疲劳人脸_列": {
+   "zh": "疲劳检测摄像头未检测到人脸",
+   "en": "疲劳检测摄像头未检测到人脸",
+   "base": "疲劳检测摄像头未检测到人脸",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "坡度过大": {
+   "zh": "坡度过大",
+   "en": "坡度过大",
+   "base": "坡度过大",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "前方道路不可用ALC 系统已退出": {
+   "zh": "离开自动变道辅助区域",
+   "en": "离开自动变道辅助区域",
+   "base": "离开自动变道辅助区域",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请按+确认提速": {
+   "zh": "请确认加速",
+   "en": "请确认加速",
+   "base": "请确认加速",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请按–确认降速": {
+   "zh": "请确认减速",
+   "en": "请确认减速",
+   "base": "请确认减速",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请踩制动踏板": {
+   "zh": "动力电池电量低，请踩制动踏板",
+   "en": "动力电池电量低，请踩制动踏板",
+   "base": "动力电池电量低，请踩制动踏板",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请踩制动踏板_IGNOFF": {
+   "zh": "动力电池电量低，请踩制动踏板",
+   "en": "动力电池电量低，请踩制动踏板",
+   "base": "动力电池电量低，请踩制动踏板",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请挂前进挡": {
+   "zh": "请挂前进挡",
+   "en": "请挂前进挡",
+   "base": "请挂前进挡",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请拉起开关解除驻车": {
+   "zh": "请手动解除驻车！",
+   "en": "请手动解除驻车！",
+   "base": "请手动解除驻车！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请确认向右侧变道": {
+   "zh": "请确认是否向右侧变道",
+   "en": "请确认是否向右侧变道",
+   "base": "请确认是否向右侧变道",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请确认向左侧变道": {
+   "zh": "请确认是否向左侧变道",
+   "en": "请确认是否向左侧变道",
+   "base": "请确认是否向左侧变道",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请松电子手刹": {
+   "zh": "请松电子手刹",
+   "en": "请松电子手刹",
+   "base": "请松电子手刹",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请松开加速踏板": {
+   "zh": "请松开加速踏板",
+   "en": "请松开加速踏板",
+   "base": "请松开加速踏板",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请停车再换挡": {
+   "zh": "请停车再换挡",
+   "en": "请停车再换挡",
+   "base": "请停车再换挡",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "请系安全带": {
+   "zh": "请系安全带 ",
+   "en": "请系安全带 ",
+   "base": "请系安全带 ",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "上午": {
+   "zh": "上午",
+   "en": "上午",
+   "base": "上午",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "摄像头过温": {
+   "zh": "摄像头过温\nPilot部分功能暂不可用",
+   "en": "摄像头过温\nPilot部分功能暂不可用",
+   "base": "摄像头过温\nPilot部分功能暂不可用",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "摄像头未标定": {
+   "zh": "摄像头未标定",
+   "en": "摄像头未标定",
+   "base": "摄像头未标定",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "摄像头未标定_列": {
+   "zh": "摄像头未标定",
+   "en": "摄像头未标定",
+   "base": "摄像头未标定",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "摄像头遮挡请及时清理": {
+   "zh": "摄像头遮挡\n请及时清理",
+   "en": "摄像头遮挡\n请及时清理",
+   "base": "摄像头遮挡\n请及时清理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "摄像头遮挡请及时清理_列": {
+   "zh": "摄像头遮挡，请及时清理",
+   "en": "摄像头遮挡，请及时清理",
+   "base": "摄像头遮挡，请及时清理",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "手机遗忘车内_列": {
+   "zh": "手机遗忘在车上",
+   "en": "手机遗忘在车上",
+   "base": "手机遗忘在车上",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "停止双脚驾驶": {
+   "zh": "停止双脚驾驶！",
+   "en": "停止双脚驾驶！",
+   "base": "停止双脚驾驶！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无法进入定速巡航": {
+   "zh": "无法进入定速巡航",
+   "en": "无法进入定速巡航",
+   "base": "无法进入定速巡航",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无法上高压请插枪预热": {
+   "zh": "无法上高压，请插枪预热",
+   "en": "无法上高压，请插枪预热",
+   "base": "无法上高压，请插枪预热",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "无法上高压请插枪预热_列": {
+   "zh": "无法上高压，请插枪预热",
+   "en": "无法上高压，请插枪预热",
+   "base": "无法上高压，请插枪预热",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "下午": {
+   "zh": "下午",
+   "en": "下午",
+   "base": "下午",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "泄压失败无法开锁": {
+   "zh": "泄压失败，无法开锁！",
+   "en": "泄压失败，无法开锁！",
+   "base": "泄压失败，无法开锁！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "泄压失败无法开锁_IGNOFF": {
+   "zh": "泄压失败，无法开锁！",
+   "en": "泄压失败，无法开锁！",
+   "base": "泄压失败，无法开锁！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "泄压失败无法开锁_列": {
+   "zh": "泄压失败，无法开锁！",
+   "en": "泄压失败，无法开锁！",
+   "base": "泄压失败，无法开锁！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "蓄电池电量低": {
+   "zh": "蓄电池电量低",
+   "en": "蓄电池电量低",
+   "base": "蓄电池电量低",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "蓄电池电量低_列": {
+   "zh": "蓄电池电量低",
+   "en": "蓄电池电量低",
+   "base": "蓄电池电量低",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "巡航车速更改成功": {
+   "zh": "巡航车速更改成功",
+   "en": "巡航车速更改成功",
+   "base": "巡航车速更改成功",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "严重故障": {
+   "zh": "车辆故障，请靠边停车\n并联系岚图交付中心",
+   "en": "车辆故障，请靠边停车\n并联系岚图交付中心",
+   "base": "车辆故障，请靠边停车\n并联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "严重故障_列": {
+   "zh": "车辆故障，请靠边停车，并联系岚图交付中心",
+   "en": "车辆故障，请靠边停车，并联系岚图交付中心",
+   "base": "车辆故障，请靠边停车，并联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "钥匙车内_列": {
+   "zh": "钥匙落在车内",
+   "en": "钥匙落在车内",
+   "base": "钥匙落在车内",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右侧驻车系统故障": {
+   "zh": "驻车系统故障",
+   "en": "驻车系统故障",
+   "base": "驻车系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右侧驻车系统故障_列": {
+   "zh": "驻车系统故障",
+   "en": "驻车系统故障",
+   "base": "驻车系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前部中间位置灯故障": {
+   "zh": "右前部中间位置灯故障",
+   "en": "右前部中间位置灯故障",
+   "base": "右前部中间位置灯故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "右前部中间位置灯故障_列": {
+   "zh": "右前部中间位置灯故障",
+   "en": "右前部中间位置灯故障",
+   "base": "右前部中间位置灯故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动系统故障": {
+   "zh": "制动系统故障",
+   "en": "制动系统故障",
+   "base": "制动系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动系统故障_列": {
+   "zh": "制动系统故障",
+   "en": "制动系统故障",
+   "base": "制动系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动系统过热": {
+   "zh": "制动系统过热！",
+   "en": "制动系统过热！",
+   "base": "制动系统过热！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动系统过热_列": {
+   "zh": "制动系统过热！",
+   "en": "制动系统过热！",
+   "base": "制动系统过热！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动系统较热": {
+   "zh": "制动系统较热！",
+   "en": "制动系统较热！",
+   "base": "制动系统较热！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动系统较热_列": {
+   "zh": "制动系统较热！",
+   "en": "制动系统较热！",
+   "base": "制动系统较热！",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动液传感器故障": {
+   "zh": "制动液传感器故障",
+   "en": "制动液传感器故障",
+   "base": "制动液传感器故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "制动液传感器故障_列": {
+   "zh": "制动液传感器故障",
+   "en": "制动液传感器故障",
+   "base": "制动液传感器故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "智驾ICA降级为ACC": {
+   "zh": "车道线不可用\n居中控制暂时退出",
+   "en": "车道线不可用\n居中控制暂时退出",
+   "base": "车道线不可用\n居中控制暂时退出",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "主动加速": {
+   "zh": "驾驶员主动加速",
+   "en": "驾驶员主动加速",
+   "base": "驾驶员主动加速",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "主动减振器功能故障": {
+   "zh": "主动减振器功能故障",
+   "en": "主动减振器功能故障",
+   "base": "主动减振器功能故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "主动减振器功能故障_列": {
+   "zh": "主动减振器功能故障",
+   "en": "主动减振器功能故障",
+   "base": "主动减振器功能故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "驻车已解锁": {
+   "zh": "驻车已解锁",
+   "en": "驻车已解锁",
+   "base": "驻车已解锁",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "桩端异常": {
+   "zh": "桩端异常，请更换充电桩",
+   "en": "桩端异常，请更换充电桩",
+   "base": "桩端异常，请更换充电桩",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "桩端异常_IGNOFF": {
+   "zh": "桩端异常，请更换充电桩",
+   "en": "桩端异常，请更换充电桩",
+   "base": "桩端异常，请更换充电桩",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左侧驻车系统故障": {
+   "zh": "驻车系统故障",
+   "en": "驻车系统故障",
+   "base": "驻车系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左侧驻车系统故障_列": {
+   "zh": "驻车系统故障",
+   "en": "驻车系统故障",
+   "base": "驻车系统故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前部中间位置灯故障": {
+   "zh": "左前部中间位置灯故障",
+   "en": "左前部中间位置灯故障",
+   "base": "左前部中间位置灯故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "左前部中间位置灯故障_列": {
+   "zh": "左前部中间位置灯故障",
+   "en": "左前部中间位置灯故障",
+   "base": "左前部中间位置灯故障",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "PDCM下电请求_IGNOFF": {
+   "zh": "车辆电量过低，即将下电\n请立即充电",
+   "en": "车辆电量过低，即将下电\n请立即充电",
+   "base": "车辆电量过低，即将下电\n请立即充电",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "绝缘故障提示_列": {
+   "zh": "车辆异常，请靠边停车，并联系岚图交付中心",
+   "en": "车辆异常，请靠边停车，并联系岚图交付中心",
+   "base": "车辆异常，请靠边停车，并联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "绝缘故障提示": {
+   "zh": "车辆异常，请靠边停车\n并联系岚图交付中心",
+   "en": "车辆异常，请靠边停车\n并联系岚图交付中心",
+   "base": "车辆异常，请靠边停车\n并联系岚图交付中心",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "PDCM下电请求": {
+   "zh": "车辆电量过低，即将下电\n请立即充电",
+   "en": "车辆电量过低，即将下电\n请立即充电",
+   "base": "车辆电量过低，即将下电\n请立即充电",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "燃油里程": {
+   "zh": "燃油里程",
+   "en": "燃油里程",
+   "base": "燃油里程",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "运输模式": {
+   "zh": "运输模式",
+   "en": "运输模式",
+   "base": "运输模式",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "预热中，请等待": {
+   "zh": "预热中，请等待",
+   "en": "预热中，请等待",
+   "base": "预热中，请等待",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  },
+  "油电混合": {
+   "zh": "油电混合",
+   "en": "Hybrid mode",
+   "base": "Hybrid mode",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "point",
+    "kanzi-hmi-ignoffstate",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "升级成功!": {
+   "zh": "升级成功!",
+   "en": "Upgrade successful!",
+   "base": "Upgrade successful!",
+   "translation": "",
+   "apps": [
+    "light"
+   ]
+  },
+  "升级失败!": {
+   "zh": "升级失败!",
+   "en": "Upgrade failed!",
+   "base": "Upgrade failed!",
+   "translation": "",
+   "apps": [
+    "light"
+   ]
+  },
+  "油电混合_7": {
+   "zh": "油电混合",
+   "en": "Hybrid",
+   "base": "Hybrid",
+   "translation": "",
+   "apps": [
+    "point",
+    "kanzi-hmi-mainpoint"
+   ]
+  },
+  "3816_降屏": {
+   "zh": "该功能暂不可用，可尝试\n重启车辆或前往维修点",
+   "en": "Feature unavailable.Please restart\nvehicle or contact service center.",
+   "base": "Feature unavailable.Please restart\nvehicle or contact service center.",
+   "translation": "",
+   "apps": [
+    "gauge",
+    "kanzi-hmi-ignoffstate"
+   ]
+  }
+ }
+}

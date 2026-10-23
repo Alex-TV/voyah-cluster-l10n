@@ -22,17 +22,22 @@ class ThemeIndex:
     """Which bundles and text places belong to each theme, built from backup."""
 
     def __init__(self, backup_dir, slot='english', template='russian'):
+        self.backup_dir = backup_dir
         self.slot = slot
         self.themes = {}                     # theme -> [bundle_id, ...]
         self.keys = {}                       # theme -> {key, ...}
         self.stock = {}                      # bundle_id -> {key: stock-template text}
         self.source = {}                     # key -> (zh, en) for display
+        self._paths = {}                     # bundle_id -> backup path
+        self._langs = set()                  # locale names available in bundles
         for name, path in iter_bundles(backup_dir):
             b = kzb.Bundle(open(path, 'rb').read(), name)
             if not b.locale(slot):
                 continue
             th, bid = theme_of(name), bundle_id(name)
             self.themes.setdefault(th, []).append(bid)
+            self._paths[bid] = path
+            self._langs.update(b.locale_names)
             tpl = b.locale(template) or b.locale(slot)
             self.stock[bid] = {k: kzb.strip_prefix(v) for k, v in b.read_table(tpl)}
             zh = {k: kzb.strip_prefix(v) for k, v in b.read_table(b.locale('chinese'))} \
@@ -42,6 +47,43 @@ class ThemeIndex:
                     continue
                 self.keys.setdefault(th, set()).add(key)
                 self.source.setdefault(key, (zh.get(key, ''), kzb.strip_prefix(value)))
+
+    def languages(self):
+        """Locale names present in the bundles, for the "fill from" picker."""
+        skip = {'neutral'}
+        return sorted(n for n in self._langs if n not in skip)
+
+    def fill_from_language(self, project, lang, theme=None, only_empty=True):
+        """Seed the translation column from a stock language in the bundles.
+
+        theme=None fills the default translation; a theme id fills that theme's
+        override.  With only_empty, existing values are kept.  Returns a count.
+        """
+        bids = self.bundles_of(theme) if theme else list(self._paths)
+        filled = 0
+        for bid in bids:
+            path = self._paths.get(bid)
+            if not path:
+                continue
+            b = kzb.Bundle(open(path, 'rb').read(), bid)
+            loc = b.locale(lang)
+            if loc is None:
+                continue
+            for key, value in b.read_table(loc):
+                if not kzb.is_text(value) or key not in project.entries:
+                    continue
+                text = kzb.strip_prefix(value)
+                if theme:
+                    cur, _ = self.effective(project, key, theme)
+                    if only_empty and cur:
+                        continue
+                    self.set_theme_text(project, key, theme, text)
+                else:
+                    if only_empty and project.entries[key].translation:
+                        continue
+                    project.entries[key].translation = text
+                filled += 1
+        return filled
 
     def theme_order(self):
         """Common first, then numeric themes in order."""
