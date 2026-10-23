@@ -11,8 +11,9 @@ import shutil
 class CarConfig:
     def __init__(self, **kw):
         g = kw.get
-        #: adb executable; found on PATH or under ANDROID_HOME if not given.
-        self.adb = g('adb') or _find_adb()
+        #: adb executable; a given path is used only if it is a real file,
+        #: otherwise (empty, or a stale folder path) adb is auto-discovered.
+        self.adb = _resolve_adb(g('adb'))
         #: QNX guest address on the MM-side network, and its sshd port.
         self.qnx_ip = g('qnx_ip', '172.16.104.41')
         self.qnx_ssh_port = int(g('qnx_ssh_port', 22))
@@ -28,6 +29,19 @@ class CarConfig:
         self.hook_path = g('hook_path', '/var/devtest.sh')
         self.authorized_keys = g('authorized_keys', '/var/authorized_keys')
         self.connect_timeout = int(g('connect_timeout', 20))
+
+
+def _resolve_adb(given):
+    if given:
+        if os.path.isfile(given):
+            return given
+        if os.path.isdir(given):                      # a folder: look inside it
+            exe = 'adb.exe' if os.name == 'nt' else 'adb'
+            for sub in (exe, os.path.join('platform-tools', exe)):
+                cand = os.path.join(given, sub)
+                if os.path.isfile(cand):
+                    return cand
+    return _find_adb()
 
 
 def _find_adb():
