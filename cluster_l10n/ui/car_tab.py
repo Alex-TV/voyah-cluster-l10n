@@ -12,6 +12,7 @@ from PyQt5.QtWidgets import (QCheckBox, QGridLayout, QGroupBox, QHBoxLayout, QLa
 from ..car.cluster import Cluster
 from ..car.connection import Connection
 from ..core.build import build as build_bundles
+from .progress import ProgressDialog
 from .workers import CarWorker
 
 
@@ -75,6 +76,23 @@ class CarTab(QWidget):
         self.worker.failed.connect(self._on_failed)
         self.worker.done.connect(lambda r: self._on_done(r, on_done))
         self.worker.start()
+
+    def _run_modal(self, fn, title, warning, on_done):
+        """Run on a worker behind a modal, non-closable progress dialog."""
+        dlg = ProgressDialog(title, warning, self)
+        self.worker = CarWorker(fn)
+        result = {}
+        self.worker.log.connect(dlg.on_log)
+        self.worker.log.connect(self._log)
+        self.worker.done.connect(lambda r: (result.setdefault('ok', r), dlg.finish(True)))
+        self.worker.failed.connect(lambda m: (result.setdefault('err', m), dlg.finish(False)))
+        self.worker.start()
+        dlg.exec_()
+        if 'err' in result:
+            self._log('ОШИБКА: ' + result['err'])
+            QMessageBox.critical(self, 'Ошибка', result['err'])
+        elif on_done:
+            on_done(result['ok'])
 
     def _on_failed(self, msg):
         self._busy(False)
@@ -143,9 +161,12 @@ class CarTab(QWidget):
             return
 
         def body(cl, log):
-            pulled = cl.backup(backup)
-            return 'Бэкап: %d бандлов -> %s' % (len(pulled), backup)
-        self._run(self._with_cluster(body), lambda m: (self._log(m), self.on_status()))
+            pulled = cl.backup(backup, progress=log)
+            return len(pulled)
+        self._run_modal(self._with_cluster(body),
+                        'Бэкап оригиналов',
+                        'Идёт скачивание оригиналов с приборки. Не закрывайте окно.',
+                        lambda n: self._log('Бэкап: %d бандлов -> %s' % (n, backup)))
 
     def on_pull(self):
         backup = self._need('backup_dir', 'папку бэкапа')
@@ -156,7 +177,10 @@ class CarTab(QWidget):
 
         def body(cl, log):
             return cl.pull_current(backup, project, progress=log)
-        self._run(self._with_cluster(body), self._after_pull)
+        self._run_modal(self._with_cluster(body),
+                        'Получить состояние приборки',
+                        'Идёт чтение текущего состояния с приборки. Не закрывайте окно.',
+                        self._after_pull)
 
     def _after_pull(self, n):
         self._log('Загружено текущее состояние: %d значений.' % n)
@@ -194,9 +218,12 @@ class CarTab(QWidget):
             return
 
         def body(cl, log):
-            staged = cl.install(built)
-            return staged
-        self._run(self._with_cluster(body), self._after_install)
+            return cl.install(built, progress=log)
+        self._run_modal(self._with_cluster(body),
+                        'Загрузка на приборку',
+                        'Идёт загрузка бандлов на приборку. НЕ ЗАКРЫВАЙТЕ окно — '
+                        'прерывание может повредить файлы на приборке.',
+                        self._after_install)
 
     def _after_install(self, staged):
         self._log('Загружено %d бандлов.' % len(staged))

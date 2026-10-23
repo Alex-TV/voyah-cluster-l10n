@@ -105,22 +105,24 @@ class Cluster:
 
     # --- backup -----------------------------------------------------------
 
-    def backup(self, backup_dir, names=None):
+    def backup(self, backup_dir, names=None, progress=None):
         """Pull the pristine originals into `backup_dir` (read-only reference).
 
         Pulls from /var/stock_pristine, which holds the untouched bundles even
-        when the live theme files are already patched.
+        when the live theme files are already patched.  Files already present
+        with a matching md5 are not transferred again.
         """
         if not self.has_pristine():
             raise CarError('cluster has no pristine originals (%s is empty); cannot '
                            'make a trustworthy backup' % self.cfg.pristine_dir)
         os.makedirs(backup_dir, exist_ok=True)
         out, _, _ = self.conn.run('ls %s/*.kzb' % _q(self.cfg.pristine_dir))
+        remotes = [r for r in out.split() if not names or posixpath.basename(r) in names]
         pulled = []
-        for remote in out.split():
+        for i, remote in enumerate(remotes, 1):
             base = posixpath.basename(remote)       # already prefixed (0-gauge_normal.kzb)
-            if names and base not in names:
-                continue
+            if progress:
+                progress('скачиваю %d/%d: %s' % (i, len(remotes), base))
             local = os.path.join(backup_dir, base)
             want = self.live_md5_of(remote)
             if os.path.exists(local) and want and _md5(open(local, 'rb').read()) == want:
@@ -186,27 +188,48 @@ class Cluster:
 
     # --- install / restore ------------------------------------------------
 
-    def install(self, built_dir, names=None, restart=True):
-        """Stage built bundles in /var/patches and copy them into the themes."""
+    def install(self, built_dir, names=None, restart=True, progress=None):
+        """Stage built bundles in /var/patches and copy them into the themes.
+
+        Bundles whose live copy already matches the built one are skipped, so a
+        repeat install transfers nothing.  `progress` is called with a line per
+        bundle so a dialog can show what is happening.
+        """
         if not self.access_ok():
             raise CarError('no boot hook / key on the cluster; run access setup first')
+        files = [n for n in sorted(os.listdir(built_dir))
+                 if n.endswith('.kzb') and not (names and n not in names)]
         self.conn.run('mount -u -o rw /')
-        staged = []
-        for name in sorted(os.listdir(built_dir)):
-            if not name.endswith('.kzb') or (names and name not in names):
-                continue
+        staged, sent = [], 0
+        for i, name in enumerate(files, 1):
             data = open(os.path.join(built_dir, name), 'rb').read()
+            want = _md5(data)
+            if self.live_md5(name) == want:
+                if progress:
+                    progress('уже установлено %d/%d: %s' % (i, len(files), name))
+                staged.append(name)
+                continue
+            # SAFETY: never install a bundle of a different size than the one
+            # it replaces — the .kzb format uses absolute offsets, so a size
+            # change breaks the cluster.
+            tp = theme_path(self.cfg, name)
+            if self.conn.exists(tp) and self.conn.file_size(tp) != len(data):
+                raise CarError('%s has a different size than the cluster original — '
+                               'refusing to install (would break the cluster)' % name)
+            if progress:
+                progress('загружаю %d/%d: %s' % (i, len(files), name))
             pp = patch_path(self.cfg, name)
             self.conn.run('mkdir -p %s' % _q(posixpath.dirname(pp)))
             self.conn.put_bytes(data, pp)
-            remote_md5 = self.live_md5_of(pp)
-            if remote_md5 != _md5(data):
-                raise CarError('upload of %s verified wrong (%s != %s)'
-                               % (name, remote_md5, _md5(data)))
+            if self.live_md5_of(pp) != want:
+                raise CarError('upload of %s verified wrong' % name)
             self.conn.run('cp -f %s %s' % (_q(pp), _q(theme_path(self.cfg, name))))
             staged.append(name)
+            sent += 1
         self.conn.run('sync')
-        if restart:
+        if restart and sent:
+            if progress:
+                progress('перезапускаю приложения приборки…')
             self.restart_apps()
         return staged
 

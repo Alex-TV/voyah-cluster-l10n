@@ -57,12 +57,32 @@ else
         else
             dst="/usr/share/theme/$dir/$name"
         fi
-        if [ -f "$dst" ]; then
-            cp -f "$src" "$dst" 2>&1
-            echo "installed $dst rc=$? size=$(wc -c < $dst)"
-        else
-            echo "нет целевого файла $dst - пропуск"
+        pristine="/var/stock_pristine/$dir-$name"
+
+        # SAFETY: a patch must be a valid bundle of EXACTLY the original size.
+        # The .kzb format uses absolute offsets, so a wrong size breaks the
+        # cluster.  Refuse to copy anything that fails these checks.
+        if [ ! -f "$dst" ]; then
+            echo "skip $dst - нет целевого файла"
+            continue
         fi
+        magic=$(dd if="$src" bs=4 count=1 2>/dev/null)
+        case "$magic" in
+            .KZB*|KZBF*) : ;;
+            *) echo "skip $src - не бандл (magic='$magic')"; continue ;;
+        esac
+        sz=$(wc -c < "$src")
+        if [ -f "$pristine" ]; then
+            ref=$(wc -c < "$pristine"); refname="оригинала"
+        else
+            ref=$(wc -c < "$dst"); refname="текущего"
+        fi
+        if [ "$sz" != "$ref" ]; then
+            echo "skip $src - размер $sz != $ref ($refname) - НЕ ставим, защита"
+            continue
+        fi
+        cp -f "$src" "$dst" 2>&1
+        echo "installed $dst rc=$? size=$(wc -c < $dst)"
     done
     sync
 fi
