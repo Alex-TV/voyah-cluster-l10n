@@ -11,7 +11,7 @@
    "zh": "车内找不到钥匙",
    "en": "Key not detected",
    "base": "Key not detected",
-   "translation": "",
+   "translation": "Ключ не обнаружен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -21,7 +21,7 @@
    "zh": "防盗认证失败\n无法ready",
    "en": "Anti-theft authentication \nfailed,unable to ready",
    "base": "Anti-theft authentication \nfailed,unable to ready",
-   "translation": "",
+   "translation": "Ошибка иммобилайзера\nЗапуск невозможен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -31,7 +31,7 @@
    "zh": "请将钥匙放入中央通道底部\n储物空间",
    "en": "Please hold the key near \nIMMO coil",
    "base": "Please hold the key near \nIMMO coil",
-   "translation": "",
+   "translation": "Положите ключ в нишу\nна центральной консоли",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -41,7 +41,7 @@
    "zh": "钥匙不在车内",
    "en": "Key not in car",
    "base": "Key not in car",
-   "translation": "",
+   "translation": "Ключа нет в салоне",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -91,7 +91,7 @@
    "zh": "助力系统故障",
    "en": "EPS failure",
    "base": "EPS failure",
-   "translation": "",
+   "translation": "Неисправность ЭУР",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -101,7 +101,7 @@
    "zh": "被拖模式",
    "en": "Tow mode",
    "base": "Tow mode",
-   "translation": "",
+   "translation": "Буксировка",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -111,7 +111,7 @@
    "zh": "安全气囊故障",
    "en": "Airbag failure",
    "base": "Airbag failure",
-   "translation": "",
+   "translation": "Неисправность SRS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -121,7 +121,7 @@
    "zh": "液压制动助力辅助失效",
    "en": "HBB assistance failed",
    "base": "HBB assistance failed",
-   "translation": "",
+   "translation": "Отказ усилителя тормозов",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -131,7 +131,7 @@
    "zh": "液压制动助力辅助\n工作不正常",
    "en": "HBB malfunction",
    "base": "HBB malfunction",
-   "translation": "",
+   "translation": "Усилитель тормозов\nработает некорректно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -141,7 +141,7 @@
    "zh": "坡道辅助功能故障",
    "en": "HAC function failure",
    "base": "HAC function failure",
-   "translation": "",
+   "translation": "Неисправность помощи\nпри старте на подъёме",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -151,7 +151,7 @@
    "zh": "自动驻车功能故障",
    "en": "Autohold failure",
    "base": "Autohold failure",
-   "translation": "",
+   "translation": "Неисправность Auto Hold",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -161,7 +161,7 @@
    "zh": "左前轮胎快速漏气",
    "en": "A fast leak in LF tire",
    "base": "A fast leak in LF tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -171,7 +171,7 @@
    "zh": "右前轮胎快速漏气",
    "en": "A fast leak in RF tire",
    "base": "A fast leak in RF tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -181,7 +181,7 @@
    "zh": "左后轮胎快速漏气",
    "en": "A fast leak in LR tire",
    "base": "A fast leak in LR tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -191,7 +191,7 @@
    "zh": "右后轮胎快速漏气",
    "en": "A fast leak in RR tire",
    "base": "A fast leak in RR tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -201,7 +201,7 @@
    "zh": "左前轮胎压力过低",
    "en": "LF tire pressure low",
    "base": "LF tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -211,7 +211,7 @@
    "zh": "右前轮胎压力过低",
    "en": "RF tire pressure low",
    "base": "RF tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -221,7 +221,7 @@
    "zh": "左后轮胎压力过低",
    "en": "LR tire pressure low",
    "base": "LR tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -231,7 +231,7 @@
    "zh": "右后轮胎压力过低",
    "en": "RR tire pressure low",
    "base": "RR tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -241,7 +241,7 @@
    "zh": "左前轮胎压力过高",
    "en": "LF tire pressure high",
    "base": "LF tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -251,7 +251,7 @@
    "zh": "右前轮胎压力过高",
    "en": "RF tire pressure high",
    "base": "RF tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -261,7 +261,7 @@
    "zh": "左后轮胎压力过高",
    "en": "LR tire pressure high",
    "base": "LR tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -271,7 +271,7 @@
    "zh": "右后轮胎压力过高",
    "en": "RR tire pressure high",
    "base": "RR tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -281,7 +281,7 @@
    "zh": "左前轮胎温过高",
    "en": "LF tire temperature high",
    "base": "LF tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -291,7 +291,7 @@
    "zh": "右前轮胎温过高",
    "en": "RF tire temperature high",
    "base": "RF tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -301,7 +301,7 @@
    "zh": "左后轮胎温过高",
    "en": "LR tire temperature high",
    "base": "LR tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -311,7 +311,7 @@
    "zh": "右后轮胎温过高",
    "en": "RR tire temperature high",
    "base": "RR tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -321,7 +321,7 @@
    "zh": "左前轮胎传感器失效",
    "en": "LF TPMS failed",
    "base": "LF TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -331,7 +331,7 @@
    "zh": "左前轮胎传感器电池电量低",
    "en": "LF TPMS low battery",
    "base": "LF TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -341,7 +341,7 @@
    "zh": "右前轮胎传感器失效",
    "en": "RF TPMS failed",
    "base": "RF TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -351,7 +351,7 @@
    "zh": "左后轮胎传感器失效",
    "en": "LR TPMS failed",
    "base": "LR TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -361,7 +361,7 @@
    "zh": "右后轮胎传感器失效",
    "en": "RR TPMS failed",
    "base": "RR TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -371,7 +371,7 @@
    "zh": "右前轮胎传感器电池电量低",
    "en": "RF TPMS low battery",
    "base": "RF TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -381,7 +381,7 @@
    "zh": "右后轮胎传感器电池电量低",
    "en": "RR TPMS low battery",
    "base": "RR TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -391,7 +391,7 @@
    "zh": "左后轮胎传感器电池电量低",
    "en": "LR TPMS low battery",
    "base": "LR TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -401,7 +401,7 @@
    "zh": "EPB驻车制动器故障",
    "en": "EPB failure",
    "base": "EPB failure",
-   "translation": "",
+   "translation": "Неисправность\nстояночного тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -411,7 +411,7 @@
    "zh": "夹紧力不足",
    "en": "Insufficient clamping force",
    "base": "Insufficient clamping force",
-   "translation": "",
+   "translation": "Недостаточное усилие\nстояночного тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -421,7 +421,7 @@
    "zh": "陡坡缓降功能故障",
    "en": "HDC failure",
    "base": "HDC failure",
-   "translation": "",
+   "translation": "Неисправность системы\nспуска с уклона",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -431,7 +431,7 @@
    "zh": "左侧近光灯故障",
    "en": "Left low beam failure",
    "base": "Left low beam failure",
-   "translation": "",
+   "translation": "Неисправен ближний свет\n(левая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -441,7 +441,7 @@
    "zh": "右侧近光灯故障",
    "en": "Right low beam failure",
    "base": "Right low beam failure",
-   "translation": "",
+   "translation": "Неисправен ближний свет\n(правая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -451,7 +451,7 @@
    "zh": "右侧远光灯故障",
    "en": "Right high beam failure",
    "base": "Right high beam failure",
-   "translation": "",
+   "translation": "Неисправен дальний свет\n(правая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -461,7 +461,7 @@
    "zh": "左侧远光灯故障",
    "en": "Left high beam failure",
    "base": "Left high beam failure",
-   "translation": "",
+   "translation": "Неисправен дальний свет\n(левая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -471,7 +471,7 @@
    "zh": "前部左侧位置灯故障",
    "en": "LF position lamp failure",
    "base": "LF position lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nлевый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -481,7 +481,7 @@
    "zh": "前部右侧位置灯故障",
    "en": "RF position lamp failure",
    "base": "RF position lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nправый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -491,7 +491,7 @@
    "zh": "左后位置灯故障",
    "en": "RL position lamp failure",
    "base": "RL position lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nлевый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -501,7 +501,7 @@
    "zh": "右后位置灯故障",
    "en": "RR position lamp failure",
    "base": "RR position lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nправый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -511,7 +511,7 @@
    "zh": "左后中侧转向灯故障",
    "en": "LR / Mid. turn lamp failure",
    "base": "LR / Mid. turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний левый\nсредний поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -521,7 +521,7 @@
    "zh": "左侧雾灯故障",
    "en": "Left fog lamp failure",
    "base": "Left fog lamp failure",
-   "translation": "",
+   "translation": "Неисправна левая\nпротивотуманная фара",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -531,7 +531,7 @@
    "zh": "右侧雾灯故障",
    "en": "Right fog lamp failure",
    "base": "Right fog lamp failure",
-   "translation": "",
+   "translation": "Неисправна правая\nпротивотуманная фара",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -541,7 +541,7 @@
    "zh": "左前侧转向灯故障",
    "en": "LF turn lamp failure",
    "base": "LF turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nлевый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -551,7 +551,7 @@
    "zh": "右前侧转向灯故障",
    "en": "RF turn lamp failure",
    "base": "RF turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nправый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -561,7 +561,7 @@
    "zh": "左后侧转向灯故障",
    "en": "LR turn lamp failure",
    "base": "LR turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nлевый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -571,7 +571,7 @@
    "zh": "右后侧转向灯故障",
    "en": "RR turn lamp failure",
    "base": "RR turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nправый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -581,7 +581,7 @@
    "zh": "夜视系统故障\n功能不可用",
    "en": "NVS failure\nFunction unavailable",
    "base": "NVS failure\nFunction unavailable",
-   "translation": "",
+   "translation": "Неисправно ночное видение\nФункция недоступна",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -591,7 +591,7 @@
    "zh": "后部中间位置灯故障",
    "en": "Rear Mid. position lamp failure",
    "base": "Rear Mid. position lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nсредний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -611,7 +611,7 @@
    "zh": "低速行人报警器故障",
    "en": "VSP failure",
    "base": "VSP failure",
-   "translation": "",
+   "translation": "Неисправно звуковое\nоповещение пешеходов",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -631,7 +631,7 @@
    "zh": "钥匙落在车内",
    "en": "Key left in car",
    "base": "Key left in car",
-   "translation": "",
+   "translation": "Ключ остался в салоне",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -641,7 +641,7 @@
    "zh": "电量不足\n请及时充电",
    "en": "Low battery\nPlease charge",
    "base": "Low battery\nPlease charge",
-   "translation": "",
+   "translation": "Низкий заряд батареи\nЗарядите автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -651,7 +651,7 @@
    "zh": "请添加燃油",
    "en": "Please refuel",
    "base": "Please refuel",
-   "translation": "",
+   "translation": "Заправьте автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -661,7 +661,7 @@
    "zh": "钥匙电量低",
    "en": "Low battery of key",
    "base": "Low battery of key",
-   "translation": "",
+   "translation": "Разряжена батарея ключа",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -671,7 +671,7 @@
    "zh": "请踩制动踏板",
    "en": "Please press brake pedal",
    "base": "Please press brake pedal",
-   "translation": "",
+   "translation": "Нажмите педаль тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -681,7 +681,7 @@
    "zh": "请按压手柄解锁按键换挡",
    "en": "Press the unlock to shift",
    "base": "Press the unlock to shift",
-   "translation": "",
+   "translation": "Нажмите кнопку на селекторе\nдля переключения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -691,7 +691,7 @@
    "zh": "请踩制动踏板",
    "en": "Please press brake pedal",
    "base": "Please press brake pedal",
-   "translation": "",
+   "translation": "Нажмите педаль тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -711,7 +711,7 @@
    "zh": "洗涤液位低",
    "en": "Low washer fluid level",
    "base": "Low washer fluid level",
-   "translation": "",
+   "translation": "Низкий уровень\nомывающей жидкости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -721,7 +721,7 @@
    "zh": "右后中侧转向灯故障",
    "en": "RR / Mid. turn lamp failure",
    "base": "RR / Mid. turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний правый\nсредний поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -731,7 +731,7 @@
    "zh": "前部中间左侧位置灯故障",
    "en": "Front Mid.'s LT pos. lamp failure",
    "base": "Front Mid.'s LT pos. lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nсредний левый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -741,7 +741,7 @@
    "zh": "前部中间右侧位置灯故障",
    "en": "Front Mid.'s RT pos. lamp failure",
    "base": "Front Mid.'s RT pos. lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nсредний правый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -751,7 +751,7 @@
    "zh": "左前日间行车灯故障",
    "en": "LF DRL failure",
    "base": "LF DRL failure",
-   "translation": "",
+   "translation": "Неисправен передний\nлевый ДХО",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -761,7 +761,7 @@
    "zh": "右前日间行车灯故障",
    "en": "RF DRL failure",
    "base": "RF DRL failure",
-   "translation": "",
+   "translation": "Неисправен передний\nправый ДХО",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -771,7 +771,7 @@
    "zh": "左后刹车灯故障",
    "en": "LR brake lamp failure",
    "base": "LR brake lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nлевый стоп-сигнал",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -781,7 +781,7 @@
    "zh": "尾门上刹车灯故障",
    "en": "Tailgate brake lamp failure",
    "base": "Tailgate brake lamp failure",
-   "translation": "",
+   "translation": "Неисправен стоп-сигнал\nна двери багажника",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -791,7 +791,7 @@
    "zh": "高位刹车灯故障",
    "en": "High-mount stop lamp failure",
    "base": "High-mount stop lamp failure",
-   "translation": "",
+   "translation": "Неисправен верхний\nстоп-сигнал",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -801,7 +801,7 @@
    "zh": "右后刹车灯故障",
    "en": "RR brake lamp failure",
    "base": "RR brake lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nправый стоп-сигнал",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -811,7 +811,7 @@
    "zh": "左侧倒车灯故障",
    "en": "Left reverse lamp failure",
    "base": "Left reverse lamp failure",
-   "translation": "",
+   "translation": "Неисправен левый\nфонарь заднего хода",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -821,7 +821,7 @@
    "zh": "右侧倒车灯故障",
    "en": "Right reverse lamp failure",
    "base": "Right reverse lamp failure",
-   "translation": "",
+   "translation": "Неисправен правый\nфонарь заднего хода",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -831,7 +831,7 @@
    "zh": "夜视摄像头遮挡或脏污",
    "en": "NVS camera,\nblocked or dirty",
    "base": "NVS camera,\nblocked or dirty",
-   "translation": "",
+   "translation": "Камера ночного видения\nзакрыта или загрязнена",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -841,7 +841,7 @@
    "zh": "夜视系统故障",
    "en": "NVS failure",
    "base": "NVS failure",
-   "translation": "",
+   "translation": "Неисправно ночное видение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -851,7 +851,7 @@
    "zh": "疲劳监测系统故障",
    "en": "DMS system malfunction",
    "base": "DMS system malfunction",
-   "translation": "",
+   "translation": "Неисправность системы\nконтроля усталости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -861,7 +861,7 @@
    "zh": "疲劳检测摄像头遮挡",
    "en": "DMS camera blocked",
    "base": "DMS camera blocked",
-   "translation": "",
+   "translation": "Камера контроля\nусталости закрыта",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -871,7 +871,7 @@
    "zh": "疲劳检测摄像头故障",
    "en": "DMS camera failure",
    "base": "DMS camera failure",
-   "translation": "",
+   "translation": "Неисправна камера\nконтроля усталости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -881,7 +881,7 @@
    "zh": "P按键失效",
    "en": "P button failed",
    "base": "P button failed",
-   "translation": "",
+   "translation": "Неисправна кнопка P",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -891,7 +891,7 @@
    "zh": "解锁按键失效",
    "en": "Unlock button failed",
    "base": "Unlock button failed",
-   "translation": "",
+   "translation": "Неисправна кнопка\nразблокировки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -901,7 +901,7 @@
    "zh": "低频天线故障",
    "en": "Low frequency antenna failure",
    "base": "Low frequency antenna failure",
-   "translation": "",
+   "translation": "Неисправность НЧ-антенны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -911,7 +911,7 @@
    "zh": "请您密切关注前方行车环境",
    "en": "Keep an eye on the driving\nenvironment ahead",
    "base": "Keep an eye on the driving\nenvironment ahead",
-   "translation": "",
+   "translation": "Следите за обстановкой\nвпереди",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -921,7 +921,7 @@
    "zh": "请长按夜视开关确认升级",
    "en": "Long press the NVS switch\nto confirm the update",
    "base": "Long press the NVS switch\nto confirm the update",
-   "translation": "",
+   "translation": "Удерживайте кнопку ночного\nвидения для обновления",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -941,7 +941,7 @@
    "zh": "疲劳检测摄像头\n未检测到人脸",
    "en": "Not detected by DMS",
    "base": "Not detected by DMS",
-   "translation": "",
+   "translation": "Камера контроля усталости\nне видит водителя",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -951,7 +951,7 @@
    "zh": "请谨慎驾驶",
    "en": "Please drive carefully",
    "base": "Please drive carefully",
-   "translation": "",
+   "translation": "Двигайтесь осторожно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -961,7 +961,7 @@
    "zh": "悬架系统暂时不可使用",
    "en": "Suspension system\ntemporarily unavailable",
    "base": "Suspension system\ntemporarily unavailable",
-   "translation": "",
+   "translation": "Подвеска временно\nнедоступна",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -971,7 +971,7 @@
    "zh": "请踩制动踏板+启动",
    "en": "Please brake and start",
    "base": "Please brake and start",
-   "translation": "",
+   "translation": "Нажмите тормоз\nи кнопку запуска",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -981,7 +981,7 @@
    "zh": "总行程",
    "en": "Total trip",
    "base": "Total trip",
-   "translation": "",
+   "translation": "Общий пробег",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -991,7 +991,7 @@
    "zh": "长按重置",
    "en": "Hold to clear",
    "base": "Hold to clear",
-   "translation": "",
+   "translation": "Зажмите для сброса",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1001,7 +1001,7 @@
    "zh": "自启动起",
    "en": "Since started",
    "base": "Since started",
-   "translation": "",
+   "translation": "С запуска",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1011,7 +1011,7 @@
    "zh": "自充电起",
    "en": "Since charged",
    "base": "Since charged",
-   "translation": "",
+   "translation": "С зарядки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1021,7 +1021,7 @@
    "zh": "瞬时能耗",
    "en": "Inst. energy cons.",
    "base": "Inst. energy cons.",
-   "translation": "",
+   "translation": "Мгновенный расход",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1031,7 +1031,7 @@
    "zh": "瞬时电耗",
    "en": "IPC",
    "base": "IPC",
-   "translation": "",
+   "translation": "Расход эл.",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1041,7 +1041,7 @@
    "zh": "瞬时油耗",
    "en": "IFC",
    "base": "IFC",
-   "translation": "",
+   "translation": "Расход топл.",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1051,7 +1051,7 @@
    "zh": "最近",
    "en": "Last ",
    "base": "Last ",
-   "translation": "",
+   "translation": "Последние",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1061,7 +1061,7 @@
    "zh": "车辆状态",
    "en": "Vehicle status",
    "base": "Vehicle status",
-   "translation": "",
+   "translation": "Состояние авто",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1081,7 +1081,7 @@
    "zh": "发动机转速",
    "en": "Tachometer",
    "base": "Tachometer",
-   "translation": "",
+   "translation": "Обороты",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1091,7 +1091,7 @@
    "zh": "当前胎压",
    "en": "Tire pressure",
    "base": "Tire pressure",
-   "translation": "",
+   "translation": "Давление в шинах",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1111,7 +1111,7 @@
    "zh": "告警信息",
    "en": "Warning info.",
    "base": "Warning info.",
-   "translation": "",
+   "translation": "Предупреждения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1121,7 +1121,7 @@
    "zh": "暂无告警信息",
    "en": "No failure information",
    "base": "No failure information",
-   "translation": "",
+   "translation": "Нет предупреждений",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1131,7 +1131,7 @@
    "zh": "来电",
    "en": "Incoming",
    "base": "Incoming",
-   "translation": "",
+   "translation": "Входящий",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1141,7 +1141,7 @@
    "zh": "空调温度已调至",
    "en": "A/C:",
    "base": "A/C:",
-   "translation": "",
+   "translation": "Климат:",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1161,7 +1161,7 @@
    "zh": "预计剩余",
    "en": "Remaining",
    "base": "Remaining",
-   "translation": "",
+   "translation": "Осталось",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1171,7 +1171,7 @@
    "zh": "平均油耗",
    "en": "AFC",
    "base": "AFC",
-   "translation": "",
+   "translation": "Ср. расход топл.",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1181,7 +1181,7 @@
    "zh": "平均电耗",
    "en": "APC",
    "base": "APC",
-   "translation": "",
+   "translation": "Ср. расход эл.",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1191,7 +1191,7 @@
    "zh": "行驶时间",
    "en": "Trip Time",
    "base": "Trip Time",
-   "translation": "",
+   "translation": "Время в пути",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1211,7 +1211,7 @@
    "zh": "平均车速",
    "en": "AVG",
    "base": "AVG",
-   "translation": "",
+   "translation": "Ср. скорость",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1221,7 +1221,7 @@
    "zh": "通信失败",
    "en": "Comm. failed",
    "base": "Comm. failed",
-   "translation": "",
+   "translation": "Нет связи",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1231,7 +1231,7 @@
    "zh": "等待投屏...",
    "en": "Waiting for displaying",
    "base": "Waiting for displaying",
-   "translation": "",
+   "translation": "Ожидание экрана...",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1241,7 +1241,7 @@
    "zh": "充电中",
    "en": "Charging",
    "base": "Charging",
-   "translation": "",
+   "translation": "Зарядка",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1261,7 +1261,7 @@
    "zh": "短按隐藏",
    "en": "Press to hide",
    "base": "Press to hide",
-   "translation": "",
+   "translation": "Нажмите, чтобы скрыть",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1271,7 +1271,7 @@
    "zh": "请在手机上接听",
    "en": "Answer on phone",
    "base": "Answer on phone",
-   "translation": "",
+   "translation": "Ответьте на телефоне",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1281,7 +1281,7 @@
    "zh": "无法进入P挡，存在\n溜车风险",
    "en": "Failed to shift to P, there\nis a risk of car sliding",
    "base": "Failed to shift to P, there\nis a risk of car sliding",
-   "translation": "",
+   "translation": "Не удалось включить P,\nавтомобиль может откатиться",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1291,7 +1291,7 @@
    "zh": "SOC升级失败，请重启",
    "en": "SOC update failed\nPlease reset",
    "base": "SOC update failed\nPlease reset",
-   "translation": "",
+   "translation": "Ошибка обновления SOC\nПерезапустите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1301,7 +1301,7 @@
    "zh": "请谨慎驾驶",
    "en": "Please drive carefully",
    "base": "Please drive carefully",
-   "translation": "",
+   "translation": "Двигайтесь осторожно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1311,7 +1311,7 @@
    "zh": "升降屏工作异常",
    "en": "Retractable screen\nfunctioning abnormally",
    "base": "Retractable screen\nfunctioning abnormally",
-   "translation": "",
+   "translation": "Сбой подъёмного\nэкрана",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1321,7 +1321,7 @@
    "zh": "升降屏进入保护模式",
    "en": "Retractable screen in \nprotected mode",
    "base": "Retractable screen in \nprotected mode",
-   "translation": "",
+   "translation": "Подъёмный экран\nв режиме защиты",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1331,7 +1331,7 @@
    "zh": "请降低车速",
    "en": "Please slow down",
    "base": "Please slow down",
-   "translation": "",
+   "translation": "Снизьте скорость",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1341,7 +1341,7 @@
    "zh": "温度过低\n禁止进行升降屏操作",
    "en": "Low temp, retractable\nscreen is prohibited",
    "base": "Low temp, retractable\nscreen is prohibited",
-   "translation": "",
+   "translation": "Низкая температура\nПодъёмный экран заблокирован",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1351,7 +1351,7 @@
    "zh": "电量不足，请及时充电",
    "en": "Low battery, please charge",
    "base": "Low battery, please charge",
-   "translation": "",
+   "translation": "Низкий заряд, зарядите автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1361,7 +1361,7 @@
    "zh": "夜视系统故障，功能不可用",
    "en": "NVS failure, function unavailable",
    "base": "NVS failure, function unavailable",
-   "translation": "",
+   "translation": "Ночное видение неисправно, функция недоступна",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1371,7 +1371,7 @@
    "zh": "陡坡缓降功能故障",
    "en": "HDC failure",
    "base": "HDC failure",
-   "translation": "",
+   "translation": "Неисправность системы\nспуска с уклона",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1381,7 +1381,7 @@
    "zh": "防盗认证失败，无法ready",
    "en": "Anti-theft authentication failed, unable to ready",
    "base": "Anti-theft authentication failed, unable to ready",
-   "translation": "",
+   "translation": "Ошибка иммобилайзера, запуск невозможен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1391,7 +1391,7 @@
    "zh": "夜视摄像头遮挡或脏污",
    "en": "NVS camera, blocked or dirty",
    "base": "NVS camera, blocked or dirty",
-   "translation": "",
+   "translation": "Камера ночного видения закрыта или загрязнена",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1401,7 +1401,7 @@
    "zh": "液压制动助力辅助工作不正常",
    "en": "HBB malfunction",
    "base": "HBB malfunction",
-   "translation": "",
+   "translation": "Усилитель тормозов работает некорректно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1411,7 +1411,7 @@
    "zh": "ETC交易成功",
    "en": "ETC transaction succeeded",
    "base": "ETC transaction succeeded",
-   "translation": "",
+   "translation": "Оплата ETC выполнена",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1421,7 +1421,7 @@
    "zh": "ETC交易失败",
    "en": "ETC transaction failed",
    "base": "ETC transaction failed",
-   "translation": "",
+   "translation": "Ошибка оплаты ETC",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1441,7 +1441,7 @@
    "zh": "请维修ETC",
    "en": "Please repair ETC",
    "base": "Please repair ETC",
-   "translation": "",
+   "translation": "Требуется ремонт ETC",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1461,7 +1461,7 @@
    "zh": "请将钥匙放入中央通道底部储物空间",
    "en": "Please hold the key near IMMO coil",
    "base": "Please hold the key near IMMO coil",
-   "translation": "",
+   "translation": "Положите ключ в нишу на центральной консоли",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1471,7 +1471,7 @@
    "zh": "预热中",
    "en": "Precharging",
    "base": "Precharging",
-   "translation": "",
+   "translation": "Прогрев",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1491,7 +1491,7 @@
    "zh": "网络故障\n请联系售后!",
    "en": "Network fault\nService required!",
    "base": "Network fault\nService required!",
-   "translation": "",
+   "translation": "Неисправность сети\nОбратитесь к дилеру",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1501,7 +1501,7 @@
    "zh": "温度过低，禁止上高压",
    "en": "Low temp\nUnable to ready",
    "base": "Low temp\nUnable to ready",
-   "translation": "",
+   "translation": "Низкая температура\nЗапуск невозможен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1511,7 +1511,7 @@
    "zh": "网络故障，请联系售后!",
    "en": "Network fault, service required!",
    "base": "Network fault, service required!",
-   "translation": "",
+   "translation": "Неисправность сети, обратитесь к дилеру!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1522,6 +1522,20 @@
    "en": "Preheating,please wait",
    "base": "Preheating,please wait",
    "translation": "",
+   "overrides": {
+    "0-gauge_normal": "Прогрев, подождите",
+    "0-point_normal": "Прогрев\nПодождите",
+    "1-gauge_classic": "Прогрев, подождите",
+    "1-point_classic": "Прогрев\nПодождите",
+    "3-gauge_normal_drop": "Прогрев, подождите",
+    "3-point_normal_drop": "Прогрев\nПодождите",
+    "4-gauge_classic_drop": "Прогрев, подождите",
+    "4-point_classic_drop": "Прогрев\nПодождите",
+    "5-gauge_elegant": "Прогрев, подождите",
+    "5-point_elegant": "Прогрев\nПодождите",
+    "common-kanzi-hmi-ignoffstate": "Прогрев, подождите",
+    "common-kanzi-hmi-mainpoint": "Прогрев\nПодождите"
+   },
    "apps": [
     "gauge",
     "point",
@@ -1533,7 +1547,7 @@
    "zh": "保持",
    "en": "Keeping",
    "base": "Keeping",
-   "translation": "",
+   "translation": "Удержание",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1543,7 +1557,7 @@
    "zh": "换挡杆卡滞\n请检查",
    "en": "Knob is clamp\nPlease check",
    "base": "Knob is clamp\nPlease check",
-   "translation": "",
+   "translation": "Селектор заклинил\nПроверьте",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1553,7 +1567,7 @@
    "zh": "换挡杆卡滞，请检查",
    "en": "Knob is clamp, please check",
    "base": "Knob is clamp, please check",
-   "translation": "",
+   "translation": "Селектор заклинил, проверьте",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1563,7 +1577,7 @@
    "zh": "郊游模式已退出",
    "en": "OUTING exited",
    "base": "OUTING exited",
-   "translation": "",
+   "translation": "Режим «Загород» выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1573,7 +1587,7 @@
    "zh": "增程里程",
    "en": "REV ODO",
    "base": "REV ODO",
-   "translation": "",
+   "translation": "Пробег",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1583,7 +1597,7 @@
    "zh": "自加油起",
    "en": "Since fueled",
    "base": "Since fueled",
-   "translation": "",
+   "translation": "С заправки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1603,7 +1617,7 @@
    "zh": "车辆异常，请靠边停车并尝试\n重启车辆或联系岚图交付中心",
    "en": "Vehicle Anomaly, pull over\nand try to restart, and\ncontact the VOYAH dealer",
    "base": "Vehicle Anomaly, pull over\nand try to restart, and\ncontact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля.\nОстановитесь и перезапустите\nили обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1613,7 +1627,7 @@
    "zh": "空气悬架异常\n请联系岚图交付中心",
    "en": "Air suspension abnormal,\ncontact the VOYAH dealer",
    "base": "Air suspension abnormal,\ncontact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность пневмоподвески\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1623,7 +1637,7 @@
    "zh": "空气悬架故障，请靠边停车\n并联系岚图交付中心",
    "en": "Air suspension failure,\npull over and contact the\nVOYAH dealer",
    "base": "Air suspension failure,\npull over and contact the\nVOYAH dealer",
-   "translation": "",
+   "translation": "Отказ пневмоподвески\nОстановитесь и обратитесь\nк дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1633,7 +1647,7 @@
    "zh": "空气悬架异常，请联系岚图交付中心",
    "en": "Air suspension abnormal, contact the VOYAH dealer",
    "base": "Air suspension abnormal, contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность пневмоподвески, обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1643,7 +1657,7 @@
    "zh": "空气悬架故障，请靠边停车并联系岚图交付中心",
    "en": "Air suspension failure, pull over and contact the VOYAH dealer",
    "base": "Air suspension failure, pull over and contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Отказ пневмоподвески, остановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1653,7 +1667,7 @@
    "zh": "车辆异常，请靠边停车并尝试重启车辆或联系岚图交付中心",
    "en": "Vehicle Anomaly, pull over and try to restart, and contact the VOYAH dealer",
    "base": "Vehicle Anomaly, pull over and try to restart, and contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля, остановитесь и перезапустите или обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1663,7 +1677,7 @@
    "zh": "低压蓄电池电压过低，请靠边停车\n并联系岚图交付中心",
    "en": "12V battery voltage low,\npull over and contact the\nVOYAH dealer",
    "base": "12V battery voltage low,\npull over and contact the\nVOYAH dealer",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В\nОстановитесь и обратитесь\nк дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1673,7 +1687,7 @@
    "zh": "低压蓄电池电压过低，请靠边停车，并联系岚图交付中心",
    "en": "12V battery voltage low, pull over and contact the VOYAH dealer",
    "base": "12V battery voltage low, pull over and contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В, остановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1683,7 +1697,7 @@
    "zh": "空气悬架异常\n请联系岚图交付中心",
    "en": "Air suspension abnormal,\ncontact the VOYAH dealer",
    "base": "Air suspension abnormal,\ncontact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность пневмоподвески\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1693,7 +1707,7 @@
    "zh": "空气悬架异常，请联系岚图交付中心",
    "en": "Air suspension abnormal, contact the VOYAH dealer",
    "base": "Air suspension abnormal, contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность пневмоподвески, обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1703,7 +1717,7 @@
    "zh": "夜视系统故障，请及时检查相关设备",
    "en": "Night vision system failure, please check the equipment",
    "base": "Night vision system failure, please check the equipment",
-   "translation": "",
+   "translation": "Неисправность ночного видения, проверьте оборудование",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1713,7 +1727,7 @@
    "zh": "当前",
    "en": "There are",
    "base": "There are",
-   "translation": "",
+   "translation": "Всего",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1723,7 +1737,7 @@
    "zh": "请关闭夜视以查看菜单",
    "en": "In order to display NAVI\nNight vision needs to be turned off",
    "base": "In order to display NAVI\nNight vision needs to be turned off",
-   "translation": "",
+   "translation": "Выключите ночное видение\nдля просмотра меню",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1733,7 +1747,7 @@
    "zh": "请关闭夜视以查看导航",
    "en": "In order to operate menu\nNight vision needs to be turned off",
    "base": "In order to operate menu\nNight vision needs to be turned off",
-   "translation": "",
+   "translation": "Выключите ночное видение\nдля просмотра навигации",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1743,7 +1757,7 @@
    "zh": "请手动释放电子手刹",
    "en": "Release EPB manually ",
    "base": "Release EPB manually ",
-   "translation": "",
+   "translation": "Отпустите стояночный\nтормоз вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1753,7 +1767,7 @@
    "zh": "请手动释放电子手刹",
    "en": "Release EPB manually ",
    "base": "Release EPB manually ",
-   "translation": "",
+   "translation": "Отпустите стояночный\nтормоз вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1763,7 +1777,7 @@
    "zh": "温度过低，注意路面结冰",
    "en": "Low temperature\nMind icy roads",
    "base": "Low temperature\nMind icy roads",
-   "translation": "",
+   "translation": "Низкая температура\nВозможна гололедица",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1773,7 +1787,7 @@
    "zh": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
    "en": "Vehicle Anomaly,\ntry to restart and contact\nthe VOYAH dealer",
    "base": "Vehicle Anomaly,\ntry to restart and contact\nthe VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля.\nПерезапустите или обратитесь\nк дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1783,7 +1797,7 @@
    "zh": "车辆线缆连接异常",
    "en": "The connection of vehicle\ncables is abnormal",
    "base": "The connection of vehicle\ncables is abnormal",
-   "translation": "",
+   "translation": "Ошибка подключения\nкабелей автомобиля",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1793,7 +1807,7 @@
    "zh": "车辆异常，请尝试重启车辆或联系岚图交付中心",
    "en": "Vehicle Anomaly, try to restart and contact the VOYAH dealer",
    "base": "Vehicle Anomaly, try to restart and contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля, перезапустите или обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1803,7 +1817,7 @@
    "zh": "空气悬架故障\n请联系岚图交付中心",
    "en": "Air suspension failure,\ncontact the VOYAH dealer",
    "base": "Air suspension failure,\ncontact the VOYAH dealer",
-   "translation": "",
+   "translation": "Отказ пневмоподвески\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1813,7 +1827,7 @@
    "zh": "空气悬架故障，请联系岚图交付中心",
    "en": "Air suspension failure, contact the VOYAH dealer",
    "base": "Air suspension failure, contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Отказ пневмоподвески, обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1823,7 +1837,7 @@
    "zh": "低压蓄电池电压过低，请联\n系岚图交付中心",
    "en": "12V battery voltage low\nContact the VOYAH dealer",
    "base": "12V battery voltage low\nContact the VOYAH dealer",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1833,7 +1847,7 @@
    "zh": "低压蓄电池电压过低，请联系岚图交付中心",
    "en": "12V battery voltage low, contact the VOYAH dealer",
    "base": "12V battery voltage low, contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В, обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1843,7 +1857,7 @@
    "zh": "车辆线缆连接异常",
    "en": "The connection of vehicle cables is abnormal",
    "base": "The connection of vehicle cables is abnormal",
-   "translation": "",
+   "translation": "Ошибка подключения кабелей автомобиля",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1853,7 +1867,7 @@
    "zh": "请尽快前往维修点",
    "en": "Repair the vehicle quickly",
    "base": "Repair the vehicle quickly",
-   "translation": "",
+   "translation": "Обратитесь в сервис как можно скорее",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1863,7 +1877,7 @@
    "zh": "个告警",
    "en": "faults",
    "base": "faults",
-   "translation": "",
+   "translation": "предупр.",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1873,7 +1887,7 @@
    "zh": "请注意前方",
    "en": "Attention ahead",
    "base": "Attention ahead",
-   "translation": "",
+   "translation": "Следите за дорогой",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1883,7 +1897,7 @@
    "zh": "请注意前方",
    "en": "Attention ahead",
    "base": "Attention ahead",
-   "translation": "",
+   "translation": "Следите за дорогой",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1893,7 +1907,7 @@
    "zh": "电池故障，为确保安全\n请迅速离开车辆",
    "en": "Battery fault, to ensure safety,\nleave the vehicle quickly",
    "base": "Battery fault, to ensure safety,\nleave the vehicle quickly",
-   "translation": "",
+   "translation": "Неисправность батареи!\nНемедленно покиньте автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1903,7 +1917,7 @@
    "zh": "电池故障，为确保安全，请迅速离开车辆",
    "en": "Battery fault, to ensure safety, leave the vehicle quickly",
    "base": "Battery fault, to ensure safety, leave the vehicle quickly",
-   "translation": "",
+   "translation": "Неисправность батареи! Немедленно покиньте автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1913,7 +1927,7 @@
    "zh": "充电桩异常\n请下电后更换充电桩",
    "en": "Abnormal charging pile, replace\nthe charging pile after power off",
    "base": "Abnormal charging pile, replace\nthe charging pile after power off",
-   "translation": "",
+   "translation": "Неисправна зарядная станция\nВыключите и смените станцию",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1923,7 +1937,7 @@
    "zh": "充电桩不匹配\n请更换12V充电桩",
    "en": "Charge pile mismatch, change\nto a 12V charging pile",
    "base": "Charge pile mismatch, change\nto a 12V charging pile",
-   "translation": "",
+   "translation": "Несовместимая зарядная станция\nНужна станция с питанием 12 В",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1933,7 +1947,7 @@
    "zh": "充电桩不匹配，请更换12V充电桩",
    "en": "Charge pile mismatch, change to a 12V charging pile",
    "base": "Charge pile mismatch, change to a 12V charging pile",
-   "translation": "",
+   "translation": "Несовместимая зарядная станция, нужна станция с питанием 12 В",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1943,7 +1957,7 @@
    "zh": "充电桩异常，请下电后更换充电桩",
    "en": "Abnormal charging pile, replace the charging pile after power off",
    "base": "Abnormal charging pile, replace the charging pile after power off",
-   "translation": "",
+   "translation": "Неисправна зарядная станция, выключите и смените станцию",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1953,7 +1967,7 @@
    "zh": "小计里程",
    "en": "Trip.Rip",
    "base": "Trip.Rip",
-   "translation": "",
+   "translation": "Пробег поездки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1963,7 +1977,7 @@
    "zh": "车辆已禁止启动\n请联系岚图服务中心",
    "en": "Forbidden to start\nContact the VOYAH dealer",
    "base": "Forbidden to start\nContact the VOYAH dealer",
-   "translation": "",
+   "translation": "Запуск заблокирован\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1973,7 +1987,7 @@
    "zh": "电池故障，为确保安全\n请迅速离开车辆",
    "en": "Battery fault, to ensure safety, leave the vehicle quickly",
    "base": "Battery fault, to ensure safety, leave the vehicle quickly",
-   "translation": "",
+   "translation": "Неисправность батареи!\nНемедленно покиньте автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1983,7 +1997,7 @@
    "zh": "充电桩不匹配\n请更换12V充电桩",
    "en": "Charge pile mismatch, change to a\n12V charging pile",
    "base": "Charge pile mismatch, change to a\n12V charging pile",
-   "translation": "",
+   "translation": "Несовместимая зарядная станция\nНужна станция с питанием 12 В",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -1993,7 +2007,7 @@
    "zh": "请插好充电枪",
    "en": "Please plug in the charging gun",
    "base": "Please plug in the charging gun",
-   "translation": "",
+   "translation": "Подключите зарядный разъём",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2003,7 +2017,7 @@
    "zh": "请插好充电枪",
    "en": "Please plug in the charging gun",
    "base": "Please plug in the charging gun",
-   "translation": "",
+   "translation": "Подключите зарядный разъём",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2013,7 +2027,7 @@
    "zh": "紧急制动中",
    "en": "Emergency brake assist active",
    "base": "Emergency brake assist active",
-   "translation": "",
+   "translation": "Экстренное торможение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2023,7 +2037,7 @@
    "zh": "紧急制动中",
    "en": "Emergency brake assist active",
    "base": "Emergency brake assist active",
-   "translation": "",
+   "translation": "Экстренное торможение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2033,7 +2047,7 @@
    "zh": "电量不足\n导航已为您推荐前方服务区",
    "en": "Low battery caution. \nNavigation recommends \nmotorway survices ahead.",
    "base": "Low battery caution. \nNavigation recommends \nmotorway survices ahead.",
-   "translation": "",
+   "translation": "Низкий заряд батареи\nНавигация предлагает\nближайшую зону отдыха",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2043,7 +2057,7 @@
    "zh": "自动紧急制动系统故障",
    "en": "AEB function failure",
    "base": "AEB function failure",
-   "translation": "",
+   "translation": "Неисправность системы AEB",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2053,7 +2067,7 @@
    "zh": "前向碰撞预警故障",
    "en": "FCW function failure",
    "base": "FCW function failure",
-   "translation": "",
+   "translation": "Неисправность системы FCW",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2063,7 +2077,7 @@
    "zh": "无法进入拖车模式",
    "en": "Unable to enter trailer mode",
    "base": "Unable to enter trailer mode",
-   "translation": "",
+   "translation": "Не удалось включить\nрежим буксировки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2073,7 +2087,7 @@
    "zh": "变道失败\n请立即控制车辆",
    "en": "Take over immediately. \nLane change failed",
    "base": "Take over immediately. \nLane change failed",
-   "translation": "",
+   "translation": "Перестроение не удалось\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2083,7 +2097,7 @@
    "zh": "变道失败\n请立即控制车辆",
    "en": "Take over immediately. \nLane change failed",
    "base": "Take over immediately. \nLane change failed",
-   "translation": "",
+   "translation": "Перестроение не удалось\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2093,7 +2107,7 @@
    "zh": "请立即控制车辆",
    "en": "Please take over immediately",
    "base": "Please take over immediately",
-   "translation": "",
+   "translation": "Немедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2103,7 +2117,7 @@
    "zh": "按键卡滞\n请立即控制车辆",
    "en": "Take over immediately. \nBotton failed",
    "base": "Take over immediately. \nBotton failed",
-   "translation": "",
+   "translation": "Залипла кнопка\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2113,7 +2127,7 @@
    "zh": "前摄像头遮挡\n请立即控制车辆",
    "en": "Take over immediately. \nFront camera obstructed",
    "base": "Take over immediately. \nFront camera obstructed",
-   "translation": "",
+   "translation": "Закрыта передняя камера\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2123,7 +2137,7 @@
    "zh": "前雷达遮挡\n请立即控制车辆",
    "en": "Take over immediately. \nFront radar obstructed",
    "base": "Take over immediately. \nFront radar obstructed",
-   "translation": "",
+   "translation": "Закрыт передний радар\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2133,7 +2147,7 @@
    "zh": "系统故障\n请立即接管车辆",
    "en": "Take over immediately. \nError. ",
    "base": "Take over immediately. \nError. ",
-   "translation": "",
+   "translation": "Системная ошибка\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2143,7 +2157,7 @@
    "zh": "关联系统故障\n请立即控制车辆",
    "en": "Take over immediately. \nADAS error. ",
    "base": "Take over immediately. \nADAS error. ",
-   "translation": "",
+   "translation": "Ошибка связанной системы\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2153,7 +2167,7 @@
    "zh": "电动助力转向系统故障\n请立即控制车辆",
    "en": "Please control the steering \nwheel. EPS error. ",
    "base": "Please control the steering \nwheel. EPS error. ",
-   "translation": "",
+   "translation": "Неисправность ЭУР\nДержите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2163,7 +2177,7 @@
    "zh": "紧急车道保持触发",
    "en": "Emergency lane keeping \nTriggered",
    "base": "Emergency lane keeping \nTriggered",
-   "translation": "",
+   "translation": "Сработало экстренное\nудержание в полосе",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2173,7 +2187,7 @@
    "zh": "紧急转向辅助触发",
    "en": "Emergency Steering Assist \nTriggered",
    "base": "Emergency Steering Assist \nTriggered",
-   "translation": "",
+   "translation": "Сработала экстренная\nпомощь при уклонении",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2183,7 +2197,7 @@
    "zh": "请保持注意力并手扶方向盘",
    "en": "Drive with caution. Hands on",
    "base": "Drive with caution. Hands on",
-   "translation": "",
+   "translation": "Будьте внимательны,\nдержите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2193,7 +2207,7 @@
    "zh": "请保持注意力并手扶方向盘",
    "en": "Drive with caution. Hands on",
    "base": "Drive with caution. Hands on",
-   "translation": "",
+   "translation": "Будьте внимательны,\nдержите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2203,7 +2217,7 @@
    "zh": "无法进入匝道\n请立即控制车辆",
    "en": "Take over please. \nEntering ramp failed.",
    "base": "Take over please. \nEntering ramp failed.",
-   "translation": "",
+   "translation": "Не удалось въехать в съезд\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2214,6 +2228,14 @@
    "en": "Take over please. \nEntering ramp failed.",
    "base": "Take over please. \nEntering ramp failed.",
    "translation": "",
+   "overrides": {
+    "0-gauge_normal": "Не удалось въехать в съезд\nВозьмите управление",
+    "1-gauge_classic": "Не удалось въехать в съезд\nВозьмите управление",
+    "3-gauge_normal_drop": "Не удалось въехать в съезд\nВозьмите управление",
+    "4-gauge_classic_drop": "Не удалось въехать в съезд\nВозьмите управление",
+    "5-gauge_elegant": "Не удалось въехать в съезд\nВозьмите управление",
+    "common-kanzi-hmi-ignoffstate": "Не удалось въехать в съезд\nНемедленно возьмите управление"
+   },
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2223,7 +2245,7 @@
    "zh": "即将向左变道",
    "en": "Ready for the left lane \nchange",
    "base": "Ready for the left lane \nchange",
-   "translation": "",
+   "translation": "Скоро перестроение\nвлево",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2233,7 +2255,7 @@
    "zh": "即将向右变道",
    "en": "Ready for the right lane \nchange",
    "base": "Ready for the right lane \nchange",
-   "translation": "",
+   "translation": "Скоро перестроение\nвправо",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2243,7 +2265,7 @@
    "zh": "打开左转向灯确认变道",
    "en": "Please engage the left signal \nto confirm Lane change",
    "base": "Please engage the left signal \nto confirm Lane change",
-   "translation": "",
+   "translation": "Включите левый поворотник\nдля перестроения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2253,7 +2275,7 @@
    "zh": "打开右转向灯确认变道",
    "en": "Please engage the right \nsignal to confirm Lane \nchange",
    "base": "Please engage the right \nsignal to confirm Lane \nchange",
-   "translation": "",
+   "translation": "Включите правый поворотник\nдля перестроения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2303,7 +2325,7 @@
    "zh": "请先加速到20km/h以上\n再发起变道",
    "en": "The minimum speed is 20 \nkm/h to activate lane change",
    "base": "The minimum speed is 20 \nkm/h to activate lane change",
-   "translation": "",
+   "translation": "Для перестроения\nразгонитесь выше 20 км/ч",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2313,7 +2335,7 @@
    "zh": "向左变道条件不满足\n变道取消",
    "en": "Left lane change conditions \nare not met. \nLane change canceled",
    "base": "Left lane change conditions \nare not met. \nLane change canceled",
-   "translation": "",
+   "translation": "Нет условий для\nперестроения влево\nПерестроение отменено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2323,7 +2345,7 @@
    "zh": "向右变道条件不满足\n变道取消",
    "en": "Right lane change \nconditions are not met. \nLane change canceled",
    "base": "Right lane change \nconditions are not met. \nLane change canceled",
-   "translation": "",
+   "translation": "Нет условий для\nперестроения вправо\nПерестроение отменено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2333,7 +2355,7 @@
    "zh": "正在返回原车道，请注意安全",
    "en": "Attention, returning to the \nego lane",
    "base": "Attention, returning to the \nego lane",
-   "translation": "",
+   "translation": "Возврат в свою полосу\nБудьте внимательны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2343,7 +2365,7 @@
    "zh": "正在返回原车道，请注意安全",
    "en": "Attention, returning to the \nego lane",
    "base": "Attention, returning to the \nego lane",
-   "translation": "",
+   "translation": "Возврат в свою полосу\nБудьте внимательны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2353,7 +2375,7 @@
    "zh": "变道条件不满足，变道取消",
    "en": "Lane change conditions are \nnot met. \nLane change canceled",
    "base": "Lane change conditions are \nnot met. \nLane change canceled",
-   "translation": "",
+   "translation": "Нет условий для\nперестроения\nПерестроение отменено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2373,7 +2395,7 @@
    "zh": "变道功能发生故障，功能禁用",
    "en": "Error, Lane change \nunavailable",
    "base": "Error, Lane change \nunavailable",
-   "translation": "",
+   "translation": "Ошибка перестроения\nФункция недоступна",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2383,7 +2405,7 @@
    "zh": "领航辅助已退出",
    "en": "NOA off",
    "base": "NOA off",
-   "translation": "",
+   "translation": "NOA выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2393,7 +2415,7 @@
    "zh": "由于长时间未控制车辆\n本次驾驶周期不可用",
    "en": "Hold to drive manually. \nFunction unavailable due to the long-time hands off.",
    "base": "Hold to drive manually. \nFunction unavailable due to the long-time hands off.",
-   "translation": "",
+   "translation": "Долго нет реакции водителя\nФункция недоступна до конца поездки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2403,7 +2425,7 @@
    "zh": "领航辅助可开启",
    "en": "NOA ready",
    "base": "NOA ready",
-   "translation": "",
+   "translation": "NOA доступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2413,7 +2435,7 @@
    "zh": "踩下加速踏板\n系统不会主动减速",
    "en": "Press the accelerator pedal. \nSystem won't decelerate.",
    "base": "Press the accelerator pedal. \nSystem won't decelerate.",
-   "translation": "",
+   "translation": "Нажата педаль газа\nСистема не тормозит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2423,7 +2445,7 @@
    "zh": "踩下加速踏板\n系统不会控制减速",
    "en": "Press the accelerator pedal. \nSystem won't decelerate.",
    "base": "Press the accelerator pedal. \nSystem won't decelerate.",
-   "translation": "",
+   "translation": "Нажата педаль газа\nСистема не тормозит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2433,7 +2455,7 @@
    "zh": "领航辅助已开启",
    "en": "NOA on",
    "base": "NOA on",
-   "translation": "",
+   "translation": "NOA включён",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2443,7 +2465,7 @@
    "zh": "前方将驶入匝道",
    "en": "On-ramp approaching.",
    "base": "On-ramp approaching.",
-   "translation": "",
+   "translation": "Впереди съезд",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2453,7 +2475,7 @@
    "zh": "即将进入匝道",
    "en": "Ready for On-ramp",
    "base": "Ready for On-ramp",
-   "translation": "",
+   "translation": "Скоро съезд",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2463,7 +2485,7 @@
    "zh": "即将汇入主路",
    "en": "Merging onto main road",
    "base": "Merging onto main road",
-   "translation": "",
+   "translation": "Скоро въезд на главную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2473,7 +2495,7 @@
    "zh": "连续驾驶超时\n导航已为您推荐前方服务区",
    "en": "Drowsiness caution. \nNavigation recommends \nmotorway survices ahead.",
    "base": "Drowsiness caution. \nNavigation recommends \nmotorway survices ahead.",
-   "translation": "",
+   "translation": "Долгая поездка без отдыха\nНавигация предлагает\nближайшую зону отдыха",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2483,7 +2505,7 @@
    "zh": "驾驶辅助已退出\n请立即控制车辆",
    "en": "Take over immediately. \nDriving Pilot off. ",
    "base": "Take over immediately. \nDriving Pilot off. ",
-   "translation": "",
+   "translation": "Пилот выключен\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2493,7 +2515,7 @@
    "zh": "即将向左避让大车",
    "en": "Turning left to avoid \noversized vehicle",
    "base": "Turning left to avoid \noversized vehicle",
-   "translation": "",
+   "translation": "Объезд крупного\nтранспорта слева",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2503,7 +2525,7 @@
    "zh": "即将向右避让大车",
    "en": "Turning right to avoid \noversized vehicle",
    "base": "Turning right to avoid \noversized vehicle",
-   "translation": "",
+   "translation": "Объезд крупного\nтранспорта справа",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2513,7 +2535,7 @@
    "zh": "即将向左避让障碍物",
    "en": "Turning left to avoid obstacle",
    "base": "Turning left to avoid obstacle",
-   "translation": "",
+   "translation": "Объезд препятствия слева",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2523,7 +2545,7 @@
    "zh": "即将向右避让障碍物",
    "en": "Turning right to avoid \nobstacle",
    "base": "Turning right to avoid \nobstacle",
-   "translation": "",
+   "translation": "Объезд препятствия\nсправа",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2533,7 +2555,7 @@
    "zh": "即将驶入快车道",
    "en": "Merging into fast lane",
    "base": "Merging into fast lane",
-   "translation": "",
+   "translation": "Перестроение в левый ряд",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2543,7 +2565,7 @@
    "zh": "即将向左超车",
    "en": "Overtaking on the left",
    "base": "Overtaking on the left",
-   "translation": "",
+   "translation": "Обгон слева",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2553,7 +2575,7 @@
    "zh": "即将向右超车",
    "en": "Overtaking on the right",
    "base": "Overtaking on the right",
-   "translation": "",
+   "translation": "Обгон справа",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2563,7 +2585,7 @@
    "zh": "道路变窄，即将向左变道",
    "en": "Road narrows. Turning left.",
    "base": "Road narrows. Turning left.",
-   "translation": "",
+   "translation": "Сужение дороги.\nПерестроение влево",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2573,7 +2595,7 @@
    "zh": "道路变窄，即将向右变道",
    "en": "Road narrows. Turning right.",
    "base": "Road narrows. Turning right.",
-   "translation": "",
+   "translation": "Сужение дороги.\nПерестроение вправо",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2583,7 +2605,7 @@
    "zh": "前车已起步",
    "en": "Lead vehicle starts.",
    "base": "Lead vehicle starts.",
-   "translation": "",
+   "translation": "Впереди идущий\nавтомобиль тронулся",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2593,7 +2615,7 @@
    "zh": "两侧摄像头有遮挡\n无法辅助变道",
    "en": "Cameras obstructed. \nALC failed.",
    "base": "Cameras obstructed. \nALC failed.",
-   "translation": "",
+   "translation": "Боковые камеры закрыты\nАвтоперестроение невозможно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2603,7 +2625,7 @@
    "zh": "速度设置过高",
    "en": "Set speed exceeds speed \nlimit",
    "base": "Set speed exceeds speed \nlimit",
-   "translation": "",
+   "translation": "Скорость выше\nограничения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2613,7 +2635,7 @@
    "zh": "当前车速设置过高\n建议安全驾驶",
    "en": "The set speed is high，\nsafety drving necessary",
    "base": "The set speed is high，\nsafety drving necessary",
-   "translation": "",
+   "translation": "Установлена высокая скорость\nБудьте внимательны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2623,7 +2645,7 @@
    "zh": "请先系好安全带",
    "en": "Please fasten the seat belt",
    "base": "Please fasten the seat belt",
-   "translation": "",
+   "translation": "Пристегните ремень",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2633,7 +2655,7 @@
    "zh": "请先松开刹车",
    "en": "Please release the brake \npedal",
    "base": "Please release the brake \npedal",
-   "translation": "",
+   "translation": "Отпустите педаль\nтормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2643,7 +2665,7 @@
    "zh": "驾驶辅助不可用",
    "en": "Driving Pilot unavailable",
    "base": "Driving Pilot unavailable",
-   "translation": "",
+   "translation": "Пилот недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2653,7 +2675,7 @@
    "zh": "道路条件不满足，功能不可用",
    "en": "Function unavailable. \nRoad conditions are not met.",
    "base": "Function unavailable. \nRoad conditions are not met.",
-   "translation": "",
+   "translation": "Функция недоступна.\nНеподходящая дорога",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2663,7 +2685,7 @@
    "zh": "环境不满足，功能不可用",
    "en": "Function unavailable. \nConditions are not met.",
    "base": "Function unavailable. \nConditions are not met.",
-   "translation": "",
+   "translation": "Функция недоступна.\nНеподходящие условия",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2673,7 +2695,7 @@
    "zh": "系统故障，驾驶辅助不可用",
    "en": "Driving Pilot unavailable. \nSystem error.",
    "base": "Driving Pilot unavailable. \nSystem error.",
-   "translation": "",
+   "translation": "Пилот недоступен.\nСистемная ошибка",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2683,7 +2705,7 @@
    "zh": "前方危险，请踩刹车",
    "en": "Caution!  Brake!",
    "base": "Caution!  Brake!",
-   "translation": "",
+   "translation": "Опасность! Тормозите!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2693,7 +2715,7 @@
    "zh": "正在识别车道中\n请先控制方向盘",
    "en": "Hold steering wheel. Lane \nrecognizing in progress.",
    "base": "Hold steering wheel. Lane \nrecognizing in progress.",
-   "translation": "",
+   "translation": "Распознавание полосы.\nДержите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2703,7 +2725,7 @@
    "zh": "远离大车中，请注意安全",
    "en": "Caution. \nKeeping away from \noversized vehicle.",
    "base": "Caution. \nKeeping away from \noversized vehicle.",
-   "translation": "",
+   "translation": "Внимание.\nОтдаление от крупного\nтранспорта",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2713,7 +2735,7 @@
    "zh": "附近有大车，请注意安全",
    "en": "Caution.\nOversized vehicle nearby.",
    "base": "Caution.\nOversized vehicle nearby.",
-   "translation": "",
+   "translation": "Внимание.\nРядом крупный транспорт",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2723,7 +2745,7 @@
    "zh": "已调整至限速",
    "en": "Adjusted to speed limit.",
    "base": "Adjusted to speed limit.",
-   "translation": "",
+   "translation": "Скорость подстроена\nпод ограничение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2733,7 +2755,7 @@
    "zh": "驾驶辅助暂不可用",
    "en": "Driving Pilot temporarily unavailable",
    "base": "Driving Pilot temporarily unavailable",
-   "translation": "",
+   "translation": "Пилот временно недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2743,7 +2765,7 @@
    "zh": "错过匝道，功能已切换至ICA",
    "en": "Missed ramp. \nSwitched to ICA mode.",
    "base": "Missed ramp. \nSwitched to ICA mode.",
-   "translation": "",
+   "translation": "Съезд пропущен.\nПереход в режим ICA",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2753,7 +2775,7 @@
    "zh": "转向灯控制变道未开启\n请手动变道",
    "en": "Please manually steer. \nTLC off.",
    "base": "Please manually steer. \nTLC off.",
-   "translation": "",
+   "translation": "Перестроение по поворотнику\nвыключено. Перестройтесь сами",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2763,7 +2785,7 @@
    "zh": "速度过高，请手动变道",
    "en": "Please manually steer. \nToo fast.",
    "base": "Please manually steer. \nToo fast.",
-   "translation": "",
+   "translation": "Скорость высокая.\nПерестройтесь вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2773,7 +2795,7 @@
    "zh": "速度过低，请手动变道",
    "en": "Please manually steer. \nToo slow.",
    "base": "Please manually steer. \nToo slow.",
-   "translation": "",
+   "translation": "Скорость низкая.\nПерестройтесь вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2783,7 +2805,7 @@
    "zh": "请先展开后视镜",
    "en": "Please unfold mirrors.",
    "base": "Please unfold mirrors.",
-   "translation": "",
+   "translation": "Разложите зеркала",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2793,7 +2815,7 @@
    "zh": "打转向灯期间\n请先手动控制方向盘",
    "en": "Please hold steering wheel \nbefore engage the turn \nsignal.",
    "base": "Please hold steering wheel \nbefore engage the turn \nsignal.",
-   "translation": "",
+   "translation": "При включённом поворотнике\nдержите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2813,7 +2835,7 @@
    "zh": "驾驶辅助启动中",
    "en": "Driving pilot loading.",
    "base": "Driving pilot loading.",
-   "translation": "",
+   "translation": "Пилот запускается",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2823,7 +2845,7 @@
    "zh": "ICA功能未开启\n请先在设置项中打开",
    "en": "ICA off. \nPlease access settings to enable ICA.",
    "base": "ICA off. \nPlease access settings to enable ICA.",
-   "translation": "",
+   "translation": "ICA выключен.\nВключите в настройках",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2833,7 +2855,7 @@
    "zh": "ACC功能不可用",
    "en": "ACC unavailble.",
    "base": "ACC unavailble.",
-   "translation": "",
+   "translation": "ACC недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2843,7 +2865,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2853,7 +2875,7 @@
    "zh": "紧急车道保持功能故障",
    "en": "ELK function failure",
    "base": "ELK function failure",
-   "translation": "",
+   "translation": "Неисправность экстренного\nудержания в полосе",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2863,7 +2885,7 @@
    "zh": "紧急转向辅助功能故障",
    "en": "ESA function failure",
    "base": "ESA function failure",
-   "translation": "",
+   "translation": "Неисправность экстренной\nпомощи при уклонении",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2873,7 +2895,7 @@
    "zh": "无法进入拖车模式",
    "en": "Unable to enter trailer mode",
    "base": "Unable to enter trailer mode",
-   "translation": "",
+   "translation": "Не удалось включить\nрежим буксировки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2883,7 +2905,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2893,7 +2915,7 @@
    "zh": "摄像头被异物遮挡，请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2903,7 +2925,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2913,7 +2935,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2923,7 +2945,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2933,7 +2955,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2943,7 +2965,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2953,7 +2975,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2963,7 +2985,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2973,7 +2995,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2983,7 +3005,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -2993,7 +3015,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3003,7 +3025,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3013,7 +3035,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3023,7 +3045,7 @@
    "zh": "自适应巡航功能故障",
    "en": "ACC function failure",
    "base": "ACC function failure",
-   "translation": "",
+   "translation": "Неисправность ACC",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3033,7 +3055,7 @@
    "zh": "智能限速功能故障",
    "en": "ISLC function failure",
    "base": "ISLC function failure",
-   "translation": "",
+   "translation": "Неисправность ISLC",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3043,7 +3065,7 @@
    "zh": "智能巡航辅助功能故障",
    "en": "ICA function failure",
    "base": "ICA function failure",
-   "translation": "",
+   "translation": "Неисправность ICA",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3053,7 +3075,7 @@
    "zh": "触发式变道辅助功能故障",
    "en": "PLC function failure",
    "base": "PLC function failure",
-   "translation": "",
+   "translation": "Неисправность помощи\nпри перестроении",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3063,7 +3085,7 @@
    "zh": "前车驶离提醒功能故障",
    "en": "FVSR function failure",
    "base": "FVSR function failure",
-   "translation": "",
+   "translation": "Неисправность оповещения\nо троганьи впереди идущего",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3073,7 +3095,7 @@
    "zh": "交通灯识别功能故障",
    "en": "GLA function failure",
    "base": "GLA function failure",
-   "translation": "",
+   "translation": "Неисправность распознавания\nсветофоров",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3083,7 +3105,7 @@
    "zh": "交通标志识别功能故障",
    "en": "TSR function failure",
    "base": "TSR function failure",
-   "translation": "",
+   "translation": "Неисправность распознавания\nдорожных знаков",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3093,7 +3115,7 @@
    "zh": "车道保持辅助功能故障",
    "en": "LKA function failure",
    "base": "LKA function failure",
-   "translation": "",
+   "translation": "Неисправность удержания\nв полосе (LKA)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3103,7 +3125,7 @@
    "zh": "横向控制暂时退出\n可手转方向盘进行变道",
    "en": "Please manually steer.  \nLateral control quit.",
    "base": "Please manually steer.  \nLateral control quit.",
-   "translation": "",
+   "translation": "Удержание в полосе отключено\nМожно перестроиться вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3113,7 +3135,7 @@
    "zh": "开始时间",
    "en": "Start time",
    "base": "Start time",
-   "translation": "",
+   "translation": "Начало",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3123,7 +3145,7 @@
    "zh": "结束时间",
    "en": "End time",
    "base": "End time",
-   "translation": "",
+   "translation": "Конец",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3133,7 +3155,7 @@
    "zh": "当前电量",
    "en": "SOC",
    "base": "SOC",
-   "translation": "",
+   "translation": "Заряд",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3143,7 +3165,7 @@
    "zh": "目标电量",
    "en": "Target SOC",
    "base": "Target SOC",
-   "translation": "",
+   "translation": "Цель",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3153,7 +3175,7 @@
    "zh": "本次行驶",
    "en": "Since started",
    "base": "Since started",
-   "translation": "",
+   "translation": "С запуска",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3163,7 +3185,7 @@
    "zh": "增程器无法启动",
    "en": "REV can't start",
    "base": "REV can't start",
-   "translation": "",
+   "translation": "Не удаётся запустить ДВС",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3173,7 +3195,7 @@
    "zh": "发动机无法启动\n请关注电量",
    "en": "Engine can not start,\nplease check the battery",
    "base": "Engine can not start,\nplease check the battery",
-   "translation": "",
+   "translation": "ДВС не запускается\nПроверьте заряд батареи",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3183,7 +3205,7 @@
    "zh": "两侧雷达有遮挡\n无法辅助变道",
    "en": "Radars obstructed. \nALC failed.",
    "base": "Radars obstructed. \nALC failed.",
-   "translation": "",
+   "translation": "Боковые радары закрыты\nАвтоперестроение невозможно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3193,7 +3215,7 @@
    "zh": "无法进入匝道\n领航驾驶辅助已退出",
    "en": "On-ramp failed. NOA quit.",
    "base": "On-ramp failed. NOA quit.",
-   "translation": "",
+   "translation": "Не удалось въехать в съезд\nNOA выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3203,7 +3225,7 @@
    "zh": "正在返回原车道\n请注意安全",
    "en": "Attention, returning to the \nego lane",
    "base": "Attention, returning to the \nego lane",
-   "translation": "",
+   "translation": "Возврат в свою полосу\nБудьте внимательны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3213,7 +3235,7 @@
    "zh": "摄像头被异物遮挡，请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3223,7 +3245,7 @@
    "zh": "摄像头被异物遮挡\n请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3233,7 +3255,7 @@
    "zh": "摄像头被异物遮挡，请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3243,7 +3265,7 @@
    "zh": "摄像头被异物遮挡\n请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3253,7 +3275,7 @@
    "zh": "车身摄像头/雷达遮挡\n请立即控制车辆",
    "en": "Please control the steering \nwheel. Body camera/radar \nobstructed",
    "base": "Please control the steering \nwheel. Body camera/radar \nobstructed",
-   "translation": "",
+   "translation": "Закрыты камеры/радары кузова\nДержите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3263,7 +3285,7 @@
    "zh": "1000m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 1000m",
    "base": "Ready to take over. \nNOA will quit after 1000m",
-   "translation": "",
+   "translation": "NOA выключится через 1000 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3273,7 +3295,7 @@
    "zh": "400m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 400m",
    "base": "Ready to take over. \nNOA will quit after 400m",
-   "translation": "",
+   "translation": "NOA выключится через 400 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3283,7 +3305,7 @@
    "zh": "100m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 100m",
    "base": "Ready to take over. \nNOA will quit after 100m",
-   "translation": "",
+   "translation": "NOA выключится через 100 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3293,7 +3315,7 @@
    "zh": "300m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 300m",
    "base": "Ready to take over. \nNOA will quit after 300m",
-   "translation": "",
+   "translation": "NOA выключится через 300 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3303,7 +3325,7 @@
    "zh": "200m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 200m",
    "base": "Ready to take over. \nNOA will quit after 200m",
-   "translation": "",
+   "translation": "NOA выключится через 200 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3313,7 +3335,7 @@
    "zh": "900m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 900m",
    "base": "Ready to take over. \nNOA will quit after 900m",
-   "translation": "",
+   "translation": "NOA выключится через 900 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3323,7 +3345,7 @@
    "zh": "800m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 800m",
    "base": "Ready to take over. \nNOA will quit after 800m",
-   "translation": "",
+   "translation": "NOA выключится через 800 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3333,7 +3355,7 @@
    "zh": "700m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 700m",
    "base": "Ready to take over. \nNOA will quit after 700m",
-   "translation": "",
+   "translation": "NOA выключится через 700 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3343,7 +3365,7 @@
    "zh": "600m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 600m",
    "base": "Ready to take over. \nNOA will quit after 600m",
-   "translation": "",
+   "translation": "NOA выключится через 600 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3353,7 +3375,7 @@
    "zh": "500m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 500m",
    "base": "Ready to take over. \nNOA will quit after 500m",
-   "translation": "",
+   "translation": "NOA выключится через 500 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3363,7 +3385,7 @@
    "zh": "50m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 50m",
    "base": "Ready to take over. \nNOA will quit after 50m",
-   "translation": "",
+   "translation": "NOA выключится через 50 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3373,7 +3395,7 @@
    "zh": "摄像头被异物遮挡，请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3383,7 +3405,7 @@
    "zh": "50m后领航辅助将\n退出，请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 50m",
    "base": "Ready to take over. \nNOA will quit after 50m",
-   "translation": "",
+   "translation": "NOA выключится через 50 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3393,7 +3415,7 @@
    "zh": "摄像头被异物遮挡，请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3403,7 +3425,7 @@
    "zh": "系统故障\n请立即接管车辆",
    "en": "Take over immediately. \nError. ",
    "base": "Take over immediately. \nError. ",
-   "translation": "",
+   "translation": "Системная ошибка\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3413,7 +3435,7 @@
    "zh": "雷达被异物覆盖，请清除",
    "en": "Radars obstructed. \nKeep clear.",
    "base": "Radars obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Радары закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3423,7 +3445,7 @@
    "zh": "雷达被异物覆盖\n请清除",
    "en": "Radars obstructed. \nKeep clear.",
    "base": "Radars obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Радары закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3433,7 +3455,7 @@
    "zh": "摄像头被异物遮挡\n请清除",
    "en": "Cameras obstructed. \nKeep clear.",
    "base": "Cameras obstructed. \nKeep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты.\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3443,7 +3465,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3453,7 +3475,7 @@
    "zh": "前方角雷达系统故障",
    "en": "The front corner radar is error",
    "base": "The front corner radar is error",
-   "translation": "",
+   "translation": "Ошибка переднего\nуглового радара",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3463,7 +3485,7 @@
    "zh": "智能远光灯功能故障",
    "en": "IHBC function failure",
    "base": "IHBC function failure",
-   "translation": "",
+   "translation": "Неисправность автоматического\nдальнего света",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3483,7 +3505,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3493,7 +3515,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3503,7 +3525,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3513,7 +3535,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3523,7 +3545,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3533,7 +3555,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3543,7 +3565,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3553,7 +3575,7 @@
    "zh": "领航辅助已退出\n请控制车辆",
    "en": "Take over please. NOA Exit",
    "base": "Take over please. NOA Exit",
-   "translation": "",
+   "translation": "NOA выключен\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3563,7 +3585,7 @@
    "zh": "领航辅助已退出\n请立即控制车辆",
    "en": "NOA Exit, Please  control the \nsteering wheel",
    "base": "NOA Exit, Please  control the \nsteering wheel",
-   "translation": "",
+   "translation": "NOA выключен\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3573,7 +3595,7 @@
    "zh": "领航辅助已退出\n请立即控制车辆",
    "en": "Take over immediately.\nNOA Exit",
    "base": "Take over immediately.\nNOA Exit",
-   "translation": "",
+   "translation": "NOA выключен\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3583,7 +3605,7 @@
    "zh": "领航辅助已退出\n请立即控制车辆",
    "en": "NOA Exit, Please  control the \nsteering wheel",
    "base": "NOA Exit, Please  control the \nsteering wheel",
-   "translation": "",
+   "translation": "NOA выключен\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3593,7 +3615,7 @@
    "zh": "路况复杂\n请手动汇入",
    "en": "Road  condition \ncomplex. Hold\nsteering wheel and\ndrive to the major \nroad manually.",
    "base": "Road  condition \ncomplex. Hold\nsteering wheel and\ndrive to the major \nroad manually.",
-   "translation": "",
+   "translation": "Сложная дорога.\nДержите руль и\nвыезжайте на главную\nвручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3603,7 +3625,7 @@
    "zh": "车道巡航辅助已退出\n请控制车辆",
    "en": "Take over please. \nICA Exit",
    "base": "Take over please. \nICA Exit",
-   "translation": "",
+   "translation": "ICA выключен\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3613,7 +3635,7 @@
    "zh": "路况复杂，请手动\n变道进入匝道",
    "en": "Road  condition \ncomplex. Hold \nsteering wheel to \ndrive manually.",
    "base": "Road  condition \ncomplex. Hold \nsteering wheel to \ndrive manually.",
-   "translation": "",
+   "translation": "Сложная дорога.\nДержите руль и\nперестройтесь вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3633,7 +3655,7 @@
    "zh": "当前车辆可跟随\n前车起步",
    "en": "The state resumes to \nfollow the front \nvehicle.",
    "base": "The state resumes to \nfollow the front \nvehicle.",
-   "translation": "",
+   "translation": "Доступно автотрогание\nза впереди идущим",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3643,7 +3665,7 @@
    "zh": "当前为ICA状态\n领航辅助已退出",
    "en": "ICA active. NOA Exit",
    "base": "ICA active. NOA Exit",
-   "translation": "",
+   "translation": "Режим ICA\nNOA выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3653,7 +3675,7 @@
    "zh": "当前为ICA状态\n领航辅助已退出",
    "en": "ICA active. NOA Exit",
    "base": "ICA active. NOA Exit",
-   "translation": "",
+   "translation": "Режим ICA\nNOA выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3663,7 +3685,7 @@
    "zh": "请先挂前进挡",
    "en": "Please switch to \nD(Drive) gear",
    "base": "Please switch to \nD(Drive) gear",
-   "translation": "",
+   "translation": "Включите D",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3673,7 +3695,7 @@
    "zh": "请先释放电子驻车",
    "en": "Please release the \nParking brake(EPB)",
    "base": "Please release the \nParking brake(EPB)",
-   "translation": "",
+   "translation": "Отпустите стояночный\nтормоз",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3683,7 +3705,7 @@
    "zh": "请先开启车身稳定系统",
    "en": "Please enable the \nESP(Electronic \nStability Program)",
    "base": "Please enable the \nESP(Electronic \nStability Program)",
-   "translation": "",
+   "translation": "Включите систему\nстабилизации ESP",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3703,7 +3725,7 @@
    "zh": "车道巡航辅助已退出",
    "en": "ICA Exit.",
    "base": "ICA Exit.",
-   "translation": "",
+   "translation": "ICA выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3713,7 +3735,7 @@
    "zh": "无法进入匝道\n领航辅助已退出",
    "en": "On-ramp failed. NOA Exit.",
    "base": "On-ramp failed. NOA Exit.",
-   "translation": "",
+   "translation": "Не удалось въехать в съезд\nNOA выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3723,7 +3745,7 @@
    "zh": "陡坡缓降工作中\nACC无法激活",
    "en": "HDC Actived, ACC\nunavailable",
    "base": "HDC Actived, ACC\nunavailable",
-   "translation": "",
+   "translation": "Работает HDC\nACC недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3733,7 +3755,7 @@
    "zh": "车道巡航辅助已退出\n请控制方向盘",
    "en": "ICA Exit. Please Take \nover the steering \nwheel",
    "base": "ICA Exit. Please Take \nover the steering \nwheel",
-   "translation": "",
+   "translation": "ICA выключен.\nВозьмите\nуправление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3743,7 +3765,7 @@
    "zh": "车道巡航辅助已退出\n请控制方向盘",
    "en": "ICA Exit. Please Take over the steering wheel",
    "base": "ICA Exit. Please Take over the steering wheel",
-   "translation": "",
+   "translation": "ICA выключен. Возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3753,7 +3775,7 @@
    "zh": "车道巡航辅助已退出\n请控制方向盘",
    "en": "ICA Exit. Please Take over the steering wheel",
    "base": "ICA Exit. Please Take over the steering wheel",
-   "translation": "",
+   "translation": "ICA выключен. Возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3763,7 +3785,7 @@
    "zh": "请先开启车身稳定系统",
    "en": "Please enable the ESP(Electronic \nStability Program)",
    "base": "Please enable the ESP(Electronic \nStability Program)",
-   "translation": "",
+   "translation": "Включите систему стабилизации\nESP",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3773,7 +3795,7 @@
    "zh": "路况复杂\n请手动汇入",
    "en": "Road  condition complex. Hold steering \nwheel and drive to the major road manually.",
    "base": "Road  condition complex. Hold steering \nwheel and drive to the major road manually.",
-   "translation": "",
+   "translation": "Сложная дорога. Держите руль\nи выезжайте на главную вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3783,7 +3805,7 @@
    "zh": "路况复杂，请手动\n变道进入匝道",
    "en": "Road  condition complex. Hold \nsteering wheel to drive manually.",
    "base": "Road  condition complex. Hold \nsteering wheel to drive manually.",
-   "translation": "",
+   "translation": "Сложная дорога. Держите\nруль и перестройтесь вручную",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3793,7 +3815,7 @@
    "zh": "当前车辆可跟随\n前车起步",
    "en": "The state resumes to follow the \nfront vehicle.",
    "base": "The state resumes to follow the \nfront vehicle.",
-   "translation": "",
+   "translation": "Доступно автотрогание за\nвпереди идущим",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3803,7 +3825,7 @@
    "zh": "车辆故障\n请联系岚图交付中心",
    "en": "Vehicle fault, and\ncontact the VOYAH dealer",
    "base": "Vehicle fault, and\ncontact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3813,7 +3835,7 @@
    "zh": "车辆故障，请靠边停车\n并联系岚图交付中心",
    "en": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
    "base": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля.\nОстановитесь и обратитесь\nк дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3823,7 +3845,7 @@
    "zh": "请轻微转动方向盘",
    "en": "Apply slight turning\nforce to steering\nwheel",
    "base": "Apply slight turning\nforce to steering\nwheel",
-   "translation": "",
+   "translation": "Слегка поверните\nруль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3833,7 +3855,7 @@
    "zh": "请轻微转动方向盘",
    "en": "Apply slight turning force to steering wheel",
    "base": "Apply slight turning force to steering wheel",
-   "translation": "",
+   "translation": "Слегка поверните руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3843,7 +3865,7 @@
    "zh": "车辆故障，请联系岚图交付中心",
    "en": "Vehicle fault, and contact the VOYAH dealer",
    "base": "Vehicle fault, and contact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля, обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3853,7 +3875,7 @@
    "zh": "手机遗忘在车上",
    "en": "Please take away your \ncellphone",
    "base": "Please take away your \ncellphone",
-   "translation": "",
+   "translation": "Не забудьте телефон",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3863,7 +3885,7 @@
    "zh": "后方角雷达系统故障",
    "en": "The rear corner radar is error",
    "base": "The rear corner radar is error",
-   "translation": "",
+   "translation": "Ошибка заднего\nуглового радара",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3873,7 +3895,7 @@
    "zh": "电枪已连接，车辆\n不能启动",
    "en": "Can't start for charging/\ndischarging connected",
    "base": "Can't start for charging/\ndischarging connected",
-   "translation": "",
+   "translation": "Подключён зарядный кабель\nЗапуск невозможен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3883,7 +3905,7 @@
    "zh": "充电已完成",
    "en": "Charging completed",
    "base": "Charging completed",
-   "translation": "",
+   "translation": "Зарядка завершена",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3893,7 +3915,7 @@
    "zh": "当前续航",
    "en": "Current range",
    "base": "Current range",
-   "translation": "",
+   "translation": "Запас хода",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3903,7 +3925,7 @@
    "zh": "预约充电已激活",
    "en": "Scheduled charging",
    "base": "Scheduled charging",
-   "translation": "",
+   "translation": "Зарядка по расписанию",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3913,7 +3935,7 @@
    "zh": "请注意路况",
    "en": "Pay attention to the road\nconditions",
    "base": "Pay attention to the road\nconditions",
-   "translation": "",
+   "translation": "Следите за дорожной\nобстановкой",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3923,7 +3945,7 @@
    "zh": "200m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 200m",
    "base": "Ready to take over. \nNOA will quit \nafter 200m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 200 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3933,7 +3955,7 @@
    "zh": "100m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 100m",
    "base": "Ready to take over. \nNOA will quit \nafter 100m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 100 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3943,7 +3965,7 @@
    "zh": "300m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 300m",
    "base": "Ready to take over. \nNOA will quit \nafter 300m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 300 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3953,7 +3975,7 @@
    "zh": "400m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 400m",
    "base": "Ready to take over. \nNOA will quit \nafter 400m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 400 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3963,7 +3985,7 @@
    "zh": "1000m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 1000m",
    "base": "Ready to take over. \nNOA will quit \nafter 1000m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 1000 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3973,7 +3995,7 @@
    "zh": "900m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 900m",
    "base": "Ready to take over. \nNOA will quit \nafter 900m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 900 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3983,7 +4005,7 @@
    "zh": "800m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 800m",
    "base": "Ready to take over. \nNOA will quit \nafter 800m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 800 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -3993,7 +4015,7 @@
    "zh": "700m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 700m",
    "base": "Ready to take over. \nNOA will quit \nafter 700m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 700 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4003,7 +4025,7 @@
    "zh": "600m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 600m",
    "base": "Ready to take over. \nNOA will quit \nafter 600m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 600 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4013,7 +4035,7 @@
    "zh": "500m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 500m",
    "base": "Ready to take over. \nNOA will quit \nafter 500m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 500 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4023,7 +4045,7 @@
    "zh": "50m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit \nafter 50m",
    "base": "Ready to take over. \nNOA will quit \nafter 50m",
-   "translation": "",
+   "translation": "NOA выключится\nчерез 50 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4033,7 +4055,7 @@
    "zh": "1000m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 1000m",
    "base": "Ready to take over. \nNOA will quit after 1000m",
-   "translation": "",
+   "translation": "NOA выключится через 1000 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4043,7 +4065,7 @@
    "zh": "900m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 900m",
    "base": "Ready to take over. \nNOA will quit after 900m",
-   "translation": "",
+   "translation": "NOA выключится через 900 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4053,7 +4075,7 @@
    "zh": "800m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 800m",
    "base": "Ready to take over. \nNOA will quit after 800m",
-   "translation": "",
+   "translation": "NOA выключится через 800 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4063,7 +4085,7 @@
    "zh": "700m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 700m",
    "base": "Ready to take over. \nNOA will quit after 700m",
-   "translation": "",
+   "translation": "NOA выключится через 700 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4073,7 +4095,7 @@
    "zh": "600m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 600m",
    "base": "Ready to take over. \nNOA will quit after 600m",
-   "translation": "",
+   "translation": "NOA выключится через 600 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4083,7 +4105,7 @@
    "zh": "500m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 500m",
    "base": "Ready to take over. \nNOA will quit after 500m",
-   "translation": "",
+   "translation": "NOA выключится через 500 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4093,7 +4115,7 @@
    "zh": "400m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 400m",
    "base": "Ready to take over. \nNOA will quit after 400m",
-   "translation": "",
+   "translation": "NOA выключится через 400 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4103,7 +4125,7 @@
    "zh": "300m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 300m",
    "base": "Ready to take over. \nNOA will quit after 300m",
-   "translation": "",
+   "translation": "NOA выключится через 300 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4113,7 +4135,7 @@
    "zh": "200m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 200m",
    "base": "Ready to take over. \nNOA will quit after 200m",
-   "translation": "",
+   "translation": "NOA выключится через 200 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4123,7 +4145,7 @@
    "zh": "100m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 100m",
    "base": "Ready to take over. \nNOA will quit after 100m",
-   "translation": "",
+   "translation": "NOA выключится через 100 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4133,7 +4155,7 @@
    "zh": "50m后\n领航辅助将退出\n请立即控制车辆",
    "en": "Ready to take over. \nNOA will quit after 50m",
    "base": "Ready to take over. \nNOA will quit after 50m",
-   "translation": "",
+   "translation": "NOA выключится через 50 м\nВозьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4143,7 +4165,7 @@
    "zh": "请停车左右打满舵并回正",
    "en": "Please stop , turn left and right to \nfull rudder , return to alignment",
    "base": "Please stop , turn left and right to \nfull rudder , return to alignment",
-   "translation": "",
+   "translation": "Остановитесь, поверните руль\nдо упора влево и вправо,\nзатем выровняйте",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4153,7 +4175,7 @@
    "zh": "请先关好车门或引擎盖",
    "en": "Please close the door\nor the engine hood.",
    "base": "Please close the door\nor the engine hood.",
-   "translation": "",
+   "translation": "Закройте двери\nили капот",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4163,7 +4185,7 @@
    "zh": "动力电池电量低\n请踩制动踏板",
    "en": "Power battery low\nPlease press brake pedal",
    "base": "Power battery low\nPlease press brake pedal",
-   "translation": "",
+   "translation": "Низкий заряд батареи\nНажмите педаль тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4173,7 +4195,7 @@
    "zh": "发动机启动失败\n请尝试重新上电",
    "en": "Engine failed to start,\nPlease try to power on again",
    "base": "Engine failed to start,\nPlease try to power on again",
-   "translation": "",
+   "translation": "ДВС не запустился\nПерезапустите автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4183,7 +4205,7 @@
    "zh": "油量不足\n发动机无法启动",
    "en": "Insuifficient fuel to start the Engine",
    "base": "Insuifficient fuel to start the Engine",
-   "translation": "",
+   "translation": "Мало топлива\nДВС не запустится",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4193,7 +4215,7 @@
    "zh": "展车模式",
    "en": "Exhibition mode",
    "base": "Exhibition mode",
-   "translation": "",
+   "translation": "Выставочный режим",
    "apps": [
     "gauge",
     "point",
@@ -4205,7 +4227,7 @@
    "zh": "请轻微转动方向盘",
    "en": "Apply slight turning force to\nsteering wheel",
    "base": "Apply slight turning force to\nsteering wheel",
-   "translation": "",
+   "translation": "Слегка поверните\nруль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4215,7 +4237,7 @@
    "zh": "车辆故障，请靠边停车\n并联系岚图交付中心",
    "en": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
    "base": "Vehicle fault, pull over and \ncontact the VOYAH dealer",
-   "translation": "",
+   "translation": "Неисправность автомобиля.\nОстановитесь и обратитесь\nк дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4225,7 +4247,7 @@
    "zh": "请停车左右打满舵并回正",
    "en": "Please stop , turn left and right to \nfull rudder , return to alignment",
    "base": "Please stop , turn left and right to \nfull rudder , return to alignment",
-   "translation": "",
+   "translation": "Остановитесь, поверните руль\nдо упора влево и вправо,\nзатем выровняйте",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4245,7 +4267,7 @@
    "zh": "请维修ETC",
    "en": "Please repair ETC",
    "base": "Please repair ETC",
-   "translation": "",
+   "translation": "Требуется ремонт ETC",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4265,7 +4287,7 @@
    "zh": "洗涤液位低",
    "en": "Low washer fluid level",
    "base": "Low washer fluid level",
-   "translation": "",
+   "translation": "Низкий уровень\nомывающей жидкости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4275,7 +4297,7 @@
    "zh": "请添加燃油",
    "en": "Please refuel",
    "base": "Please refuel",
-   "translation": "",
+   "translation": "Заправьте автомобиль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4285,7 +4307,7 @@
    "zh": "低频天线故障",
    "en": "Low frequency antenna failure",
    "base": "Low frequency antenna failure",
-   "translation": "",
+   "translation": "Неисправность НЧ-антенны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4295,7 +4317,7 @@
    "zh": "解锁按键失效",
    "en": "Unlock button failed",
    "base": "Unlock button failed",
-   "translation": "",
+   "translation": "Неисправна кнопка\nразблокировки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4305,7 +4327,7 @@
    "zh": "P按键失效",
    "en": "P button failed",
    "base": "P button failed",
-   "translation": "",
+   "translation": "Неисправна кнопка P",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4315,7 +4337,7 @@
    "zh": "疲劳检测摄像头故障",
    "en": "DMS camera failure",
    "base": "DMS camera failure",
-   "translation": "",
+   "translation": "Неисправна камера\nконтроля усталости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4325,7 +4347,7 @@
    "zh": "疲劳检测摄像头遮挡",
    "en": "DMS camera blocked",
    "base": "DMS camera blocked",
-   "translation": "",
+   "translation": "Камера контроля\nусталости закрыта",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4335,7 +4357,7 @@
    "zh": "疲劳监测系统故障",
    "en": "DMS system malfunction",
    "base": "DMS system malfunction",
-   "translation": "",
+   "translation": "Неисправность системы\nконтроля усталости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4345,7 +4367,7 @@
    "zh": "夜视系统故障",
    "en": "NVS failure",
    "base": "NVS failure",
-   "translation": "",
+   "translation": "Неисправно ночное видение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4355,7 +4377,7 @@
    "zh": "右侧倒车灯故障",
    "en": "Right reverse lamp failure",
    "base": "Right reverse lamp failure",
-   "translation": "",
+   "translation": "Неисправен правый\nфонарь заднего хода",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4365,7 +4387,7 @@
    "zh": "左侧倒车灯故障",
    "en": "Left reverse lamp failure",
    "base": "Left reverse lamp failure",
-   "translation": "",
+   "translation": "Неисправен левый\nфонарь заднего хода",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4375,7 +4397,7 @@
    "zh": "右后刹车灯故障",
    "en": "RR brake lamp failure",
    "base": "RR brake lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nправый стоп-сигнал",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4385,7 +4407,7 @@
    "zh": "高位刹车灯故障",
    "en": "High-mount stop lamp failure",
    "base": "High-mount stop lamp failure",
-   "translation": "",
+   "translation": "Неисправен верхний\nстоп-сигнал",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4395,7 +4417,7 @@
    "zh": "尾门上刹车灯故障",
    "en": "Tailgate brake lamp failure",
    "base": "Tailgate brake lamp failure",
-   "translation": "",
+   "translation": "Неисправен стоп-сигнал\nна двери багажника",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4405,7 +4427,7 @@
    "zh": "左后刹车灯故障",
    "en": "LR brake lamp failure",
    "base": "LR brake lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nлевый стоп-сигнал",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4415,7 +4437,7 @@
    "zh": "右前日间行车灯故障",
    "en": "RF DRL failure",
    "base": "RF DRL failure",
-   "translation": "",
+   "translation": "Неисправен передний\nправый ДХО",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4425,7 +4447,7 @@
    "zh": "左前日间行车灯故障",
    "en": "LF DRL failure",
    "base": "LF DRL failure",
-   "translation": "",
+   "translation": "Неисправен передний\nлевый ДХО",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4435,7 +4457,7 @@
    "zh": "前部中间右侧位置灯故障",
    "en": "Front Mid.'s RT pos. lamp failure",
    "base": "Front Mid.'s RT pos. lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nсредний правый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4445,7 +4467,7 @@
    "zh": "前部中间左侧位置灯故障",
    "en": "Front Mid.'s LT pos. lamp failure",
    "base": "Front Mid.'s LT pos. lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nсредний левый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4455,7 +4477,7 @@
    "zh": "右后中侧转向灯故障",
    "en": "RR / Mid. turn lamp failure",
    "base": "RR / Mid. turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний правый\nсредний поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4465,7 +4487,7 @@
    "zh": "无钥匙启动系统故障",
    "en": "Keyless start system failure",
    "base": "Keyless start system failure",
-   "translation": "",
+   "translation": "Неисправность системы\nбесключевого запуска",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4475,7 +4497,7 @@
    "zh": "低速行人报警器故障",
    "en": "VSP failure",
    "base": "VSP failure",
-   "translation": "",
+   "translation": "Неисправно звуковое\nоповещение пешеходов",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4495,7 +4517,7 @@
    "zh": "后部中间位置灯故障",
    "en": "Rear Mid. position lamp failure",
    "base": "Rear Mid. position lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nсредний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4505,7 +4527,7 @@
    "zh": "右后侧转向灯故障",
    "en": "RR turn lamp failure",
    "base": "RR turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nправый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4515,7 +4537,7 @@
    "zh": "左后侧转向灯故障",
    "en": "LR turn lamp failure",
    "base": "LR turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nлевый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4525,7 +4547,7 @@
    "zh": "右前侧转向灯故障",
    "en": "RF turn lamp failure",
    "base": "RF turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nправый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4535,7 +4557,7 @@
    "zh": "左前侧转向灯故障",
    "en": "LF turn lamp failure",
    "base": "LF turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nлевый поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4545,7 +4567,7 @@
    "zh": "右侧雾灯故障",
    "en": "Right fog lamp failure",
    "base": "Right fog lamp failure",
-   "translation": "",
+   "translation": "Неисправна правая\nпротивотуманная фара",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4555,7 +4577,7 @@
    "zh": "左侧雾灯故障",
    "en": "Left fog lamp failure",
    "base": "Left fog lamp failure",
-   "translation": "",
+   "translation": "Неисправна левая\nпротивотуманная фара",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4565,7 +4587,7 @@
    "zh": "左后中侧转向灯故障",
    "en": "LR / Mid. turn lamp failure",
    "base": "LR / Mid. turn lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний левый\nсредний поворотник",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4575,7 +4597,7 @@
    "zh": "右后位置灯故障",
    "en": "RR position lamp failure",
    "base": "RR position lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nправый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4585,7 +4607,7 @@
    "zh": "左后位置灯故障",
    "en": "RL position lamp failure",
    "base": "RL position lamp failure",
-   "translation": "",
+   "translation": "Неисправен задний\nлевый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4595,7 +4617,7 @@
    "zh": "前部右侧位置灯故障",
    "en": "RF position lamp failure",
    "base": "RF position lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nправый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4605,7 +4627,7 @@
    "zh": "前部左侧位置灯故障",
    "en": "LF position lamp failure",
    "base": "LF position lamp failure",
-   "translation": "",
+   "translation": "Неисправен передний\nлевый габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4615,7 +4637,7 @@
    "zh": "右侧远光灯故障",
    "en": "Right high beam failure",
    "base": "Right high beam failure",
-   "translation": "",
+   "translation": "Неисправен дальний свет\n(правая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4625,7 +4647,7 @@
    "zh": "左侧远光灯故障",
    "en": "Left high beam failure",
    "base": "Left high beam failure",
-   "translation": "",
+   "translation": "Неисправен дальний свет\n(левая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4635,7 +4657,7 @@
    "zh": "右侧近光灯故障",
    "en": "Right low beam failure",
    "base": "Right low beam failure",
-   "translation": "",
+   "translation": "Неисправен ближний свет\n(правая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4645,7 +4667,7 @@
    "zh": "左侧近光灯故障",
    "en": "Left low beam failure",
    "base": "Left low beam failure",
-   "translation": "",
+   "translation": "Неисправен ближний свет\n(левая фара)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4655,7 +4677,7 @@
    "zh": "夹紧力不足",
    "en": "Insufficient clamping force",
    "base": "Insufficient clamping force",
-   "translation": "",
+   "translation": "Недостаточное усилие\nстояночного тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4665,7 +4687,7 @@
    "zh": "EPB驻车制动器故障",
    "en": "EPB failure",
    "base": "EPB failure",
-   "translation": "",
+   "translation": "Неисправность\nстояночного тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4675,7 +4697,7 @@
    "zh": "右后轮胎传感器电池电量低",
    "en": "RR TPMS low battery",
    "base": "RR TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4685,7 +4707,7 @@
    "zh": "右后轮胎传感器失效",
    "en": "RR TPMS failed",
    "base": "RR TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4695,7 +4717,7 @@
    "zh": "右后轮胎温过高",
    "en": "RR tire temperature high",
    "base": "RR tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4705,7 +4727,7 @@
    "zh": "右后轮胎压力过高",
    "en": "RR tire pressure high",
    "base": "RR tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4715,7 +4737,7 @@
    "zh": "右后轮胎压力过低",
    "en": "RR tire pressure low",
    "base": "RR tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4725,7 +4747,7 @@
    "zh": "右后轮胎快速漏气",
    "en": "A fast leak in RR tire",
    "base": "A fast leak in RR tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nзадняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4735,7 +4757,7 @@
    "zh": "左后轮胎传感器电池电量低",
    "en": "LR TPMS low battery",
    "base": "LR TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4745,7 +4767,7 @@
    "zh": "左后轮胎传感器失效",
    "en": "LR TPMS failed",
    "base": "LR TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4755,7 +4777,7 @@
    "zh": "左后轮胎温过高",
    "en": "LR tire temperature high",
    "base": "LR tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4765,7 +4787,7 @@
    "zh": "左后轮胎压力过高",
    "en": "LR tire pressure high",
    "base": "LR tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4775,7 +4797,7 @@
    "zh": "左后轮胎压力过低",
    "en": "LR tire pressure low",
    "base": "LR tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4785,7 +4807,7 @@
    "zh": "左后轮胎快速漏气",
    "en": "A fast leak in LR tire",
    "base": "A fast leak in LR tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nзадняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4795,7 +4817,7 @@
    "zh": "右前轮胎传感器电池电量低",
    "en": "RF TPMS low battery",
    "base": "RF TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4805,7 +4827,7 @@
    "zh": "右前轮胎传感器失效",
    "en": "RF TPMS failed",
    "base": "RF TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4815,7 +4837,7 @@
    "zh": "右前轮胎温过高",
    "en": "RF tire temperature high",
    "base": "RF tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4825,7 +4847,7 @@
    "zh": "右前轮胎压力过高",
    "en": "RF tire pressure high",
    "base": "RF tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4835,7 +4857,7 @@
    "zh": "右前轮胎压力过低",
    "en": "RF tire pressure low",
    "base": "RF tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4845,7 +4867,7 @@
    "zh": "右前轮胎快速漏气",
    "en": "A fast leak in RF tire",
    "base": "A fast leak in RF tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nпередняя правая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4855,7 +4877,7 @@
    "zh": "左前轮胎传感器电池电量低",
    "en": "LF TPMS low battery",
    "base": "LF TPMS low battery",
-   "translation": "",
+   "translation": "Разряжен датчик давления:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4865,7 +4887,7 @@
    "zh": "左前轮胎传感器失效",
    "en": "LF TPMS failed",
    "base": "LF TPMS failed",
-   "translation": "",
+   "translation": "Отказ датчика давления:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4875,7 +4897,7 @@
    "zh": "左前轮胎温过高",
    "en": "LF tire temperature high",
    "base": "LF tire temperature high",
-   "translation": "",
+   "translation": "Высокая температура:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4885,7 +4907,7 @@
    "zh": "左前轮胎压力过高",
    "en": "LF tire pressure high",
    "base": "LF tire pressure high",
-   "translation": "",
+   "translation": "Высокое давление:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4895,7 +4917,7 @@
    "zh": "左前轮胎压力过低",
    "en": "LF tire pressure low",
    "base": "LF tire pressure low",
-   "translation": "",
+   "translation": "Низкое давление:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4905,7 +4927,7 @@
    "zh": "左前轮胎快速漏气",
    "en": "A fast leak in LF tire",
    "base": "A fast leak in LF tire",
-   "translation": "",
+   "translation": "Быстрая утечка воздуха:\nпередняя левая шина",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4925,7 +4947,7 @@
    "zh": "坡道辅助功能故障",
    "en": "HAC function failure",
    "base": "HAC function failure",
-   "translation": "",
+   "translation": "Неисправность помощи\nпри старте на подъёме",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4935,7 +4957,7 @@
    "zh": "液压制动助力辅助失效",
    "en": "HBB assistance failed",
    "base": "HBB assistance failed",
-   "translation": "",
+   "translation": "Отказ усилителя тормозов",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4945,7 +4967,7 @@
    "zh": "安全气囊故障",
    "en": "Airbag failure",
    "base": "Airbag failure",
-   "translation": "",
+   "translation": "Неисправность SRS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4955,7 +4977,7 @@
    "zh": "助力系统故障",
    "en": "EPS failure",
    "base": "EPS failure",
-   "translation": "",
+   "translation": "Неисправность ЭУР",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4975,7 +4997,7 @@
    "zh": "冷却液温度高",
    "en": "Coolant temp high",
    "base": "Coolant temp high",
-   "translation": "",
+   "translation": "Перегрев охлаждающей\nжидкости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -4985,7 +5007,7 @@
    "zh": "制动液位低报警",
    "en": "Low brake fluid",
    "base": "Low brake fluid",
-   "translation": "",
+   "translation": "Низкий уровень\nтормозной жидкости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5005,7 +5027,7 @@
    "zh": "钥匙不在车内",
    "en": "Key not in car",
    "base": "Key not in car",
-   "translation": "",
+   "translation": "Ключа нет в салоне",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5015,7 +5037,7 @@
    "zh": "车内找不到钥匙",
    "en": "Key not detected",
    "base": "Key not detected",
-   "translation": "",
+   "translation": "Ключ не обнаружен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5025,7 +5047,7 @@
    "zh": "车内找不到钥匙",
    "en": "Key not detected",
    "base": "Key not detected",
-   "translation": "",
+   "translation": "Ключ не обнаружен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5035,7 +5057,7 @@
    "zh": "请将钥匙放入中央通道底部\n储物空间",
    "en": "Please hold the key near \nIMMO coil",
    "base": "Please hold the key near \nIMMO coil",
-   "translation": "",
+   "translation": "Положите ключ в нишу\nна центральной консоли",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5045,7 +5067,7 @@
    "zh": "无钥匙启动系统故障",
    "en": "Keyless start system failure",
    "base": "Keyless start system failure",
-   "translation": "",
+   "translation": "Неисправность системы\nбесключевого запуска",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5055,7 +5077,7 @@
    "zh": "钥匙落在车内",
    "en": "Key left in car",
    "base": "Key left in car",
-   "translation": "",
+   "translation": "Ключ остался в салоне",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5065,7 +5087,7 @@
    "zh": "钥匙电量低",
    "en": "Low battery of key",
    "base": "Low battery of key",
-   "translation": "",
+   "translation": "Разряжена батарея ключа",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5075,7 +5097,7 @@
    "zh": "低频天线故障",
    "en": "Low frequency antenna failure",
    "base": "Low frequency antenna failure",
-   "translation": "",
+   "translation": "Неисправность НЧ-антенны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5085,7 +5107,7 @@
    "zh": "手机遗忘在车上",
    "en": "Please take away your \ncellphone",
    "base": "Please take away your \ncellphone",
-   "translation": "",
+   "translation": "Не забудьте телефон",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5095,7 +5117,7 @@
    "zh": "车辆已禁止启动\n请联系岚图服务中心",
    "en": "Forbidden to start\nContact the VOYAH dealer",
    "base": "Forbidden to start\nContact the VOYAH dealer",
-   "translation": "",
+   "translation": "Запуск заблокирован\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5105,7 +5127,7 @@
    "zh": "升降屏工作异常",
    "en": "Retractable screen\nfunctioning abnormally",
    "base": "Retractable screen\nfunctioning abnormally",
-   "translation": "",
+   "translation": "Сбой подъёмного\nэкрана",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5115,7 +5137,7 @@
    "zh": "升降屏进入保护模式",
    "en": "Retractable screen in \nprotected mode",
    "base": "Retractable screen in \nprotected mode",
-   "translation": "",
+   "translation": "Подъёмный экран\nв режиме защиты",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5125,7 +5147,7 @@
    "zh": "温度过低\n禁止进行升降屏操作",
    "en": "Low temp, retractable\nscreen is prohibited",
    "base": "Low temp, retractable\nscreen is prohibited",
-   "translation": "",
+   "translation": "Низкая температура\nПодъёмный экран заблокирован",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5135,7 +5157,7 @@
    "zh": "请插好充电枪",
    "en": "Please plug in the charging gun",
    "base": "Please plug in the charging gun",
-   "translation": "",
+   "translation": "Подключите зарядный разъём",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5145,7 +5167,7 @@
    "zh": "ADAS系统故障",
    "en": "ADAS system error",
    "base": "ADAS system error",
-   "translation": "",
+   "translation": "Ошибка системы ADAS",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5155,7 +5177,7 @@
    "zh": "可按“+”或踩加速踏板起步",
    "en": "Click \"+\" button or briefly press the \naccelerator pedal to resume.",
    "base": "Click \"+\" button or briefly press the \naccelerator pedal to resume.",
-   "translation": "",
+   "translation": "Нажмите \"+\" или педаль газа\nдля начала движения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5165,7 +5187,7 @@
    "zh": "可按“+”或\n踩加速踏板起步",
    "en": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
    "base": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
-   "translation": "",
+   "translation": "Нажмите \"+\"\nили педаль газа\nдля начала движения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5175,7 +5197,7 @@
    "zh": "巡航已暂停，可按“+”\n或踩加速踏板起步",
    "en": "Cruise Control pause, click \"+\" button or \ntap the accelerator pedal to resume.",
    "base": "Cruise Control pause, click \"+\" button or \ntap the accelerator pedal to resume.",
-   "translation": "",
+   "translation": "Круиз на паузе. Нажмите \"+\"\nили педаль газа для продолжения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5185,7 +5207,7 @@
    "zh": "速度过高，可下拨\n“-”一键调整车速",
    "en": "Overspeed. Click \"-\" to \ndecelerate.",
    "base": "Overspeed. Click \"-\" to \ndecelerate.",
-   "translation": "",
+   "translation": "Высокая скорость.\nНажмите \"-\" для снижения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5195,7 +5217,7 @@
    "zh": "速度过高，可下拨\n“-”一键调整车速",
    "en": "Overspeed. Click \"-\" to \ndecelerate.",
    "base": "Overspeed. Click \"-\" to \ndecelerate.",
-   "translation": "",
+   "translation": "Высокая скорость.\nНажмите \"-\" для снижения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5205,7 +5227,7 @@
    "zh": "速度过低\n可上拨“+”一键升速",
    "en": "Lowpeed. Click \"+\" to \nacelerate.",
    "base": "Lowpeed. Click \"+\" to \nacelerate.",
-   "translation": "",
+   "translation": "Низкая скорость.\nНажмите \"+\" для разгона",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5215,7 +5237,7 @@
    "zh": "可按“+”或踩加速踏板起步",
    "en": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
    "base": "Click \"+\" button or \nbriefly press the \naccelerator pedal to \nresume.",
-   "translation": "",
+   "translation": "Нажмите \"+\"\nили педаль газа\nдля начала движения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5225,7 +5247,7 @@
    "zh": "速度过低\n可上拨“+”一键升速",
    "en": "Lowpeed. Click \"+\" to \nacelerate.",
    "base": "Lowpeed. Click \"+\" to \nacelerate.",
-   "translation": "",
+   "translation": "Низкая скорость.\nНажмите \"+\" для разгона",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5235,7 +5257,7 @@
    "zh": "速度过低\n可上拨“+”一键升速",
    "en": "Lowpeed. Click \"+\" to \nacelerate.",
    "base": "Lowpeed. Click \"+\" to \nacelerate.",
-   "translation": "",
+   "translation": "Низкая скорость.\nНажмите \"+\" для разгона",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5245,7 +5267,7 @@
    "zh": "速度过低\n可上拨“+”一键升速",
    "en": "Lowpeed. Click \"+\" to \nacelerate.",
    "base": "Lowpeed. Click \"+\" to \nacelerate.",
-   "translation": "",
+   "translation": "Низкая скорость.\nНажмите \"+\" для разгона",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5255,7 +5277,7 @@
    "zh": "速度过高，可下拨\n“-”一键调整车速",
    "en": "Overspeed. Click \"-\" to \ndecelerate.",
    "base": "Overspeed. Click \"-\" to \ndecelerate.",
-   "translation": "",
+   "translation": "Высокая скорость.\nНажмите \"-\" для снижения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5265,7 +5287,7 @@
    "zh": "长按",
    "en": "Hold",
    "base": "Hold",
-   "translation": "",
+   "translation": "Зажмите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5275,7 +5297,7 @@
    "zh": "重置",
    "en": "to clear",
    "base": "to clear",
-   "translation": "",
+   "translation": "для сброса",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5285,7 +5307,7 @@
    "zh": "速度过低\n可上拨“+”一键升速",
    "en": "Lowpeed. Click \"+\" to \nacelerate.",
    "base": "Lowpeed. Click \"+\" to \nacelerate.",
-   "translation": "",
+   "translation": "Низкая скорость.\nНажмите \"+\" для разгона",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5295,7 +5317,7 @@
    "zh": "前视摄像头被遮挡，ADAS功能受限，请开启除雾或雨刮",
    "en": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
    "base": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
-   "translation": "",
+   "translation": "Передняя камера закрыта, ADAS ограничен. Включите обдув стекла или дворники",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5305,7 +5327,7 @@
    "zh": "雷达被遮挡，请清理或等待恢复",
    "en": "Radar blocked,Please clean or wait for recovery",
    "base": "Radar blocked,Please clean or wait for recovery",
-   "translation": "",
+   "translation": "Радар закрыт. Очистите или подождите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5315,7 +5337,7 @@
    "zh": "前视摄像头被遮挡，ADAS功能受限，请开启除雾或雨刮",
    "en": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
    "base": "Front Camera blocked,ADAS function limited,Please turn on defogging or wipers",
-   "translation": "",
+   "translation": "Передняя камера закрыта, ADAS ограничен. Включите обдув стекла или дворники",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5325,7 +5347,7 @@
    "zh": "雷达被遮挡，请清理或等待恢复",
    "en": "Radar blocked,Please clean or wait for recovery",
    "base": "Radar blocked,Please clean or wait for recovery",
-   "translation": "",
+   "translation": "Радар закрыт. Очистите или подождите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5335,7 +5357,7 @@
    "zh": "摄像头被异物遮挡，请清除",
    "en": "Cameras obstructed. Keep clear.",
    "base": "Cameras obstructed. Keep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты. Очистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5345,7 +5367,7 @@
    "zh": "雷达被异物覆盖，请清除",
    "en": "Radars obstructed. Keep clear.",
    "base": "Radars obstructed. Keep clear.",
-   "translation": "",
+   "translation": "Радары закрыты. Очистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5355,7 +5377,7 @@
    "zh": "摄像头被异物遮挡，请清除",
    "en": "Cameras obstructed. Keep clear.",
    "base": "Cameras obstructed. Keep clear.",
-   "translation": "",
+   "translation": "Камеры закрыты. Очистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5365,7 +5387,7 @@
    "zh": "远离大车中，请注意安全",
    "en": "Caution. \nKeeping away from \noversized vehicle.",
    "base": "Caution. \nKeeping away from \noversized vehicle.",
-   "translation": "",
+   "translation": "Внимание.\nОтдаление от крупного\nтранспорта",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5375,7 +5397,7 @@
    "zh": "附近有大车，请注意安全",
    "en": "Caution.\nOversized vehicle nearby.",
    "base": "Caution.\nOversized vehicle nearby.",
-   "translation": "",
+   "translation": "Внимание.\nРядом крупный транспорт",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5385,7 +5407,7 @@
    "zh": "可前往服务中心校准四轮定位\n参数提升车道居中控制体验",
    "en": "Recommend four-wheel alignment\nto improve ICA performance",
    "base": "Recommend four-wheel alignment\nto improve ICA performance",
-   "translation": "",
+   "translation": "Рекомендуем проверить развал-схождение\nдля лучшей работы ICA",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5395,7 +5417,7 @@
    "zh": "前视摄像头被遮挡\nADAS功能受限",
    "en": "Front Camera blocked. \nADAS function limited.",
    "base": "Front Camera blocked. \nADAS function limited.",
-   "translation": "",
+   "translation": "Передняя камера закрыта\nФункции ADAS ограничены",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5405,7 +5427,7 @@
    "zh": "前视摄像头被遮挡\nADAS功能受限",
    "en": "Front Camera blocked. \nADAS function limited.",
    "base": "Front Camera blocked. \nADAS function limited.",
-   "translation": "",
+   "translation": "Передняя камера закрыта\nФункции ADAS ограничены",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5415,7 +5437,7 @@
    "zh": "雷达被遮挡\n请清理或等待恢复",
    "en": "Radar blocked.Please\nclean or wait for recovery.",
    "base": "Radar blocked.Please\nclean or wait for recovery.",
-   "translation": "",
+   "translation": "Радар закрыт. Очистите\nили подождите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5425,7 +5447,7 @@
    "zh": "前视摄像头被遮挡\nADAS功能受限",
    "en": "Front Camera blocked. \nADAS function limited.",
    "base": "Front Camera blocked. \nADAS function limited.",
-   "translation": "",
+   "translation": "Передняя камера закрыта\nФункции ADAS ограничены",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5435,7 +5457,7 @@
    "zh": "前视摄像头被遮挡\nADAS功能受限",
    "en": "Front Camera blocked. \nADAS function limited.",
    "base": "Front Camera blocked. \nADAS function limited.",
-   "translation": "",
+   "translation": "Передняя камера закрыта\nФункции ADAS ограничены",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5445,7 +5467,7 @@
    "zh": "小心锥桶",
    "en": "Please care the Cone barrel",
    "base": "Please care the Cone barrel",
-   "translation": "",
+   "translation": "Осторожно, конусы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5455,7 +5477,7 @@
    "zh": "小心锥桶,请立即控制车辆",
    "en": "Please care the Cone barrel,\nTake over immediately",
    "base": "Please care the Cone barrel,\nTake over immediately",
-   "translation": "",
+   "translation": "Осторожно, конусы\nНемедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5465,7 +5487,7 @@
    "zh": "车辆电量过低，即将下电\n请及时充电",
    "en": "Low Battery, Please charge immediately \nbefore vehicle powers down",
    "base": "Low Battery, Please charge immediately \nbefore vehicle powers down",
-   "translation": "",
+   "translation": "Батарея почти разряжена,\nскоро отключение. Зарядите!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5475,7 +5497,7 @@
    "zh": "车辆电量过低，即将下电\n请及时充电",
    "en": "Low Battery, Please charge immediately before vehicle powers down",
    "base": "Low Battery, Please charge immediately before vehicle powers down",
-   "translation": "",
+   "translation": "Батарея почти разряжена, скоро отключение. Зарядите!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5485,7 +5507,7 @@
    "zh": "前视摄像头过温\n请开启前玻璃除雾",
    "en": "Front Camera overheating, please turn on\nthe front windshield defogging function",
    "base": "Front Camera overheating, please turn on\nthe front windshield defogging function",
-   "translation": "",
+   "translation": "Перегрев передней камеры\nВключите обдув лобового стекла",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5495,7 +5517,7 @@
    "zh": "摄像头过温请开前玻璃除雾，部分辅助驾驶功能受限",
    "en": "Front Camera overheating,please turn on the front windshield defogging function,some driving,assistance functions are limited",
    "base": "Front Camera overheating,please turn on the front windshield defogging function,some driving,assistance functions are limited",
-   "translation": "",
+   "translation": "Перегрев камеры. Включите обдув лобового стекла, часть функций помощи ограничена",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5505,7 +5527,7 @@
    "zh": "N 挡行驶，请注意安全！",
    "en": "Driving in N gear\nPlease pay attention!",
    "base": "Driving in N gear\nPlease pay attention!",
-   "translation": "",
+   "translation": "Движение на N\nБудьте внимательны!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5515,7 +5537,7 @@
    "zh": "请及时保养！",
    "en": "Maintenance required!",
    "base": "Maintenance required!",
-   "translation": "",
+   "translation": "Пора на ТО!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5535,7 +5557,7 @@
    "zh": "距离下次保养",
    "en": "Maintenance after ",
    "base": "Maintenance after ",
-   "translation": "",
+   "translation": "ТО через",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5545,7 +5567,7 @@
    "zh": "距离下次保养",
    "en": "Maintenance after ",
    "base": "Maintenance after ",
-   "translation": "",
+   "translation": "ТО через",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5555,7 +5577,7 @@
    "zh": "天",
    "en": "day",
    "base": "day",
-   "translation": "",
+   "translation": "дн.",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5565,7 +5587,7 @@
    "zh": "距离下次保养",
    "en": "Maintenance after ",
    "base": "Maintenance after ",
-   "translation": "",
+   "translation": "ТО через",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5575,7 +5597,7 @@
    "zh": "天",
    "en": "days",
    "base": "days",
-   "translation": "",
+   "translation": "дн.",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5585,7 +5607,7 @@
    "zh": "颗粒捕捉器堵塞，请前往专营店清理",
    "en": "The particle trap is blocked\nVisit your dealer",
    "base": "The particle trap is blocked\nVisit your dealer",
-   "translation": "",
+   "translation": "Сажевый фильтр засорён\nОбратитесь к дилеру",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5595,7 +5617,7 @@
    "zh": "颗粒捕捉器堵塞，请前往专营店清理",
    "en": "The particle trap is blocked Visit your dealer",
    "base": "The particle trap is blocked Visit your dealer",
-   "translation": "",
+   "translation": "Сажевый фильтр засорён, обратитесь к дилеру",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5605,7 +5627,7 @@
    "zh": "车速过高，请小心驾驶",
    "en": "Speed too fast, please drive carefully",
    "base": "Speed too fast, please drive carefully",
-   "translation": "",
+   "translation": "Высокая скорость, будьте осторожны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5615,7 +5637,7 @@
    "zh": "请松开油门",
    "en": "Please release the acceleator pedal",
    "base": "Please release the acceleator pedal",
-   "translation": "",
+   "translation": "Отпустите педаль газа",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5625,7 +5647,7 @@
    "zh": "动态紧急制动功能激活",
    "en": "CDP control active",
    "base": "CDP control active",
-   "translation": "",
+   "translation": "Активно экстренное торможение (CDP)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5636,6 +5658,12 @@
    "en": "ADAS unavailable",
    "base": "ADAS unavailable",
    "translation": "",
+   "overrides": {
+    "0-gauge_normal": "Передняя камера закрыта, ADAS ограничен. Включите обдув стекла или дворники",
+    "1-gauge_classic": "Часть функций ADAS недоступна. Перезапустите автомобиль или обратитесь в сервис",
+    "5-gauge_elegant": "Часть функций ADAS недоступна. Перезапустите автомобиль или обратитесь в сервис",
+    "common-kanzi-hmi-ignoffstate": "Часть функций ADAS недоступна"
+   },
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5645,7 +5673,7 @@
    "zh": "该功能暂不可用，可尝试\n重启车辆或前往维修点",
    "en": "Feature unavailable. \nPlease restart vehicle or \ncontact service center.",
    "base": "Feature unavailable. \nPlease restart vehicle or \ncontact service center.",
-   "translation": "",
+   "translation": "Функция недоступна.\nПерезапустите автомобиль\nили обратитесь в сервис",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5655,7 +5683,7 @@
    "zh": "车辆长时间未充满电\n请尽快充满",
    "en": "The vehicle has not been\nfully charged  for a long time,\nplease fully charge it ASAP",
    "base": "The vehicle has not been\nfully charged  for a long time,\nplease fully charge it ASAP",
-   "translation": "",
+   "translation": "Батарея долго не заряжалась\nполностью. Зарядите до 100%",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5665,7 +5693,7 @@
    "zh": "动力性能减弱\n请谨慎驾驶",
    "en": "Power performance reduced.\nDrive with caution.",
    "base": "Power performance reduced.\nDrive with caution.",
-   "translation": "",
+   "translation": "Мощность снижена\nДвигайтесь осторожно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5675,7 +5703,7 @@
    "zh": "前方盲区报警类功能故障",
    "en": "前方盲区报警类功能故障",
    "base": "前方盲区报警类功能故障",
-   "translation": "",
+   "translation": "Неисправность предупреждения\nо слепых зонах спереди",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5685,7 +5713,7 @@
    "zh": "被拖模式",
    "en": "被拖模式",
    "base": "被拖模式",
-   "translation": "",
+   "translation": "Буксировка",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5695,7 +5723,7 @@
    "zh": "经济",
    "en": "Eco.",
    "base": "Eco.",
-   "translation": "",
+   "translation": "Эко",
    "apps": [
     "gauge",
     "point",
@@ -5707,7 +5735,7 @@
    "zh": "舒适",
    "en": "Comfort",
    "base": "Comfort",
-   "translation": "",
+   "translation": "Комфорт",
    "apps": [
     "gauge",
     "point",
@@ -5719,7 +5747,7 @@
    "zh": "高能",
    "en": "Perf.",
    "base": "Perf.",
-   "translation": "",
+   "translation": "Спорт",
    "apps": [
     "gauge",
     "point",
@@ -5731,7 +5759,7 @@
    "zh": "郊游",
    "en": "Outing",
    "base": "Outing",
-   "translation": "",
+   "translation": "Загород",
    "apps": [
     "gauge",
     "point",
@@ -5743,7 +5771,7 @@
    "zh": "雪地",
    "en": "Snow",
    "base": "Snow",
-   "translation": "",
+   "translation": "Снег",
    "apps": [
     "gauge",
     "point",
@@ -5755,7 +5783,7 @@
    "zh": "个性化",
    "en": "Individual",
    "base": "Individual",
-   "translation": "",
+   "translation": "Индивид.",
    "apps": [
     "gauge",
     "point",
@@ -5767,7 +5795,7 @@
    "zh": "智能模式",
    "en": "Smart",
    "base": "Smart",
-   "translation": "",
+   "translation": "Авто",
    "apps": [
     "gauge",
     "point",
@@ -5779,7 +5807,7 @@
    "zh": "纯电优先",
    "en": "EV first",
    "base": "EV first",
-   "translation": "",
+   "translation": "Электро",
    "apps": [
     "gauge",
     "point",
@@ -5791,7 +5819,7 @@
    "zh": "燃油优先",
    "en": "Fuel first",
    "base": "Fuel first",
-   "translation": "",
+   "translation": "Топливо",
    "apps": [
     "gauge",
     "point",
@@ -5803,7 +5831,7 @@
    "zh": "保电模式",
    "en": "Save",
    "base": "Save",
-   "translation": "",
+   "translation": "Сохр. заряда",
    "apps": [
     "gauge",
     "point",
@@ -5815,7 +5843,7 @@
    "zh": "强制纯电",
    "en": "Forced EV",
    "base": "Forced EV",
-   "translation": "",
+   "translation": "Только EV",
    "apps": [
     "gauge",
     "point",
@@ -5849,7 +5877,7 @@
    "zh": "拖车模式",
    "en": "Tow mode",
    "base": "Tow mode",
-   "translation": "",
+   "translation": "Буксировка",
    "apps": [
     "gauge",
     "point",
@@ -5861,7 +5889,7 @@
    "zh": "升级中…",
    "en": "升级中…",
    "base": "升级中…",
-   "translation": "",
+   "translation": "Обновление...",
    "apps": [
     "gauge",
     "light",
@@ -5872,7 +5900,7 @@
    "zh": "开始升级…",
    "en": "开始升级…",
    "base": "开始升级…",
-   "translation": "",
+   "translation": "Начало обновления...",
    "apps": [
     "gauge",
     "light",
@@ -5893,7 +5921,7 @@
    "zh": "升级失败！",
    "en": "升级失败！",
    "base": "升级失败！",
-   "translation": "",
+   "translation": "Ошибка обновления!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5903,7 +5931,7 @@
    "zh": "软件升级中…",
    "en": "软件升级中…",
    "base": "软件升级中…",
-   "translation": "",
+   "translation": "Обновление ПО...",
    "apps": [
     "gauge",
     "light",
@@ -5914,7 +5942,7 @@
    "zh": "ACC系统故障",
    "en": "ACC系统故障",
    "base": "ACC系统故障",
-   "translation": "",
+   "translation": "Ошибка системы ACC",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5924,7 +5952,7 @@
    "zh": "紧急制动辅助功能作用",
    "en": "紧急制动辅助功能作用",
    "base": "紧急制动辅助功能作用",
-   "translation": "",
+   "translation": "Сработало экстренное\nторможение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5934,7 +5962,7 @@
    "zh": "紧急制动辅助功能作用",
    "en": "紧急制动辅助功能作用",
    "base": "紧急制动辅助功能作用",
-   "translation": "",
+   "translation": "Сработало экстренное\nторможение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5944,7 +5972,7 @@
    "zh": "AEB功能故障",
    "en": "AEB功能故障",
    "base": "AEB功能故障",
-   "translation": "",
+   "translation": "Неисправность AEB",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5954,7 +5982,7 @@
    "zh": "AEB功能故障",
    "en": "AEB功能故障",
    "base": "AEB功能故障",
-   "translation": "",
+   "translation": "Неисправность AEB",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5964,7 +5992,7 @@
    "zh": "AEB功能关闭",
    "en": "AEB功能关闭",
    "base": "AEB功能关闭",
-   "translation": "",
+   "translation": "AEB выключено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5974,7 +6002,7 @@
    "zh": "AEB功能开启",
    "en": "AEB功能开启",
    "base": "AEB功能开启",
-   "translation": "",
+   "translation": "AEB включено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5984,7 +6012,7 @@
    "zh": "变道条件不满足",
    "en": "变道条件不满足",
    "base": "变道条件不满足",
-   "translation": "",
+   "translation": "Нет условий для перестроения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -5994,7 +6022,7 @@
    "zh": "车道不可用\n自动变道辅助已取消",
    "en": "车道不可用\n自动变道辅助已取消",
    "base": "车道不可用\n自动变道辅助已取消",
-   "translation": "",
+   "translation": "Полоса недоступна\nАвтоперестроение отменено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6004,7 +6032,7 @@
    "zh": "ASC工作中\nACC无法激活",
    "en": "ASC工作中\nACC无法激活",
    "base": "ASC工作中\nACC无法激活",
-   "translation": "",
+   "translation": "Работает ASC\nACC недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6014,7 +6042,7 @@
    "zh": "ASC工作中\nAEB无法激活",
    "en": "ASC工作中\nAEB无法激活",
    "base": "ASC工作中\nAEB无法激活",
-   "translation": "",
+   "translation": "Работает ASC\nAEB недоступно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6024,7 +6052,7 @@
    "zh": "ESC关闭\nPilot无法激活",
    "en": "ESC关闭\nPilot无法激活",
    "base": "ESC关闭\nPilot无法激活",
-   "translation": "",
+   "translation": "ESC выключена\nPilot недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6034,7 +6062,7 @@
    "zh": "ETC交易失败",
    "en": "ETC交易失败",
    "base": "ETC交易失败",
-   "translation": "",
+   "translation": "Ошибка оплаты ETC",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6044,7 +6072,7 @@
    "zh": "请制动",
    "en": "请制动",
    "base": "请制动",
-   "translation": "",
+   "translation": "Тормозите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6054,7 +6082,7 @@
    "zh": "FCW功能关闭",
    "en": "FCW功能关闭",
    "base": "FCW功能关闭",
-   "translation": "",
+   "translation": "FCW выключено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6064,7 +6092,7 @@
    "zh": "FCW功能开启",
    "en": "FCW功能开启",
    "base": "FCW功能开启",
-   "translation": "",
+   "translation": "FCW включено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6074,7 +6102,7 @@
    "zh": "HDC激活\nPilot无法激活",
    "en": "HDC激活\nPilot无法激活",
    "base": "HDC激活\nPilot无法激活",
-   "translation": "",
+   "translation": "Работает HDC\nPilot недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6084,7 +6112,7 @@
    "zh": "ISA故障",
    "en": "ISA故障",
    "base": "ISA故障",
-   "translation": "",
+   "translation": "Неисправность ISA",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6094,7 +6122,7 @@
    "zh": "ISA故障",
    "en": "ISA故障",
    "base": "ISA故障",
-   "translation": "",
+   "translation": "Неисправность ISA",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6104,7 +6132,7 @@
    "zh": "ISA暂时不可用",
    "en": "ISA暂时不可用",
    "base": "ISA暂时不可用",
-   "translation": "",
+   "translation": "ISA временно недоступна",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6114,7 +6142,7 @@
    "zh": "Pilot激活条件不满足",
    "en": "Pilot激活条件不满足",
    "base": "Pilot激活条件不满足",
-   "translation": "",
+   "translation": "Нет условий для Pilot",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6124,7 +6152,7 @@
    "zh": "Pilot系统故障",
    "en": "Pilot系统故障",
    "base": "Pilot系统故障",
-   "translation": "",
+   "translation": "Ошибка системы Pilot",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6134,7 +6162,7 @@
    "zh": "Pilot系统故障",
    "en": "Pilot系统故障",
    "base": "Pilot系统故障",
-   "translation": "",
+   "translation": "Ошибка системы Pilot",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6144,7 +6172,7 @@
    "zh": "Pilot已激活",
    "en": "Pilot已激活",
    "base": "Pilot已激活",
-   "translation": "",
+   "translation": "Pilot включён",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6154,7 +6182,7 @@
    "zh": "Pilot已退出",
    "en": "Pilot已退出",
    "base": "Pilot已退出",
-   "translation": "",
+   "translation": "Pilot выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6164,7 +6192,7 @@
    "zh": "距离下次保养",
    "en": "距离下次保养",
    "base": "距离下次保养",
-   "translation": "",
+   "translation": "ТО через",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6174,7 +6202,7 @@
    "zh": "距离下次保养",
    "en": "距离下次保养",
    "base": "距离下次保养",
-   "translation": "",
+   "translation": "ТО через",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6184,7 +6212,7 @@
    "zh": "变道过程中\n请手握方向盘",
    "en": "变道过程中\n请手握方向盘",
    "base": "变道过程中\n请手握方向盘",
-   "translation": "",
+   "translation": "Идёт перестроение\nДержите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6194,7 +6222,7 @@
    "zh": "起步时请踩油门\n或拨动          按键",
    "en": "起步时请踩油门\n或拨动          按键",
    "base": "起步时请踩油门\n或拨动          按键",
-   "translation": "",
+   "translation": "Для старта нажмите газ\nили кнопку",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6204,7 +6232,7 @@
    "zh": "进入自动变道辅助区域",
    "en": "进入自动变道辅助区域",
    "base": "进入自动变道辅助区域",
-   "translation": "",
+   "translation": "Зона автоперестроения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6214,7 +6242,7 @@
    "zh": "车辆故障\n请联系岚图交付中心",
    "en": "车辆故障\n请联系岚图交付中心",
    "base": "车辆故障\n请联系岚图交付中心",
-   "translation": "",
+   "translation": "Неисправность автомобиля\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6224,7 +6252,7 @@
    "zh": "车辆故障，请联系岚图交付中心",
    "en": "车辆故障，请联系岚图交付中心",
    "base": "车辆故障，请联系岚图交付中心",
-   "translation": "",
+   "translation": "Неисправность автомобиля, обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6234,7 +6262,7 @@
    "zh": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
    "en": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
    "base": "车辆异常，请尝试重启车辆\n或联系岚图交付中心",
-   "translation": "",
+   "translation": "Сбой автомобиля. Перезапустите\nили обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6244,7 +6272,7 @@
    "zh": "车辆异常，请尝试重启车辆或联系岚图交付中心",
    "en": "车辆异常，请尝试重启车辆或联系岚图交付中心",
    "base": "车辆异常，请尝试重启车辆或联系岚图交付中心",
-   "translation": "",
+   "translation": "Сбой автомобиля, перезапустите или обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6254,7 +6282,7 @@
    "zh": "车速不在范围内\n自动变道辅助不可用",
    "en": "车速不在范围内\n自动变道辅助不可用",
    "base": "车速不在范围内\n自动变道辅助不可用",
-   "translation": "",
+   "translation": "Скорость вне диапазона\nАвтоперестроение недоступно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6264,7 +6292,7 @@
    "zh": "充/放电枪已连接\n无法释放",
    "en": "充/放电枪已连接\n无法释放",
    "base": "充/放电枪已连接\n无法释放",
-   "translation": "",
+   "translation": "Подключён зарядный кабель\nДействие невозможно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6274,7 +6302,7 @@
    "zh": "充电故障",
    "en": "充电故障",
    "base": "充电故障",
-   "translation": "",
+   "translation": "Ошибка зарядки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6284,7 +6312,7 @@
    "zh": "充电口盖开启\n侧滑门禁止动作",
    "en": "充电口盖开启\n侧滑门禁止动作",
    "base": "充电口盖开启\n侧滑门禁止动作",
-   "translation": "",
+   "translation": "Открыт лючок зарядки\nСдвижная дверь заблокирована",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6294,7 +6322,7 @@
    "zh": "充电口盖开启，侧滑门禁止动作",
    "en": "充电口盖开启，侧滑门禁止动作",
    "base": "充电口盖开启，侧滑门禁止动作",
-   "translation": "",
+   "translation": "Открыт лючок зарядки, сдвижная дверь заблокирована",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6304,7 +6332,7 @@
    "zh": "充电口温度异常\n请使用其他充电桩或检查充电口",
    "en": "充电口温度异常\n请使用其他充电桩或检查充电口",
    "base": "充电口温度异常\n请使用其他充电桩或检查充电口",
-   "translation": "",
+   "translation": "Перегрев разъёма зарядки\nСмените станцию или проверьте разъём",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6314,7 +6342,7 @@
    "zh": "充电口温度异常\n请使用其他充电桩或\n检查充电口",
    "en": "充电口温度异常\n请使用其他充电桩或\n检查充电口",
    "base": "充电口温度异常\n请使用其他充电桩或\n检查充电口",
-   "translation": "",
+   "translation": "Перегрев разъёма зарядки\nСмените станцию\nили проверьте разъём",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6324,7 +6352,7 @@
    "zh": "充电枪已连接，无法换挡",
    "en": "充电枪已连接，无法换挡",
    "base": "充电枪已连接，无法换挡",
-   "translation": "",
+   "translation": "Подключён зарядный кабель, переключение невозможно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6334,7 +6362,7 @@
    "zh": "传感器故障，无法开锁！",
    "en": "传感器故障，无法开锁！",
    "base": "传感器故障，无法开锁！",
-   "translation": "",
+   "translation": "Ошибка датчика, разблокировка невозможна!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6344,7 +6372,7 @@
    "zh": "传感器故障，无法开锁！",
    "en": "传感器故障，无法开锁！",
    "base": "传感器故障，无法开锁！",
-   "translation": "",
+   "translation": "Ошибка датчика, разблокировка невозможна!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6354,7 +6382,7 @@
    "zh": "传感器故障，无法开锁！",
    "en": "传感器故障，无法开锁！",
    "base": "传感器故障，无法开锁！",
-   "translation": "",
+   "translation": "Ошибка датчика, разблокировка невозможна!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6364,7 +6392,7 @@
    "zh": "当前SOC\n低于设置值",
    "en": "当前SOC\n低于设置值",
    "base": "当前SOC\n低于设置值",
-   "translation": "",
+   "translation": "SOC ниже\nзаданного значения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6374,7 +6402,7 @@
    "zh": "当前SOC低于设置值",
    "en": "当前SOC低于设置值",
    "base": "当前SOC低于设置值",
-   "translation": "",
+   "translation": "SOC ниже заданного значения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6384,7 +6412,7 @@
    "zh": "低速紧急制动激活",
    "en": "低速紧急制动激活",
    "base": "低速紧急制动激活",
-   "translation": "",
+   "translation": "Экстренное торможение на малой скорости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6394,7 +6422,7 @@
    "zh": "低速紧急制动系统故障",
    "en": "低速紧急制动系统故障",
    "base": "低速紧急制动系统故障",
-   "translation": "",
+   "translation": "Неисправность экстренного торможения на малой скорости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6404,7 +6432,7 @@
    "zh": "低速紧急制动系统故障",
    "en": "低速紧急制动系统故障",
    "base": "低速紧急制动系统故障",
-   "translation": "",
+   "translation": "Неисправность экстренного торможения на малой скорости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6414,7 +6442,7 @@
    "zh": "低压蓄电池电压低，请靠边停车\n并联系岚图交付中心",
    "en": "低压蓄电池电压低，请靠边停车\n并联系岚图交付中心",
    "base": "低压蓄电池电压低，请靠边停车\n并联系岚图交付中心",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В\nОстановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6424,7 +6452,7 @@
    "zh": "低压蓄电池电压低，请联\n系岚图交付中心",
    "en": "低压蓄电池电压低，请联\n系岚图交付中心",
    "base": "低压蓄电池电压低，请联\n系岚图交付中心",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6434,7 +6462,7 @@
    "zh": "低压蓄电池电压低，请联系岚图交付中心",
    "en": "低压蓄电池电压低，请联系岚图交付中心",
    "base": "低压蓄电池电压低，请联系岚图交付中心",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В, обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6444,7 +6472,7 @@
    "zh": "低压蓄电池电压低，请靠边停车，并联系岚图交付中心",
    "en": "低压蓄电池电压低，请靠边停车，并联系岚图交付中心",
    "base": "低压蓄电池电压低，请靠边停车，并联系岚图交付中心",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В, остановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6454,7 +6482,7 @@
    "zh": "低压蓄电池电压低\n请靠边停车，并联系岚图\n交付中心",
    "en": "低压蓄电池电压低\n请靠边停车，并联系岚图\n交付中心",
    "base": "低压蓄电池电压低\n请靠边停车，并联系岚图\n交付中心",
-   "translation": "",
+   "translation": "Низкое напряжение АКБ 12 В\nОстановитесь и обратитесь\nк дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6464,7 +6492,7 @@
    "zh": "电机自检异常，请重新上下电",
    "en": "电机自检异常，请重新上下电",
    "base": "电机自检异常，请重新上下电",
-   "translation": "",
+   "translation": "Ошибка самодиагностики, перезапустите авто",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6474,7 +6502,7 @@
    "zh": "电机自检异常，请重新上下电",
    "en": "电机自检异常，请重新上下电",
    "base": "电机自检异常，请重新上下电",
-   "translation": "",
+   "translation": "Ошибка самодиагностики, перезапустите авто",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6484,7 +6512,7 @@
    "zh": "电子锁未上锁",
    "en": "电子锁未上锁",
    "base": "电子锁未上锁",
-   "translation": "",
+   "translation": "Замок разъёма не заблокирован",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6494,7 +6522,7 @@
    "zh": "电子锁未上锁",
    "en": "电子锁未上锁",
    "base": "电子锁未上锁",
-   "translation": "",
+   "translation": "Замок разъёма не заблокирован",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6504,7 +6532,7 @@
    "zh": "电池电量过低",
    "en": "电池电量过低",
    "base": "电池电量过低",
-   "translation": "",
+   "translation": "Очень низкий заряд батареи",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6514,7 +6542,7 @@
    "zh": "电池电量过低",
    "en": "电池电量过低",
    "base": "电池电量过低",
-   "translation": "",
+   "translation": "Очень низкий заряд батареи",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6524,7 +6552,7 @@
    "zh": "动态紧急制动功能激活",
    "en": "动态紧急制动功能激活",
    "base": "动态紧急制动功能激活",
-   "translation": "",
+   "translation": "Активно экстренное торможение (CDP)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6534,7 +6562,7 @@
    "zh": "动态紧急制动功能激活",
    "en": "动态紧急制动功能激活",
    "base": "动态紧急制动功能激活",
-   "translation": "",
+   "translation": "Активно экстренное торможение (CDP)",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6544,7 +6572,7 @@
    "zh": "发动机无法启动",
    "en": "发动机无法启动",
    "base": "发动机无法启动",
-   "translation": "",
+   "translation": "ДВС не запускается",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6554,7 +6582,7 @@
    "zh": "放电枪已连接\n车辆不能启动",
    "en": "放电枪已连接\n车辆不能启动",
    "base": "放电枪已连接\n车辆不能启动",
-   "translation": "",
+   "translation": "Подключён кабель разрядки\nЗапуск невозможен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6564,7 +6592,7 @@
    "zh": "放电枪已连接，无法换挡",
    "en": "放电枪已连接，无法换挡",
    "base": "放电枪已连接，无法换挡",
-   "translation": "",
+   "translation": "Подключён кабель разрядки, переключение невозможно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6574,7 +6602,7 @@
    "zh": "放电失败",
    "en": "放电失败",
    "base": "放电失败",
-   "translation": "",
+   "translation": "Ошибка разрядки",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6584,7 +6612,7 @@
    "zh": "放电停止",
    "en": "放电停止",
    "base": "放电停止",
-   "translation": "",
+   "translation": "Разрядка остановлена",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6594,7 +6622,7 @@
    "zh": "高压线缆连接异常\n请联系岚图交付中心",
    "en": "高压线缆连接异常\n请联系岚图交付中心",
    "base": "高压线缆连接异常\n请联系岚图交付中心",
-   "translation": "",
+   "translation": "Ошибка подключения ВВ-кабелей\nОбратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6604,7 +6632,7 @@
    "zh": "请更换12V辅源充电桩充电",
    "en": "请更换12V辅源充电桩充电",
    "base": "请更换12V辅源充电桩充电",
-   "translation": "",
+   "translation": "Нужна станция с доп. питанием 12 В",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6614,7 +6642,7 @@
    "zh": "请更换13V辅源充电桩充电",
    "en": "请更换13V辅源充电桩充电",
    "base": "请更换13V辅源充电桩充电",
-   "translation": "",
+   "translation": "Нужна станция с доп. питанием 13 В",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6624,7 +6652,7 @@
    "zh": "挂车模式已退出，ADAS、自动\n泊车、车身高度调节功能恢复使用",
    "en": "挂车模式已退出，ADAS、自动\n泊车、车身高度调节功能恢复使用",
    "base": "挂车模式已退出，ADAS、自动\n泊车、车身高度调节功能恢复使用",
-   "translation": "",
+   "translation": "Режим прицепа выключен. ADAS,\nавтопарковка и регулировка клиренса доступны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6634,7 +6662,7 @@
    "zh": "当前处于挂车模式，ADAS、自动泊车功\n能已禁用，车身将恢复并保持在标准高度",
    "en": "当前处于挂车模式，ADAS、自动泊车功\n能已禁用，车身将恢复并保持在标准高度",
    "base": "当前处于挂车模式，ADAS、自动泊车功\n能已禁用，车身将恢复并保持在标准高度",
-   "translation": "",
+   "translation": "Режим прицепа: ADAS и автопарковка\nотключены, клиренс стандартный",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6644,7 +6672,7 @@
    "zh": "当前处于挂车模式，Pilot功能不可用",
    "en": "当前处于挂车模式，Pilot功能不可用",
    "base": "当前处于挂车模式，Pilot功能不可用",
-   "translation": "",
+   "translation": "Режим прицепа: Pilot недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6654,7 +6682,7 @@
    "zh": "挂车功能故障\n请前往交付中心处理",
    "en": "挂车功能故障\n请前往交付中心处理",
    "base": "挂车功能故障\n请前往交付中心处理",
-   "translation": "",
+   "translation": "Неисправность режима прицепа\nОбратитесь к дилеру",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6664,7 +6692,7 @@
    "zh": "挂车功能故障，请前往交付中心处理",
    "en": "挂车功能故障，请前往交付中心处理",
    "base": "挂车功能故障，请前往交付中心处理",
-   "translation": "",
+   "translation": "Неисправность режима прицепа, обратитесь к дилеру",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6674,7 +6702,7 @@
    "zh": "车速过高，请小心驾驶",
    "en": "车速过高，请小心驾驶",
    "base": "车速过高，请小心驾驶",
-   "translation": "",
+   "translation": "Высокая скорость, будьте осторожны",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6684,7 +6712,7 @@
    "zh": "挂入P挡失败",
    "en": "挂入P挡失败",
    "base": "挂入P挡失败",
-   "translation": "",
+   "translation": "Не удалось включить P",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6694,7 +6722,7 @@
    "zh": "后右尾灯位置灯故障",
    "en": "后右尾灯位置灯故障",
    "base": "后右尾灯位置灯故障",
-   "translation": "",
+   "translation": "Неисправен правый задний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6704,7 +6732,7 @@
    "zh": "后中尾灯位置灯1故障",
    "en": "后中尾灯位置灯1故障",
    "base": "后中尾灯位置灯1故障",
-   "translation": "",
+   "translation": "Неисправен задний средний габарит 1",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6714,7 +6742,7 @@
    "zh": "后中尾灯位置灯1故障",
    "en": "后中尾灯位置灯1故障",
    "base": "后中尾灯位置灯1故障",
-   "translation": "",
+   "translation": "Неисправен задний средний габарит 1",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6724,7 +6752,7 @@
    "zh": "后中尾灯位置灯2故障",
    "en": "后中尾灯位置灯2故障",
    "base": "后中尾灯位置灯2故障",
-   "translation": "",
+   "translation": "Неисправен задний средний габарит 2",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6734,7 +6762,7 @@
    "zh": "后中尾灯位置灯2故障",
    "en": "后中尾灯位置灯2故障",
    "base": "后中尾灯位置灯2故障",
-   "translation": "",
+   "translation": "Неисправен задний средний габарит 2",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6744,7 +6772,7 @@
    "zh": "后左尾灯位置灯故障",
    "en": "后左尾灯位置灯故障",
    "base": "后左尾灯位置灯故障",
-   "translation": "",
+   "translation": "Неисправен левый задний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6754,7 +6782,7 @@
    "zh": "换挡杆卡滞",
    "en": "换挡杆卡滞",
    "base": "换挡杆卡滞",
-   "translation": "",
+   "translation": "Селектор заклинил",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6764,7 +6792,7 @@
    "zh": "换挡杆卡滞",
    "en": "换挡杆卡滞",
    "base": "换挡杆卡滞",
-   "translation": "",
+   "translation": "Селектор заклинил",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6774,7 +6802,7 @@
    "zh": "换道辅助系统故障",
    "en": "换道辅助系统故障",
    "base": "换道辅助系统故障",
-   "translation": "",
+   "translation": "Неисправность помощи при перестроении",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6784,7 +6812,7 @@
    "zh": "请及时保养！",
    "en": "请及时保养！",
    "base": "请及时保养！",
-   "translation": "",
+   "translation": "Пора на ТО!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6794,7 +6822,7 @@
    "zh": "请及时保养！",
    "en": "请及时保养！",
    "base": "请及时保养！",
-   "translation": "",
+   "translation": "Пора на ТО!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6804,7 +6832,7 @@
    "zh": "急弯行驶\n自动变道辅助不可用",
    "en": "急弯行驶\n自动变道辅助不可用",
    "base": "急弯行驶\n自动变道辅助不可用",
-   "translation": "",
+   "translation": "Крутой поворот\nАвтоперестроение недоступно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6814,7 +6842,7 @@
    "zh": "加油口盖开启\n侧滑门禁止动作",
    "en": "加油口盖开启\n侧滑门禁止动作",
    "base": "加油口盖开启\n侧滑门禁止动作",
-   "translation": "",
+   "translation": "Открыт лючок бензобака\nСдвижная дверь заблокирована",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6824,7 +6852,7 @@
    "zh": "加油口盖开启，侧滑门禁止动作",
    "en": "加油口盖开启，侧滑门禁止动作",
    "base": "加油口盖开启，侧滑门禁止动作",
-   "translation": "",
+   "translation": "Открыт лючок бензобака, сдвижная дверь заблокирована",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6834,7 +6862,7 @@
    "zh": "自动变道辅助已取消",
    "en": "自动变道辅助已取消",
    "base": "自动变道辅助已取消",
-   "translation": "",
+   "translation": "Автоперестроение отменено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6844,7 +6872,7 @@
    "zh": "紧急车道保持功能激活",
    "en": "紧急车道保持功能激活",
    "base": "紧急车道保持功能激活",
-   "translation": "",
+   "translation": "Активно экстренное удержание в полосе",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6854,7 +6882,7 @@
    "zh": "紧急转向功能激活",
    "en": "紧急转向功能激活",
    "base": "紧急转向功能激活",
-   "translation": "",
+   "translation": "Активно экстренное уклонение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6864,7 +6892,7 @@
    "zh": "请握紧方向盘",
    "en": "请握紧方向盘",
    "base": "请握紧方向盘",
-   "translation": "",
+   "translation": "Крепко держите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6874,7 +6902,7 @@
    "zh": "请握紧方向盘",
    "en": "请握紧方向盘",
    "base": "请握紧方向盘",
-   "translation": "",
+   "translation": "Крепко держите руль",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6884,7 +6912,7 @@
    "zh": "进气格栅故障",
    "en": "进气格栅故障",
    "base": "进气格栅故障",
-   "translation": "",
+   "translation": "Неисправность жалюзи радиатора",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6894,7 +6922,7 @@
    "zh": "进气格栅故障",
    "en": "进气格栅故障",
    "base": "进气格栅故障",
-   "translation": "",
+   "translation": "Неисправность жалюзи радиатора",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6904,7 +6932,7 @@
    "zh": "颗粒捕捉器堵塞，请前往专营店清理",
    "en": "颗粒捕捉器堵塞，请前往专营店清理",
    "base": "颗粒捕捉器堵塞，请前往专营店清理",
-   "translation": "",
+   "translation": "Сажевый фильтр засорён, обратитесь к дилеру",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6914,7 +6942,7 @@
    "zh": "颗粒捕捉器堵塞，请前往专营店清理",
    "en": "颗粒捕捉器堵塞，请前往专营店清理",
    "base": "颗粒捕捉器堵塞，请前往专营店清理",
-   "translation": "",
+   "translation": "Сажевый фильтр засорён, обратитесь к дилеру",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6924,7 +6952,7 @@
    "zh": "空气悬架严重故障\n请减速并靠边停车",
    "en": "空气悬架严重故障\n请减速并靠边停车",
    "base": "空气悬架严重故障\n请减速并靠边停车",
-   "translation": "",
+   "translation": "Серьёзный отказ пневмоподвески\nСнизьте скорость и остановитесь",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6934,7 +6962,7 @@
    "zh": "空气悬架故障，请靠边停车，并联系岚图交付中心",
    "en": "空气悬架故障，请靠边停车，并联系岚图交付中心",
    "base": "空气悬架故障，请靠边停车，并联系岚图交付中心",
-   "translation": "",
+   "translation": "Отказ пневмоподвески, остановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6944,7 +6972,7 @@
    "zh": "雷达未标定",
    "en": "雷达未标定",
    "base": "雷达未标定",
-   "translation": "",
+   "translation": "Радар не откалиброван",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6954,7 +6982,7 @@
    "zh": "雷达未标定",
    "en": "雷达未标定",
    "base": "雷达未标定",
-   "translation": "",
+   "translation": "Радар не откалиброван",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6964,7 +6992,7 @@
    "zh": "雷达已关闭",
    "en": "雷达已关闭",
    "base": "雷达已关闭",
-   "translation": "",
+   "translation": "Радар выключен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6974,7 +7002,7 @@
    "zh": "雷达遮挡，请及时清理",
    "en": "雷达遮挡，请及时清理",
    "base": "雷达遮挡，请及时清理",
-   "translation": "",
+   "translation": "Радар закрыт, очистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6984,7 +7012,7 @@
    "zh": "雷达遮挡，请及时清理",
    "en": "雷达遮挡，请及时清理",
    "base": "雷达遮挡，请及时清理",
-   "translation": "",
+   "translation": "Радар закрыт, очистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -6994,7 +7022,7 @@
    "zh": "请立即接管",
    "en": "请立即接管",
    "base": "请立即接管",
-   "translation": "",
+   "translation": "Немедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7004,7 +7032,7 @@
    "zh": "请立即接管",
    "en": "请立即接管",
    "base": "请立即接管",
-   "translation": "",
+   "translation": "Немедленно возьмите управление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7014,7 +7042,7 @@
    "zh": "驻车系统故障",
    "en": "驻车系统故障",
    "base": "驻车系统故障",
-   "translation": "",
+   "translation": "Неисправность парковочной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7024,7 +7052,7 @@
    "zh": "驻车系统故障",
    "en": "驻车系统故障",
    "base": "驻车系统故障",
-   "translation": "",
+   "translation": "Неисправность парковочной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7034,7 +7062,7 @@
    "zh": "温度较低，请注意路面结冰",
    "en": "温度较低，请注意路面结冰",
    "base": "温度较低，请注意路面结冰",
-   "translation": "",
+   "translation": "Низкая температура, возможна гололедица",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7044,7 +7072,7 @@
    "zh": "您已超速",
    "en": "您已超速",
    "base": "您已超速",
-   "translation": "",
+   "translation": "Превышение скорости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7054,7 +7082,7 @@
    "zh": "疲劳检测摄像头未检测到人脸",
    "en": "疲劳检测摄像头未检测到人脸",
    "base": "疲劳检测摄像头未检测到人脸",
-   "translation": "",
+   "translation": "Камера контроля усталости не видит водителя",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7064,7 +7092,7 @@
    "zh": "坡度过大",
    "en": "坡度过大",
    "base": "坡度过大",
-   "translation": "",
+   "translation": "Слишком крутой уклон",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7074,7 +7102,7 @@
    "zh": "离开自动变道辅助区域",
    "en": "离开自动变道辅助区域",
    "base": "离开自动变道辅助区域",
-   "translation": "",
+   "translation": "Выезд из зоны автоперестроения",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7084,7 +7112,7 @@
    "zh": "请确认加速",
    "en": "请确认加速",
    "base": "请确认加速",
-   "translation": "",
+   "translation": "Подтвердите ускорение",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7094,7 +7122,7 @@
    "zh": "请确认减速",
    "en": "请确认减速",
    "base": "请确认减速",
-   "translation": "",
+   "translation": "Подтвердите замедление",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7104,7 +7132,7 @@
    "zh": "动力电池电量低，请踩制动踏板",
    "en": "动力电池电量低，请踩制动踏板",
    "base": "动力电池电量低，请踩制动踏板",
-   "translation": "",
+   "translation": "Низкий заряд батареи, нажмите педаль тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7114,7 +7142,7 @@
    "zh": "动力电池电量低，请踩制动踏板",
    "en": "动力电池电量低，请踩制动踏板",
    "base": "动力电池电量低，请踩制动踏板",
-   "translation": "",
+   "translation": "Низкий заряд батареи, нажмите педаль тормоза",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7124,7 +7152,7 @@
    "zh": "请挂前进挡",
    "en": "请挂前进挡",
    "base": "请挂前进挡",
-   "translation": "",
+   "translation": "Включите D",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7134,7 +7162,7 @@
    "zh": "请手动解除驻车！",
    "en": "请手动解除驻车！",
    "base": "请手动解除驻车！",
-   "translation": "",
+   "translation": "Отпустите стояночный тормоз вручную!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7144,7 +7172,7 @@
    "zh": "请确认是否向右侧变道",
    "en": "请确认是否向右侧变道",
    "base": "请确认是否向右侧变道",
-   "translation": "",
+   "translation": "Подтвердите перестроение вправо",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7154,7 +7182,7 @@
    "zh": "请确认是否向左侧变道",
    "en": "请确认是否向左侧变道",
    "base": "请确认是否向左侧变道",
-   "translation": "",
+   "translation": "Подтвердите перестроение влево",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7164,7 +7192,7 @@
    "zh": "请松电子手刹",
    "en": "请松电子手刹",
    "base": "请松电子手刹",
-   "translation": "",
+   "translation": "Отпустите стояночный тормоз",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7174,7 +7202,7 @@
    "zh": "请松开加速踏板",
    "en": "请松开加速踏板",
    "base": "请松开加速踏板",
-   "translation": "",
+   "translation": "Отпустите педаль газа",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7184,7 +7212,7 @@
    "zh": "请停车再换挡",
    "en": "请停车再换挡",
    "base": "请停车再换挡",
-   "translation": "",
+   "translation": "Остановитесь перед переключением",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7194,7 +7222,7 @@
    "zh": "请系安全带 ",
    "en": "请系安全带 ",
    "base": "请系安全带 ",
-   "translation": "",
+   "translation": "Пристегните ремень",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7204,7 +7232,7 @@
    "zh": "上午",
    "en": "上午",
    "base": "上午",
-   "translation": "",
+   "translation": "AM",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7214,7 +7242,7 @@
    "zh": "摄像头过温\nPilot部分功能暂不可用",
    "en": "摄像头过温\nPilot部分功能暂不可用",
    "base": "摄像头过温\nPilot部分功能暂不可用",
-   "translation": "",
+   "translation": "Перегрев камеры\nЧасть функций Pilot недоступна",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7224,7 +7252,7 @@
    "zh": "摄像头未标定",
    "en": "摄像头未标定",
    "base": "摄像头未标定",
-   "translation": "",
+   "translation": "Камера не откалибрована",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7234,7 +7262,7 @@
    "zh": "摄像头未标定",
    "en": "摄像头未标定",
    "base": "摄像头未标定",
-   "translation": "",
+   "translation": "Камера не откалибрована",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7244,7 +7272,7 @@
    "zh": "摄像头遮挡\n请及时清理",
    "en": "摄像头遮挡\n请及时清理",
    "base": "摄像头遮挡\n请及时清理",
-   "translation": "",
+   "translation": "Камера закрыта\nОчистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7254,7 +7282,7 @@
    "zh": "摄像头遮挡，请及时清理",
    "en": "摄像头遮挡，请及时清理",
    "base": "摄像头遮挡，请及时清理",
-   "translation": "",
+   "translation": "Камера закрыта, очистите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7264,7 +7292,7 @@
    "zh": "手机遗忘在车上",
    "en": "手机遗忘在车上",
    "base": "手机遗忘在车上",
-   "translation": "",
+   "translation": "Телефон остался в салоне",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7274,7 +7302,7 @@
    "zh": "停止双脚驾驶！",
    "en": "停止双脚驾驶！",
    "base": "停止双脚驾驶！",
-   "translation": "",
+   "translation": "Не используйте обе педали!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7284,7 +7312,7 @@
    "zh": "无法进入定速巡航",
    "en": "无法进入定速巡航",
    "base": "无法进入定速巡航",
-   "translation": "",
+   "translation": "Круиз-контроль недоступен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7294,7 +7322,7 @@
    "zh": "无法上高压，请插枪预热",
    "en": "无法上高压，请插枪预热",
    "base": "无法上高压，请插枪预热",
-   "translation": "",
+   "translation": "Запуск невозможен, подключите зарядку для подогрева",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7304,7 +7332,7 @@
    "zh": "无法上高压，请插枪预热",
    "en": "无法上高压，请插枪预热",
    "base": "无法上高压，请插枪预热",
-   "translation": "",
+   "translation": "Запуск невозможен, подключите зарядку для подогрева",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7314,7 +7342,7 @@
    "zh": "下午",
    "en": "下午",
    "base": "下午",
-   "translation": "",
+   "translation": "PM",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7324,7 +7352,7 @@
    "zh": "泄压失败，无法开锁！",
    "en": "泄压失败，无法开锁！",
    "base": "泄压失败，无法开锁！",
-   "translation": "",
+   "translation": "Ошибка сброса давления, разблокировка невозможна!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7334,7 +7362,7 @@
    "zh": "泄压失败，无法开锁！",
    "en": "泄压失败，无法开锁！",
    "base": "泄压失败，无法开锁！",
-   "translation": "",
+   "translation": "Ошибка сброса давления, разблокировка невозможна!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7344,7 +7372,7 @@
    "zh": "泄压失败，无法开锁！",
    "en": "泄压失败，无法开锁！",
    "base": "泄压失败，无法开锁！",
-   "translation": "",
+   "translation": "Ошибка сброса давления, разблокировка невозможна!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7354,7 +7382,7 @@
    "zh": "蓄电池电量低",
    "en": "蓄电池电量低",
    "base": "蓄电池电量低",
-   "translation": "",
+   "translation": "Низкий заряд АКБ 12 В",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7364,7 +7392,7 @@
    "zh": "蓄电池电量低",
    "en": "蓄电池电量低",
    "base": "蓄电池电量低",
-   "translation": "",
+   "translation": "Низкий заряд АКБ 12 В",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7374,7 +7402,7 @@
    "zh": "巡航车速更改成功",
    "en": "巡航车速更改成功",
    "base": "巡航车速更改成功",
-   "translation": "",
+   "translation": "Скорость круиза изменена",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7384,7 +7412,7 @@
    "zh": "车辆故障，请靠边停车\n并联系岚图交付中心",
    "en": "车辆故障，请靠边停车\n并联系岚图交付中心",
    "base": "车辆故障，请靠边停车\n并联系岚图交付中心",
-   "translation": "",
+   "translation": "Неисправность автомобиля.\nОстановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7394,7 +7422,7 @@
    "zh": "车辆故障，请靠边停车，并联系岚图交付中心",
    "en": "车辆故障，请靠边停车，并联系岚图交付中心",
    "base": "车辆故障，请靠边停车，并联系岚图交付中心",
-   "translation": "",
+   "translation": "Неисправность автомобиля, остановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7404,7 +7432,7 @@
    "zh": "钥匙落在车内",
    "en": "钥匙落在车内",
    "base": "钥匙落在车内",
-   "translation": "",
+   "translation": "Ключ остался в салоне",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7414,7 +7442,7 @@
    "zh": "驻车系统故障",
    "en": "驻车系统故障",
    "base": "驻车系统故障",
-   "translation": "",
+   "translation": "Неисправность парковочной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7424,7 +7452,7 @@
    "zh": "驻车系统故障",
    "en": "驻车系统故障",
    "base": "驻车系统故障",
-   "translation": "",
+   "translation": "Неисправность парковочной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7434,7 +7462,7 @@
    "zh": "右前部中间位置灯故障",
    "en": "右前部中间位置灯故障",
    "base": "右前部中间位置灯故障",
-   "translation": "",
+   "translation": "Неисправен передний правый средний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7444,7 +7472,7 @@
    "zh": "右前部中间位置灯故障",
    "en": "右前部中间位置灯故障",
    "base": "右前部中间位置灯故障",
-   "translation": "",
+   "translation": "Неисправен передний правый средний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7454,7 +7482,7 @@
    "zh": "制动系统故障",
    "en": "制动系统故障",
    "base": "制动系统故障",
-   "translation": "",
+   "translation": "Неисправность тормозной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7464,7 +7492,7 @@
    "zh": "制动系统故障",
    "en": "制动系统故障",
    "base": "制动系统故障",
-   "translation": "",
+   "translation": "Неисправность тормозной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7474,7 +7502,7 @@
    "zh": "制动系统过热！",
    "en": "制动系统过热！",
    "base": "制动系统过热！",
-   "translation": "",
+   "translation": "Перегрев тормозов!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7484,7 +7512,7 @@
    "zh": "制动系统过热！",
    "en": "制动系统过热！",
    "base": "制动系统过热！",
-   "translation": "",
+   "translation": "Перегрев тормозов!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7494,7 +7522,7 @@
    "zh": "制动系统较热！",
    "en": "制动系统较热！",
    "base": "制动系统较热！",
-   "translation": "",
+   "translation": "Тормоза нагреты!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7504,7 +7532,7 @@
    "zh": "制动系统较热！",
    "en": "制动系统较热！",
    "base": "制动系统较热！",
-   "translation": "",
+   "translation": "Тормоза нагреты!",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7514,7 +7542,7 @@
    "zh": "制动液传感器故障",
    "en": "制动液传感器故障",
    "base": "制动液传感器故障",
-   "translation": "",
+   "translation": "Неисправен датчик тормозной жидкости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7524,7 +7552,7 @@
    "zh": "制动液传感器故障",
    "en": "制动液传感器故障",
    "base": "制动液传感器故障",
-   "translation": "",
+   "translation": "Неисправен датчик тормозной жидкости",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7534,7 +7562,7 @@
    "zh": "车道线不可用\n居中控制暂时退出",
    "en": "车道线不可用\n居中控制暂时退出",
    "base": "车道线不可用\n居中控制暂时退出",
-   "translation": "",
+   "translation": "Разметка не распознана\nУдержание в центре полосы отключено",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7544,7 +7572,7 @@
    "zh": "驾驶员主动加速",
    "en": "驾驶员主动加速",
    "base": "驾驶员主动加速",
-   "translation": "",
+   "translation": "Водитель ускоряется",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7554,7 +7582,7 @@
    "zh": "主动减振器功能故障",
    "en": "主动减振器功能故障",
    "base": "主动减振器功能故障",
-   "translation": "",
+   "translation": "Неисправность адаптивных амортизаторов",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7564,7 +7592,7 @@
    "zh": "主动减振器功能故障",
    "en": "主动减振器功能故障",
    "base": "主动减振器功能故障",
-   "translation": "",
+   "translation": "Неисправность адаптивных амортизаторов",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7574,7 +7602,7 @@
    "zh": "驻车已解锁",
    "en": "驻车已解锁",
    "base": "驻车已解锁",
-   "translation": "",
+   "translation": "Стояночный тормоз отпущен",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7584,7 +7612,7 @@
    "zh": "桩端异常，请更换充电桩",
    "en": "桩端异常，请更换充电桩",
    "base": "桩端异常，请更换充电桩",
-   "translation": "",
+   "translation": "Неисправна зарядная станция, смените станцию",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7594,7 +7622,7 @@
    "zh": "桩端异常，请更换充电桩",
    "en": "桩端异常，请更换充电桩",
    "base": "桩端异常，请更换充电桩",
-   "translation": "",
+   "translation": "Неисправна зарядная станция, смените станцию",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7604,7 +7632,7 @@
    "zh": "驻车系统故障",
    "en": "驻车系统故障",
    "base": "驻车系统故障",
-   "translation": "",
+   "translation": "Неисправность парковочной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7614,7 +7642,7 @@
    "zh": "驻车系统故障",
    "en": "驻车系统故障",
    "base": "驻车系统故障",
-   "translation": "",
+   "translation": "Неисправность парковочной системы",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7624,7 +7652,7 @@
    "zh": "左前部中间位置灯故障",
    "en": "左前部中间位置灯故障",
    "base": "左前部中间位置灯故障",
-   "translation": "",
+   "translation": "Неисправен передний левый средний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7634,7 +7662,7 @@
    "zh": "左前部中间位置灯故障",
    "en": "左前部中间位置灯故障",
    "base": "左前部中间位置灯故障",
-   "translation": "",
+   "translation": "Неисправен передний левый средний габарит",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7644,7 +7672,7 @@
    "zh": "车辆电量过低，即将下电\n请立即充电",
    "en": "车辆电量过低，即将下电\n请立即充电",
    "base": "车辆电量过低，即将下电\n请立即充电",
-   "translation": "",
+   "translation": "Батарея почти разряжена, скоро\nотключение. Зарядите немедленно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7654,7 +7682,7 @@
    "zh": "车辆异常，请靠边停车，并联系岚图交付中心",
    "en": "车辆异常，请靠边停车，并联系岚图交付中心",
    "base": "车辆异常，请靠边停车，并联系岚图交付中心",
-   "translation": "",
+   "translation": "Неисправность автомобиля, остановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7664,7 +7692,7 @@
    "zh": "车辆异常，请靠边停车\n并联系岚图交付中心",
    "en": "车辆异常，请靠边停车\n并联系岚图交付中心",
    "base": "车辆异常，请靠边停车\n并联系岚图交付中心",
-   "translation": "",
+   "translation": "Неисправность автомобиля.\nОстановитесь и обратитесь к дилеру VOYAH",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7674,7 +7702,7 @@
    "zh": "车辆电量过低，即将下电\n请立即充电",
    "en": "车辆电量过低，即将下电\n请立即充电",
    "base": "车辆电量过低，即将下电\n请立即充电",
-   "translation": "",
+   "translation": "Батарея почти разряжена, скоро\nотключение. Зарядите немедленно",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7684,7 +7712,7 @@
    "zh": "燃油里程",
    "en": "燃油里程",
    "base": "燃油里程",
-   "translation": "",
+   "translation": "Пробег на топливе",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7694,7 +7722,7 @@
    "zh": "运输模式",
    "en": "运输模式",
    "base": "运输模式",
-   "translation": "",
+   "translation": "Транспортный режим",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7704,7 +7732,7 @@
    "zh": "预热中，请等待",
    "en": "预热中，请等待",
    "base": "预热中，请等待",
-   "translation": "",
+   "translation": "Прогрев, подождите",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
@@ -7714,7 +7742,7 @@
    "zh": "油电混合",
    "en": "Hybrid mode",
    "base": "Hybrid mode",
-   "translation": "",
+   "translation": "Гибрид",
    "apps": [
     "gauge",
     "point",
@@ -7735,7 +7763,7 @@
    "zh": "升级失败!",
    "en": "Upgrade failed!",
    "base": "Upgrade failed!",
-   "translation": "",
+   "translation": "Ошибка обновления!",
    "apps": [
     "light"
    ]
@@ -7754,7 +7782,7 @@
    "zh": "该功能暂不可用，可尝试\n重启车辆或前往维修点",
    "en": "Feature unavailable.Please restart\nvehicle or contact service center.",
    "base": "Feature unavailable.Please restart\nvehicle or contact service center.",
-   "translation": "",
+   "translation": "Функция недоступна. Перезапустите\nавтомобиль или обратитесь в сервис",
    "apps": [
     "gauge",
     "kanzi-hmi-ignoffstate"
